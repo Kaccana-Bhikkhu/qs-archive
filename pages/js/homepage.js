@@ -4,6 +4,7 @@
 import {configureLinks, openLocalPage, framePage, loadDatabase, frameSearch} from './frame.js';
 import './autoComplete.js';
 import {SearchQuery,gSearchers,loadSearchDatabase,encodeSearchQuery,addFilter,queryFromParams} from './search.js';
+import {bool} from './toggle-view.js';
 
 const DEBUG = true;
 const PEEK_FUTURE = false;
@@ -499,7 +500,7 @@ export async function showFloatingSearch(query = null,searchWithin = null,placeh
             searchBar.placeholder = placeholder || "Narrow this search...";
         else
             searchBar.placeholder = placeholder || "Choose a search filter...";
-        let searchGroups = new SearchQuery(queryFromParams(searchWithin,false,true),searchWithin.has("strict"));
+        let searchGroups = new SearchQuery(queryFromParams(searchWithin,false,true),bool(searchWithin.get("strict")));
 
         await loader; // Make sure we have loaded the search database before proceeding.
         gSearchers["x"].search(searchGroups);
@@ -548,7 +549,7 @@ function searchWithinThisPage() {
             let params = new URL(hashRemoved).searchParams;
             showFloatingSearch(null,params,"Search within " + searchWithinLink.innerText.trim());
         } else {
-            showFloatingSearch(null,new URLSearchParams("?q=&search=all&featured&relevant"));
+            showFloatingSearch(null,new URLSearchParams("?q=&search=all"));
         }
     }
 
@@ -565,7 +566,7 @@ function runFloatingSearch (searchText) {
         gSearchWithinQuery = null;
     } else { // Just open the simple search page
         let query = encodeURIComponent(encodeSearchQuery(searchText));
-        openLocalPage("search/Text-search.html",`q=${query}&search=all&featured&relevant`);
+        openLocalPage("search/Text-search.html",`q=${query}&search=all`);
     }
 }
 

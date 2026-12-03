@@ -1,5 +1,5 @@
 import {configureLinks,frameSearch,setFrameSearch,scrollToInitialPosition, loadDatabase, framePage} from './frame.js';
-import { loadToggleView } from './toggle-view.js';
+import { loadToggleView,bool } from './toggle-view.js';
 import { showFloatingSearch } from './homepage.js'
 
 const TEXT_DELIMITERS = "][{}<>^";
@@ -172,11 +172,17 @@ class SearchBase {
         return result;
     }
 
-    regExpBits() { 
+    regExpBits(inNegatedGroup = false) { 
         // Return a list of regular expressions included in the search.
         // Used to sort the search results.
 
         return [];
+    }
+
+    canWeightByRelevance(inNegatedGroup = false) {
+        // Returns true if this term can/should be weighted by relevance.
+        // inNegatedGroup: this group is contained inside a negated group.
+        return false;
     }
 }
 
@@ -185,11 +191,11 @@ class SearchTerm extends SearchBase {
     matcher; // A RegEx created from searchElement
     matchesMetadata = false; // Does this search term apply to metadata?
     rawRegExp = false; // Was this created from a raw regular expression enclosed in backquotes?
-    boldTextMatcher = ""; // A RegEx string used to highlight this term when displaying results
+    boldTextRegexp = ""; // A RegEx string used to highlight this term when displaying results
 
     constructor(searchElement) {
         // Create a searchTerm from an element found by parseQuery.
-        // Also create boldTextMatcher to display the match in bold.
+        // Also create boldTextRegexp to display the match in bold.
         super();
 
         this.matchesMetadata = HAS_METADATADELIMITERS.test(searchElement);
@@ -266,7 +272,7 @@ class SearchTerm extends SearchBase {
         }
 
         debugLog("boldItem after:",boldItem);
-        this.boldTextMatcher = boldItem;
+        this.boldTextRegexp = boldItem;
     }
 
     matchesBlob(blob) { // Does this search term match a given blob?
@@ -284,8 +290,19 @@ class SearchTerm extends SearchBase {
         return this.negate;
     }
 
-    regExpBits() {
-        return this.negate ? [] : [this.matcher];
+    boldTextMatcher(inNegatedGroup = false) {
+        // Return a regexp string of text that should be displayed as bold in the search results
+        return (this.negate !== inNegatedGroup) ? "" : this.boldTextRegexp;
+    }
+
+    regExpBits(inNegatedGroup = false) {
+        return (this.negate !== inNegatedGroup) ? [] : [this.matcher];
+    }
+
+    canWeightByRelevance(inNegatedGroup = false) {
+        // Queries in non-negated groups that don't match metadata and contain at least one alphanumeric
+        // are elligible for relavence matching.
+        return !this.matchesMetadata && /[A-Za-z0-9]/.test(this.matcher.source) && (this.negate === inNegatedGroup);
     }
 
     toString() {
@@ -310,20 +327,26 @@ class SearchGroup extends SearchBase {
         return this.negate; // Subclasses must implement this for functionality
     }
 
-    get boldTextMatcher() {
+    boldTextMatcher(inNegatedGroup = false) {
         // Join the regular expressions of our terms with "|" to match any of them
-        let boldRegExps = this.terms.map((term) => term.boldTextMatcher).filter((regExp) => regExp);
+        let boldRegExps = this.terms.map((term) => term.boldTextMatcher(this.negate !== inNegatedGroup)).filter((regExp) => regExp);
         return boldRegExps.join("|");
     }
 
-    regExpBits() {
-        if (this.negate)
-            return [];
+    regExpBits(inNegatedGroup = false) {
         let bits = [];
         for (let term of this.terms) {
-            bits = bits.concat(term.regExpBits());
+            bits = bits.concat(term.regExpBits(this.negate !== inNegatedGroup));
         }
         return bits;
+    }
+
+    canWeightByRelevance(inNegatedGroup = false) {
+        for (let term of this.terms) {
+            if (term.canWeightByRelevance(this.negate !== inNegatedGroup)) // !== functions as xor
+                return true;
+        }
+        return false;
     }
 
     toString() {
@@ -470,7 +493,7 @@ export class SearchQuery {
         this.searcher = groupStack[0];
 
         // 3. Construct the regex to match bold text.
-        let textMatchItems = this.searcher.boldTextMatcher;        
+        let textMatchItems = this.searcher.boldTextMatcher();        
         debugLog("textMatchItems",textMatchItems);
         if (textMatchItems)
             this.boldTextRegex = new RegExp(textMatchItems,"gi");
@@ -1055,7 +1078,9 @@ export class ExcerptSearcher extends PagedSearcher {
         // Sort the results after searching
         super.search(searchQuery,items);
         let params = frameSearch();
-        if (!(params.has("featured") || params.has("relevant")))
+        let relevant = bool(params.get("relevant"));
+        let featured = bool(params.get("featured"));
+        if (!(featured || relevant))
             return;
 
         let matcher = new RelevanceWeighter(searchQuery)
@@ -1064,7 +1089,7 @@ export class ExcerptSearcher extends PagedSearcher {
             item.searchExplanation = "";
         }
 
-        if (params.has("featured")) {
+        if (featured) {
             let fTagWeights = {
                 "searchedFTag": 900,
                 "otherFTag": 100
@@ -1073,13 +1098,13 @@ export class ExcerptSearcher extends PagedSearcher {
                 if (!item.sortBlob.fTag)
                     continue;
                 let explanationBits = [];
-                let commonWordWeight = params.has("relevant") ? 0 : 0.5;
+                let commonWordWeight = relevant ? 0 : 0.5;
                 item.searchWeight += fTagWeights["searchedFTag"] * matcher.weightedMatch(item.sortBlob.fTag.blob,commonWordWeight);
                 if (matcher.explanation && DEBUG)
                     explanationBits.push(`(${matcher.explanation})*${fTagWeights.searchedFTag}`);
                 // If we are sorting by featured only or a search term matches one of the fTags,
                 // prioritize excerpts which have more fTags.
-                if ((!params.has("relevant") || item.searchWeight)) {
+                if ((!relevant || item.searchWeight)) {
                     item.searchWeight += item.sortBlob.fTag.count * fTagWeights["otherFTag"];
                     if (matcher.explanation && DEBUG)
                         explanationBits.push(`${item.sortBlob.fTag.count}O*${fTagWeights["otherFTag"]}`)
@@ -1088,7 +1113,7 @@ export class ExcerptSearcher extends PagedSearcher {
                     item.searchExplanation = `fTag:[${explanationBits.join(" + ")}]`;
             }
         }
-        if (params.has("relevant")) {
+        if (relevant) {
             let searchWeights = {
                 "qTag": 7.0,
                 "aTag": 2.0,
@@ -1137,7 +1162,9 @@ export class ExcerptSearcher extends PagedSearcher {
         let lastSession = null;
 
         let params = frameSearch();
-        let headerlessFormat = params.has("featured") || params.has("relevant");
+        let relevant = bool(params.get("relevant"));
+        let featured = bool(params.get("featured"));
+        let headerlessFormat = relevant || featured;
 
         if (headerlessFormat)
             bits.push("<hr>")
@@ -1146,7 +1173,7 @@ export class ExcerptSearcher extends PagedSearcher {
 
         let displayItems = this.foundItems.slice(startItem,endItem);
         let insideFeaturedBlock = false;
-        if (params.has("featured") && this.foundItems[startItem].sortBlob.fTag && startItem === 0) {
+        if (featured && this.foundItems[startItem].sortBlob.fTag && startItem === 0) {
             let featuredCount = 0;
             while ((featuredCount < displayItems.length) && displayItems[featuredCount].sortBlob.fTag) {
                 featuredCount += 1;
@@ -1389,9 +1416,16 @@ function searchFromURL() {
             return;
         }
 
-        let searchGroups = new SearchQuery(query,params.has("strict"));
+        let searchGroups = new SearchQuery(query,bool(params.get("strict")));
         debugLog(searchGroups);
-    
+
+        if (!params.get("relevant")) { // Heuristic to decide whether to sort by relevance
+            let searchByRelevance = searchGroups.searcher.canWeightByRelevance() ? "1" : "0";
+            params.set("relevant",searchByRelevance);
+            params.set("featured",searchByRelevance);
+            setFrameSearch(params);
+        }
+
         gSearchers[searchKind].search(searchGroups);
         gSearchers[searchKind].showResults();
     } catch (err) {

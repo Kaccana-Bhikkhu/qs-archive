@@ -611,12 +611,12 @@ def EncodeSearchQuery(query: str) -> str:
 
 @dataclass
 class SearchQuery():
-    """Information about a search query. Returned by Filter.Query()."""
+    """Information about a search query. Passed to ."""
     query:str = ""
     searchType:str = "x"
-    strictSearch:bool = False
-    featuredFirst:bool = False
-    relevantFirst:bool = False
+    strictSearch:bool|None = None
+    featuredFirst:bool|None = None
+    relevantFirst:bool|None = None
     filters:list[QueryChip] = ()
     filtersStrict:bool = False
 
@@ -627,10 +627,14 @@ class SearchQuery():
             self.filters = list(self.filters)
 
         queryDict = {"search":self.searchType, "q": self.query}
-        if self.featuredFirst:
-            queryDict["featured"] = ""
-        if self.relevantFirst:
-            queryDict["relevant"] = ""
+
+        def AddParam(name: str,value: bool|None):
+            if value is not None:
+                queryDict[name] = "1" if value else "0"
+        
+        AddParam("featured",self.featuredFirst)
+        AddParam("relevant",self.relevantFirst)
+        AddParam("strict",self.strictSearch)
 
         for n,query in enumerate(self.filters,start = 1):
             queryDict[f"filter{n}"] = EncodeSearchQuery(str(query))
