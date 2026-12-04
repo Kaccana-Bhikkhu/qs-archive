@@ -12566,6 +12566,15 @@
     "excerptCount": 375
   },
   {
+    "short": "Search instructions",
+    "link": "search/Search-instructions.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"text\"></i>",
+    "suffix": "",
+    "excerptCount": 0
+  },
+  {
     "short": "About: Introduction",
     "link": "about/Introduction.html",
     "long": "",
@@ -12638,8 +12647,8 @@
     "excerptCount": 0
   },
   {
-    "short": "About: Search instructions",
-    "link": "about/Search-instructions.html",
+    "short": "About: Search query language",
+    "link": "about/Search-query-language.html",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"text\"></i>",

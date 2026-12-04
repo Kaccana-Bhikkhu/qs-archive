@@ -96,6 +96,11 @@ def CheckUrl(linkTo:str,linkFrom: list[str],bookmarksToPage: list[str]) -> UrlIn
     if linkTo in gCheckedUrl:
         gCheckedUrl[linkTo].linkingPages += linkFrom
         return gCheckedUrl[linkTo]
+
+    if linkTo.startswith("pages/") and linkTo.replace("pages/","",1) in gDatabase["redirect"]: # Fail links to redirected pages
+        Alert.warning(linkTo,"has been redirected. Linked from",linkFrom)
+        gCheckedUrl[linkTo] = UrlInfo(status=UrlStatus.FAIL,linkingPages=linkFrom)
+        return gCheckedUrl[linkTo]
     
     if BrowerOnlyUrl(linkTo):
         gCheckedUrl[linkTo] = UrlInfo(status=UrlStatus.BROWSER_ONLY,linkingPages=linkFrom)

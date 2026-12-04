@@ -8,11 +8,11 @@ import os,json,itertools,re
 from Html2 import Icon
 import Utils, Alert, Database
 from typing import TypedDict, Iterable
-from Build import FA_STAR, RemoveLanguageTag
-from ParseCSV import TagFlag
+import Build, ParseCSV
 import BuildReferences, Suttaplex
 from bs4 import BeautifulSoup
 from FileRegister import HashWriter
+from functools import lru_cache
 import Filter
 
 class AutoCompleteEntry(TypedDict):
@@ -94,7 +94,7 @@ def KeyTopicEntries() -> Iterable[AutoCompleteEntry]:
     "Yield auto complete entries for the key topics"
     for topic in gDatabase["keyTopic"].values():
         yield Entry(topic["topic"],Utils.PosixJoin("topics",topic["listFile"]),
-                    icon="Key.png",suffix = f"({topic['fTagCount']}{FA_STAR})",
+                    icon="Key.png",suffix = f"({topic['fTagCount']}{Build.FA_STAR})",
                     number=NumberFromText(topic["topic"]))
 
 def SutopicEntries() -> Iterable[AutoCompleteEntry]:
@@ -152,25 +152,25 @@ def TagEntries() -> Iterable[AutoCompleteEntry]:
 
     tagIcon = '<i class="inline-icon" data-lucide="tag"></i>'
     tags = [t for t in gDatabase["tag"].values()
-                 if t["htmlFile"] and t.get("excerptCount",0) and not TagFlag.HIDE in t["flags"]]
+                 if t["htmlFile"] and t.get("excerptCount",0) and not ParseCSV.TagFlag.HIDE in t["flags"]]
     tags = sorted(tags,key = lambda t: t["listIndex"])
 
     def TagEntry(tag:dict) -> AutoCompleteEntry:
         "Returns an entry for this tag."
-        short = RemoveLanguageTag(tag["tag"])
-        shortPali = RemoveLanguageTag(tag["pali"])
+        short = Build.RemoveLanguageTag(tag["tag"])
+        shortPali = Build.RemoveLanguageTag(tag["pali"])
         if tag["pali"] and shortPali != short:
             short += f" ({shortPali})"
-        elif TagFlag.DISPLAY_GLOSS in tag["flags"]:
+        elif ParseCSV.TagFlag.DISPLAY_GLOSS in tag["flags"]:
             short += f" ({tag['glosses'][0]})"
         
         long = ""
         if tag["fullTag"] != tag["tag"]:
-            long = RemoveLanguageTag(tag["fullTag"])
-            longPali = RemoveLanguageTag(tag["fullPali"])
+            long = Build.RemoveLanguageTag(tag["fullTag"])
+            longPali = Build.RemoveLanguageTag(tag["fullPali"])
             if tag["fullPali"] and longPali != long:
                 long += f" ({longPali})"
-            elif TagFlag.DISPLAY_GLOSS in tag["flags"]:
+            elif ParseCSV.TagFlag.DISPLAY_GLOSS in tag["flags"]:
                 long += f" ({tag['glosses'][0]})"
 
         return Entry(short = short,
@@ -189,12 +189,12 @@ def TagEntries() -> Iterable[AutoCompleteEntry]:
     # Yield glosses and alternate translations
     for tag in tags:
         for gloss in tag["glosses"] + tag["alternateTranslations"]:
-            yield Entry(RemoveLanguageTag(gloss),Utils.PosixJoin("tags",tag["htmlFile"]),
-                suffix=f" – see {tagIcon} {RemoveLanguageTag(tag['tag'])} ({tag['excerptCount']})")
+            yield Entry(Build.RemoveLanguageTag(gloss),Utils.PosixJoin("tags",tag["htmlFile"]),
+                suffix=f" – see {tagIcon} {Build.RemoveLanguageTag(tag['tag'])} ({tag['excerptCount']})")
 
     # Yield subsumed tags
     for subsumedTag in gDatabase["tagSubsumed"].values():
-        if TagFlag.HIDE in subsumedTag["flags"]:
+        if ParseCSV.TagFlag.HIDE in subsumedTag["flags"]:
             continue
         
         subsumedUnder = gDatabase["tag"][subsumedTag["subsumedUnder"]]
@@ -202,7 +202,7 @@ def TagEntries() -> Iterable[AutoCompleteEntry]:
         subsumedEntry = TagEntry(subsumedTag)
         subsumedEntry["icon"] = ""
         subsumedEntry["link"] = Utils.PosixJoin("tags",subsumedUnder["htmlFile"])
-        subsumedEntry["suffix"] = f" – see {tagIcon} {RemoveLanguageTag(subsumedUnder['tag'])}"
+        subsumedEntry["suffix"] = f" – see {tagIcon} {Build.RemoveLanguageTag(subsumedUnder['tag'])}"
         subsumedEntry["excerptCount"] = subsumedUnder['excerptCount']
         yield subsumedEntry
 
@@ -252,7 +252,10 @@ def CategoryEntries() -> Iterable[AutoCompleteEntry]:
 
 def AboutEntries() -> Iterable[AutoCompleteEntry]:
     "Yield an entry for each about page by scanning Search-instructions.html for menu options"
-    technicalAboutPage = Utils.ReadFile(Utils.PosixJoin(gOptions.pagesDir,"about","Search-instructions.html"))
+    
+    yield Entry("Search instructions","search/Search-instructions.html",icon="text")
+    
+    technicalAboutPage = Utils.ReadFile(Utils.PosixJoin(gOptions.pagesDir,"about","Search-query-language.html"))
     soup = BeautifulSoup(technicalAboutPage,"html.parser")
     menuOptions = soup.find_all("option")
 
@@ -318,7 +321,18 @@ def BookEntries() -> Iterable[AutoCompleteEntry]:
             yield Entry(entry,bookData["link"],icon="book-open",excerptCount=bookData["count"])
         except KeyError: # Commentary.html and Modern.html aren't in the reference database, but were registered earlier
             pass
-   
+
+@lru_cache(maxsize=None)
+def SearchChips() -> dict[str,str]:
+    """Read the """
+
+    pageChips = {}
+    with HashWriter(gOptions.pagesDir,"assets/HashCache.json",exactDates=True) as pageDatabase:
+        for file in pageDatabase.record:
+            metadata = pageDatabase.GetMetadata(file)
+            if "searchChip" in metadata:
+                pageChips[file] = metadata["searchChip"]
+    return pageChips
 
 def AddArguments(parser) -> None:
     "Add command-line arguments used by this module"
@@ -339,12 +353,11 @@ def main() -> None:
                     EventEntries(),TeacherEntries(),CategoryEntries(),AboutEntries(),TextEntries(),BookEntries()]
     newDatabase:list[AutoCompleteEntry] = list(itertools.chain.from_iterable(entrySources))
 
-    with HashWriter(gOptions.pagesDir,"assets/HashCache.json",exactDates=True) as pageDatabase:
-        for entry in newDatabase:
-            if entry.get("link") in pageDatabase.record and not entry["link"].startswith("indexes/AllExcerpts"):
-                metadata = pageDatabase.GetMetadata(entry["link"])
-                if "searchChip" in metadata:
-                    entry["chip"] = metadata["searchChip"]
+    SearchChips.cache_clear()
+    searchChips = SearchChips()
+    for entry in newDatabase:
+        if entry.get("link") in searchChips and not entry["link"].startswith("indexes/AllExcerpts"):
+            entry["chip"] = searchChips[entry["link"]]
                     
 
     characters = set()

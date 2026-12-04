@@ -602,6 +602,11 @@ class QueryChip(NamedTuple):
     def __str__(self):
         return "_".join((self.icon,self.name,self.flags,self.query))
 
+    @staticmethod
+    def FromEncodedUrl(urlQuery: str) -> QueryChip:
+        icon,name,flags,query = urlQuery.split("_",maxsplit=4)
+        return QueryChip(name,query,icon,flags)
+
 def EncodeSearchQuery(query: str) -> str:
     """Encode special URL characters (?=#&:) as other characters to make URL decoding more robust."""
 

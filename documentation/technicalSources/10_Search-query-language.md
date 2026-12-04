@@ -1,23 +1,8 @@
 [Abhayagiri library](photo:Abhayagiri library.jpg)
 
+Please read the [basic search instructions](../search/Search-instructions.html) before continuing. This guide begins with simple examples which can often be implemented more easily using [search filters](../search/Search-instructions.html#search-filters) and goes on to more complicated examples.
 
-The [search page](../search/Text-search.html?featured=&relevant=) allows one to search excerpts for text, tags, and teachers. One can narrow the search to specific kinds of teaching or events. Simple queries are easy, but more complex searches require an understanding of how the search engine works. Read this page only as far as you need to and then start searching.
-
-The December 2024 release adds a "Search all" button which simultaneously searches key topics, subtopics, tags, teachers, events, and excerpts. Most of the documentation below still applies.
-
-The June 2025 release adds a floating search bar to the main menu. Pressing '/' brings up the floating search bar from anywhere in a page.
-
-## Searching for text
-
-To search for text, tags, or teachers, simply type the text into the search bar.
-
-By default the search finds text within words. To find whole words only, enclose the word in double quotes. To find a phrase, enclose the phrase in double quotes.
-
-For example, searching for `Thai` finds both Thai and Thailand, but searching for `"Thai"` finds only Thai.
-
-## Sorting by relevance
-
-The December 2025 release attempts to prioritize the most useful search results. It does this by moving featured excerpts and excerpts which match text search terms in the most relevant places to the top of the results page. These features can be turned off by deselecting the appropriate check boxes on the search page. If neither check box is selected, excerpts are listed in chronological order.
+A good way to get started with the query language is to press the '<>' button on the search page to see the search query corresponding to a given filter.
 
 ## Searching for tags
 
@@ -57,23 +42,23 @@ Search for excepts containing an indirect quote and the characters 'Thai': `#Ind
 
 Excerpt kinds are grouped into categories as follows:
 
-__`Questions`__: `Question`, `Response`, `FollowUp`
+__`Questions`__: `Question`, `Response`, `Follow-Up`
 <br>
-__`Stories`__: `Story`, `Recollection`
+__`Stories`__: `Story`, `Story-from`, `Recollection`
 <br>
-__`Teachings`__: `Teaching`, `Reflection`, `Simile`, `DhammaTalk`
+__`Teachings`__: `Teaching`, `Teaching-from`, `Reflection`, `Reflection-from`, `Simile`, `Simile-from`, `Dhamma-Talk`
 <br>
-__`Quotes`__: `Quote`, `IndirectQuote`
+__`Quotes`__: `Quote`, `Indirect-Quote`
 <br>
-__`Meditations`__: `MeditationInstruction`, `GuidedMeditation`, `Chanting`
+__`Meditations`__: `Meditation-Instruction`, `Meditation-Instruction-from`, `Guided-Meditation`, `Chanting`
 <br>
-__`Readings`__: `Reading`
+__`Readings`__: `Reading`, `Reading-group`
 <br>
 __`References`__: `Reference`, `Sutta`, `Vinaya`, `Commentary`
 <br>
 __`Other`__: `Comment`, `Discussion`, `Note`, `Summary`, `Other`
 <br>
-__`Attribution`__: `ReadBy`, `TranslatedBy`
+__`Attribution`__: `Read-By`, `Translated-By`
 
 Use an ampersand (&) before the category name to search for excerpts in that category.
 
@@ -113,13 +98,15 @@ To go beyond the recipies above, it is necessary to understand the search engine
 
 is converted into these five blobs:
 
-1. `^could you please explain about the death process...how quickly does rebirth occur?^{ajahn pasanno}[death]+[rebirth]//[recollection/death][delusion][self-identity view][recollection][impermanence][not-self][theravada][history/early buddhism][sutta][vajrayana][clinging][culture/thailand][chanting][goodwill][relinquishment][ceremony/ritual][kamma]|#question#verylong#&questions&@metta2008@s01@e3@`
-2. `^chanting book p 55: five recollections; chanting book p 12: the body is impermanent...^{}//[similes][craving][rebirth]|#reference#&references&`
-3. `^fire blown by the wind sn-44.9: kutuhalasala sutta^{ajahn pasanno}//[similes]|#simile#&teachings&`
+1. `^could you please explain about the death process? ... how quickly does rebirth occur?^{ajahn pasanno}[death]+[rebirth]//[recollection/death][delusion][self-identity view][recollection][impermanence][not-self][theravada][history/early buddhism][sutta][vajrayana][clinging][culture/thailand][chanting][goodwill][relinquishment][ceremony/ritual][kamma]|#question#verylong#&questions&@metta2008@s01@e03@`
+2. `^chanting book p.55: five recollections; chanting book p.12: the body is impermanent. ...^{}//[craving][rebirth]|#reference#&references&%amaravati-chanting-book%amaravati-chanting-book%`
+3. `^fire blown by the wind sn-44.9: kutuhalasala sutta^{ajahn pasanno}//[similes]|#simile#&teachings&$sn44.9$`
 4. `^a former monk asks ajahn chah about working with dying people to give them the opportunity for wholesome rebirth.^{ajahn pasanno}//[ajahn chah][death]+[teachers][rebirth][fierce/direct teaching]|#story#&stories&`
-5. `^i practice dying. the dalai lama^{ajahn pasanno}//[dalai lama][recollection/death]|#indirectquote#&quotes&`
+5. `^i practice dying. the dalai lama^{ajahn pasanno}//[dalai lama][recollection/death]|#indirect-quote#&quotes&`
 
-The format of each blob can be informally represented as: `^text^{teachers}[qTags]//[aTags]|#kind#duration#&category&@eventCode@sNN@xNN@`.
+The format of each blob can be informally represented as: `^text^{teachers}[qTags]//[aTags]|#kind#duration#&category&references@eventCode@sNN@xNN@`.
+
+`references` is a string that combines referenced suttas and books. Suttas are surrouned by `$` characters, e.g. `$sn44.9$`. Books are surrounded by `%` characters and dashes replace spaces, e.g. `%amaravati-chanting-book%`. If no suttas or books are referenced, `references` is blank.
 
 `sNN` is the zero-padded session number, so Session 1 is `s01`; `xNN` is the zero-padded excerpt number. `[qTags]` and `@eventCode@sNN@` do not appear in annotations. Text-only searches match text on the left of the `|` separator symbol. To match `kind`, `duration`, `category`, and `eventCode`, the query must include the symbols `#`, `&`, or `@`.
 
@@ -137,9 +124,9 @@ The search engine implements the following wildcard characters:
 
 `*` matches any number of characters except those with special meaning
 
-`$` matches a word boundary
+`=` matches a word boundary
 
-Spaces divide individual search strings except for groups of characters enclosed in double quotes. Characters enclosed in double quotes only match word boundaries, but this can be changed using `*`. For example, `"Thai*"` and `$Thai` are equivalent queries.
+Spaces divide individual search strings except for groups of characters enclosed in double quotes. Characters enclosed in double quotes only match word boundaries, but this can be changed using `*`. For example, `"Thai*"` and `=Thai` are equivalent queries.
 
 Search terms enclosed in backticks are raw regular expressions, e.g. `` `@.*200[0-9]` `` finds all excerpts from events in the decade starting in 2000. [regexr.com](https://regexr.com/) is a good reference and playground for building regular expressions.
 

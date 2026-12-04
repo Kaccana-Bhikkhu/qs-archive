@@ -2272,6 +2272,9 @@ def SearchMenu(searchDir: str) -> Html.PageDescriptorMenuItem:
     gSitemap.RegisterPageQuery(pageInfo.file,"featured=&relevant=")
     searchMenu = [(pageInfo.AddQuery("_keep_query"), searchPage)]
 
+    for page in Document.RenderDocumentationFiles("search",searchDir):
+        searchMenu.append((page.info.AddQuery("_keep_query"),page))
+
     featuredPageName = "Featured.html"
     featuredExcerptPageInfo = Html.PageInfo("Daily featured excerpts",Utils.PosixJoin(searchDir,featuredPageName),titleIB="Featured excerpts")
     featuredHtml = Utils.ReadFile(Utils.PosixJoin(gOptions.pagesDir,"templates",featuredPageName))
@@ -2451,7 +2454,7 @@ def DocumentationMenu(directory: str,makeMenu = True,
         return Document.RenderDocumentationFiles(directory,"about",html = True)
 
     aboutMenu = []
-    for page in QuietRender():
+    for page in Document.RenderDocumentationFiles(directory,"about",html = True):
         if makeMenu:
             if not aboutMenu:
                 if specialFirstItem:

@@ -8,7 +8,7 @@
     - [Q & A with Dr. Manijeh Motaghy](event:MValley2020)
     - [Thanksgiving Retreat 2020](event:TG2020) -- unfortunate audio glitches make Ajahn Pasanno's Q&A sessions unusable
     - Upāsika Day [Dāna Pārami](event:UD2026-3)
- - Search filters
+ - Search filters, e.g. [Very short featured excerpts](filterx:indexes/AllExcerpts-featured.html||clock_Duration: Very short [< 1 minute]__#veryshort)
 
 
 ## Content
@@ -17,10 +17,10 @@ $!int(Database.ExcerptDuration(gDatabase["excerpts"]).total_seconds() // 36_000)
 hours of audio. The December 2026 release includes all historical recordings that Ajahn Kaccāna could find aside from Winter Retreats which he does not intend to transcribe. The Archive continues to grow as recent teachings are included. The details of what's here are as follows:
 
 ### [Thanksgiving Retreats](../indexes/EventsBySeries.html#thanksgiving-retreats)
-The seven Thanksgiving Retreats between 2010 and 2016 featured daily Q&A sessions with Ajahn Pasanno. The Archive includes these in full (over 900 questions) as well as the single Q&A session from the 2004 retreat co-led with Gloria Taraniya. The 2020 and 2021 online retreats are also included.
+The seven Thanksgiving Retreats between 2010 and 2016 featured daily Q&A sessions with Ajahn Pasanno. The Archive includes these in full (over 900 questions) as well as the single Q&A session from the 2004 retreat co-led with Gloria Taraniya. The 2020 and 2021 retreats in which multiple Abhayagiri teachers take turns answering questions from online participants are also included.
 
 ### [Winter Retreats](../indexes/EventsBySeries.html#winter-retreats)
-Ajahn Pasanno's detailed [2005 Ānāpānasati teachings](event:WR2005-1) and the [2014](event:WR2014), [2015](event:WR2015), and [2016](event:WR2016) Winter Retreats are included in the Archive. The [2013 Winter Retreat](event:WR2013) is halfway done. A series of interviews and discussions with Ajahn Pasanno at the end of the 2018 Winter Retreat is included as [The Teaching and the Training](event:WR2018-2). Audio recordings are available of many more Winter Retreats on [abhayagiri.org](https://www.abhayagiri.org/talks/collections/1-winter-retreats). Ajahn Pasanno and Ajahn Amaro read from _[The Island](The Island)_ during Amaravati's 2025 Winter Retreat and the following months; the [first 60 sessions](event:WR2025) are now included in the Archive.
+Ajahn Pasanno's detailed [2005 Ānāpānasati teachings](event:WR2005-1) and the [2013](event:WR2013), [2014](event:WR2014), [2015](event:WR2015), and [2016](event:WR2016) Winter Retreats are included in the Archive. A series of interviews and discussions with Ajahn Pasanno at the end of the 2018 Winter Retreat is included as [The Teaching and the Training](event:WR2018-2). Ajahn Pasanno and Ajahn Amaro read from _[The Island](The Island)_ during Amaravati's 2025 Winter Retreat and the following months; the [first 60 sessions](event:WR2025) are now included in the Archive. Audio recordings are available of many more Winter Retreats on [abhayagiri.org](https://www.abhayagiri.org/talks/collections/1-winter-retreats).
 
 ### [Spirit Rock Daylongs](../indexes/EventsBySeries.html#spirit-rock-daylongs)
 Eight daylong events led by Ajahn Pasanno at Spirit Rock Meditation Center from 2010 to 2024 are included in the Archive.
@@ -99,7 +99,7 @@ All teachers have given consent for their [2001 Ajahn Chah Conference](event:Cha
      - [What Luang Por Chah Taught](event:Sunday2025-1).
  - Color icons represent each key topic.
  - Can be installed as a progressive web app (but has no offline capability).
- - [Advanced search features](about:search-instructions#advanced-searching): negation and regular expressions.
+ - [Advanced search features](about:Search-query-language#advanced-searching): negation and regular expressions.
 ### September 2025 release:
  - New content:
      - [2016 Winter Retreat](event:WR2016): All except four sessions are included
@@ -118,11 +118,11 @@ All teachers have given consent for their [2001 Ajahn Chah Conference](event:Cha
  - New content:
      - [2013 Winter Retreat](event:WR2013): The first 27 sessions are now available.
      - [Upāsika Day 2017: Becoming the Buddha](event:UD2017-1).
- - Search results are [sorted by relevance](about:search-instructions#sorting-by-relevance).
+ - Search results are [sorted by relevance](../search/Search-instructions.html#sorting-by-relevance).
  - Display special excerpts on the homepage on significant anniversaries.
  - Link to Bhante Buddharakkhita's tranlsation of the [Dhammapada](../texts/Dhp.html) and John D. Ireland's translation of the [Itivuttaka](../texts/Iti.html).
  - Ctrl-click on suttas to link to [SuttaCentral Express](https://suttacentral.express).
- - [Boolean search operators](about:search-instructions#boolean-search-operations).
+ - [Boolean search operators](about:Search-query-language#boolean-search-operations).
 ### May 2026 release:
  - New content:
      - [2010](event:TG2010), [2011](event:TG2011), and [2012](event:TG2011) Thanksgiving Retreat Q&A sessions

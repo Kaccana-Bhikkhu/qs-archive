@@ -20,8 +20,8 @@
     "md5": "bc608c2700f428f9cc98999389e13e87"
   },
   "indexes/Tags_print.html": {
-    "_modified": "2026-11-22 08:37:00.000000",
-    "md5": "c9b8de9ad194b6336311901154d40b2d"
+    "md5": "aa145e54704a294d4839032095606440",
+    "_modified": "2026-12-04 09:27:26.000000"
   },
   "drilldown/root.html": {
     "_modified": "2026-11-22 08:37:00.000000",
@@ -36,12 +36,12 @@
     "md5": "26955fcae6e82e3dbecea1e4fea8f91f"
   },
   "indexes/SortedTags_print.html": {
-    "_modified": "2026-11-22 08:37:00.000000",
-    "md5": "e27689dd7e7548468739d4691526ea85"
+    "md5": "f2ccde7f7a36b399600ae41ac5a20ad9",
+    "_modified": "2026-12-04 09:27:26.000000"
   },
   "indexes/AlphabeticalTags_print.html": {
-    "_modified": "2026-11-22 08:37:00.000000",
-    "md5": "69fcc9cb74b21c8bf90f22b0329563b3"
+    "md5": "6cb0e53defd743bb73a76f5f595fbc07",
+    "_modified": "2026-12-04 09:27:26.000000"
   },
   "indexes/AlphabeticalTags.html": {
     "_modified": "2026-11-22 08:37:00.000000",
@@ -385,8 +385,8 @@
     "_modified": "2026-11-24 13:58:00.000000"
   },
   "sitemap.xml": {
-    "md5": "e2420580f9904954e046bbf1c35d2c1e",
-    "_modified": "2026-12-03 14:49:08.000000"
+    "md5": "c5a9e4217cea82c9189ea76aca36fd8e",
+    "_modified": "2026-12-05 17:17:54.000000"
   },
   "index.html": {
     "md5": "5de9fc92901d63a0bdd81c64dd1d3640",
@@ -18775,52 +18775,48 @@
     "_modified": "2026-11-24 13:58:28.000000"
   },
   "search/Text-search.html": {
-    "md5": "e3ccbd2150fb66b327f3d66aa9baad85",
-    "_modified": "2026-11-24 12:29:16.000000"
+    "md5": "1a6bd8da2cc581298969d43fa721d150",
+    "_modified": "2026-12-04 09:00:40.000000"
   },
   "about/Introduction.html": {
-    "md5": "40c6babfea0dfc9b8303850838f3ca72",
-    "_modified": "2026-12-03 14:49:42.000000"
+    "md5": "011a77c1991760d208b465acc67c0214",
+    "_modified": "2026-12-05 17:17:54.000000"
   },
   "about/Event-series.html": {
-    "md5": "f1eadb5136825795a3b14e90e0d7cc69",
-    "_modified": "2026-11-22 08:38:24.000000"
+    "md5": "a641cf16e510d120ac9e957f2f94acba",
+    "_modified": "2026-12-04 09:18:30.000000"
   },
   "about/Overview.html": {
-    "md5": "6449e49224d2ce7904b3affcf9e5654e",
-    "_modified": "2026-11-22 08:38:24.000000"
+    "md5": "6b10fc8e23b06df2ce9d7bafc6c780a9",
+    "_modified": "2026-12-04 09:34:30.000000"
   },
   "about/Tags.html": {
-    "md5": "f3b382cd0f6715799db5bcbf64376821",
-    "_modified": "2026-11-22 08:38:24.000000"
+    "md5": "d5b426282a9dc63465eea60a5f97f454",
+    "_modified": "2026-12-04 09:18:30.000000"
   },
   "about/Status.html": {
-    "md5": "f64df390df9e06ffff8aede833d7e899",
-    "_modified": "2026-12-03 14:49:42.000000"
+    "md5": "7e8d35a37344cc2cafb7dba1c09696d1",
+    "_modified": "2026-12-04 09:40:04.000000"
   },
   "about/Want-to-help.html": {
-    "md5": "b9733f69cdfb4b408b82b41fb9d40efb",
-    "_modified": "2026-11-22 08:38:24.000000"
+    "md5": "54427fe6076ec1bbf80037405da95db2",
+    "_modified": "2026-12-04 09:18:30.000000"
   },
   "about/Credits.html": {
-    "md5": "08dc83fea75a0be8ca8246b238506bd6",
-    "_modified": "2026-11-22 08:38:24.000000"
+    "md5": "5a581155f5929320b099751c71bdf0d1",
+    "_modified": "2026-12-04 09:18:30.000000"
   },
   "about/Contact.html": {
-    "md5": "b826a4b3b37c7463285746a3e233a76d",
-    "_modified": "2026-11-22 08:38:24.000000"
-  },
-  "about/Search-instructions.html": {
-    "md5": "27c46678950c8c185f9c2bc46df20763",
-    "_modified": "2026-12-03 14:49:42.000000"
+    "md5": "1da1c8f514634bcef4b2bd480d898f6b",
+    "_modified": "2026-12-04 09:18:30.000000"
   },
   "about/License.html": {
-    "md5": "d75f43eb41d782275799d8169a785e9f",
-    "_modified": "2026-12-03 14:49:42.000000"
+    "md5": "682146a5a81e3d7fea2ffc27085f2cd0",
+    "_modified": "2026-12-04 09:18:30.000000"
   },
   "about/Version-list.html": {
-    "md5": "a0d0694be2348a1eac4303680b079fec",
-    "_modified": "2026-12-03 14:49:42.000000"
+    "md5": "3650f8a9329275914878c3450cb69c53",
+    "_modified": "2026-12-04 09:18:30.000000"
   },
   "indexes/AllExcerpts.html": {
     "md5": "ef0df5ac9d07913c62a2488efec2a251",
@@ -19567,8 +19563,8 @@
     "_modified": "2026-11-24 13:57:48.000000"
   },
   "indexes/DeficientTags_print.html": {
-    "_modified": "2026-11-22 08:37:00.000000",
-    "md5": "34eaa2a4fe68b73f67fd58033cbc7ba7"
+    "md5": "cc800104df63a4b301d34fa5682c7e06",
+    "_modified": "2026-12-04 09:27:26.000000"
   },
   "tags/relics-relevant.html": {
     "searchChip": "tag_Relics – Most relevant__&(|([Relics]+ [Relics]// ~([Relics] |(&Quotes& &Stories&))) !#-)",
@@ -19690,8 +19686,8 @@
     "_modified": "2026-11-24 13:58:34.000000"
   },
   "search/Featured.html": {
-    "md5": "7073c3a08e1647e61837dd8cdcf5a742",
-    "_modified": "2026-11-24 12:29:16.000000"
+    "md5": "0ebaaac361b80c32c81ea74aa3a9ba2a",
+    "_modified": "2026-12-03 15:38:24.000000"
   },
   "books/abhayagiri-chanting-book.html": {
     "searchChip": "book-open_Abhayagiri Chanting Book (2010)__%abhayagiri-chanting-book%",
@@ -19974,8 +19970,8 @@
     "_modified": "2026-11-22 08:38:30.000000"
   },
   "about/09_Search-instructions.html": {
-    "md5": "47b8776fb022d90889fc3ee904092c71",
-    "_modified": "2026-11-22 08:38:30.000000"
+    "md5": "f4c064d2589988bddf098640d1948d57",
+    "_modified": "2026-12-04 09:27:26.000000"
   },
   "about/10_Acknowledgements.html": {
     "md5": "b69735e7b51c2ee775257941df5c1dd2",
@@ -26491,5 +26487,17 @@
     "searchChip": "Cluster.png_Mindfulness of feeling and mind – Texts__~(|([Mindfulness of dhammas] [Mindfulness of feeling] [Mindfulness of mind]) |(#Commentary# #Sutta# #Vinaya#))",
     "md5": "b254e8f7a11c5242703feb5e5742dc03",
     "_modified": "2026-11-24 13:56:48.000000"
+  },
+  "search/Search-instructions.html": {
+    "md5": "65be1e887edabeefa5438dcb920ef32f",
+    "_modified": "2026-12-04 10:00:08.000000"
+  },
+  "about/Search-query-language.html": {
+    "md5": "58b6e9e080f24d0aea66ac3800fdb1b1",
+    "_modified": "2026-12-05 17:17:54.000000"
+  },
+  "about/Search-instructions.html": {
+    "md5": "f4c064d2589988bddf098640d1948d57",
+    "_modified": "2026-12-04 09:27:26.000000"
   }
 }

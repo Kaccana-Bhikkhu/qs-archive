@@ -16,6 +16,7 @@ import Suttaplex
 import Html2 as Html
 import urllib.parse
 import BuildReferences
+import SetupAutoComplete
 
 def FStringToPyratemp(fString: str) -> str:
     """Convert a template in our psuedo-f string notation to a pyratemp template"""
@@ -808,7 +809,7 @@ def LinkSubpages(ApplyToFunction:Callable = ApplyToBodyText,pathToPages:str = ".
 
     tagTypes = {"tag","drilldown"}
     excerptTypes = {"event","excerpt","session"}
-    pageTypes = Utils.RegexMatchAny(tagTypes.union(excerptTypes,{"teacher","about","image","photo","player","topic","cluster","search"}))
+    pageTypes = Utils.RegexMatchAny(tagTypes.union(excerptTypes,{"teacher","about","image","photo","player","topic","cluster","search","filter","filterx"}))
     linkRegex = r"\[([^][]*)\]\(" + pageTypes + r":([\"'`]?)(.*?)\3\)"
 
     def SubpageSubstitution(matchObject: re.Match) -> str:
@@ -912,6 +913,28 @@ def LinkSubpages(ApplyToFunction:Callable = ApplyToBodyText,pathToPages:str = ".
         elif pageType == "search":
             linkTo = Filter.SearchQuery(fullLink).SearchPageLink().replace("../","")
             hashTag = ""
+        elif pageType.startswith("filter"):
+            chips = []
+            chipTexts = fullLink.split("||")
+            for chipText in chipTexts: # Multiple chips are separated by '||'
+                if chipText.endswith(".html"):
+                    try:
+                        chipText = SetupAutoComplete.SearchChips()[chipText]
+                    except KeyError:
+                        Alert.error("File",chipText,"is not associated with a search chip.")
+                if len(chipText.split("_")) >= 4:
+                    chips.append(Filter.QueryChip.FromEncodedUrl(chipText))
+                else:
+                    Alert.error(chipText,"is not a properly-formatted search chip (icon_name_flags_query).")
+
+            if len(chips) == len(chipTexts):
+                linkTo = Filter.SearchQuery(filters=chips).SearchPageLink().replace("../","")
+                linkTo = Utils.PosixJoin(pathToPages,linkTo)
+                if not pageType.endswith("x"):
+                    text = Html.Icon(chips[0].icon,iconClass = "small-icon") + text
+                return Html.Tag("a",{"href":linkTo})(text)
+            else:
+                Alert.error(repr(chipTexts),"contains one or more improperly constructed search chips.")
 
         if linkTo:
             path = Utils.PosixJoin(pathToPages if linkToPage else pathToHome,linkTo)
@@ -968,7 +991,10 @@ def LinkReferences() -> None:
         image - Link to images in pagesDir/images
         photo - Link to photos in pagesDir/images/photos
         topic - Link to the subtopic page corresponding to this tag
-        topicList - Link to the topic list page specified by this topic code"""
+        cluster - Link to the cluster page specified by this tag
+        search - Link to the search page with this query
+        filter - Link to the search page with the specified filter(s); filters are separated by ||.
+                Filters are specified either by a filename (tags/human.html) or an URL query chip (tag_Human__[Human])."""
 
     LinkSubpages()
     LinkKnownReferences()

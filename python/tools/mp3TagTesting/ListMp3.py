@@ -105,7 +105,7 @@ for dirpath,dirnames,filenames in treeIterator:
     for filename in sorted(filenames):
         path = os.path.join(dirpath,filename)
         if filename.lower().endswith(".mp3"):
-            # print(os.path.join(options.directory,fileName))
+            # print(os.path.join(options.directory,filename))
             mp3File = MP3(path)
             duration = timedelta(seconds=mp3File.info.length)
             bitRate = f"{mp3File.info.bitrate / 1000} kbps"
@@ -122,3 +122,6 @@ for dirpath,dirnames,filenames in treeIterator:
                 print('\t'.join((filename,TimeDeltaToStr(duration,1),bitRate,str(clips),str(splitMethod))))
             if clips:
                 CheckDuration(filename,clips[0],duration)
+
+if not options.verbose:
+    print("Note: use the --verbose flag to print a line for every file.")
