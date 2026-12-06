@@ -35,6 +35,7 @@ class ReferenceItem(TypedDict):
 class ReferenceLinkDatabase(TypedDict):
     """Stores links to reference pages. All dictionary values are filenames relative to
     pages/, e.g. books/being-dharma.html."""
+    category:dict[str,ReferenceItem]  # Keys 'Sutta', 'Vinaya', 'Commentary', and 'Modern'
     text: dict[str,ReferenceItem]     # Keys of the form 'SN 12.15'
     author: dict[str,ReferenceItem]   # Keys given by teacher code, e.g. 'AP'
     book: dict[str,ReferenceItem]     # Keys match those in gDatabase["reference"],
@@ -156,6 +157,9 @@ class TextReference(NamedTuple):
         matchObject = re.match(suttaMatch,reference)
         numbers = [int(n) for n in (matchObject[2],matchObject[3],matchObject[4]) if n]
         text = "Kd" if matchObject[1] == "Mv" else matchObject[1] # Mv is equivalent to Kd
+
+        if text not in gDatabase["text"]:
+            raise ValueError(f"'{text}' is not an abbreviated text name.")
 
         # For texts referenced by PTS verse, convert verse numbers to sections
         if len(numbers) == 1 and text in TextGroupSet("ptsVerses") and text in TextGroupSet("doubleRef") and matchObject[5] != "section" and not preferVagga:
@@ -412,6 +416,8 @@ class BookReference(NamedTuple):
         """Create this object from a string of form 'Title|page'."""
         parts = reference.split("|")
         abbreviation = parts[0].lower()
+        if abbreviation not in gDatabase["reference"]:
+            raise ValueError(f"Cannot find book '{abbreviation}'.")
         author = gDatabase["reference"][abbreviation]["author"]
         if author:
             author = author[0]
@@ -630,14 +636,14 @@ def RegisterReference(reference: Reference|str,link: str,count: int) -> None:
 
     global gNewReferences
     if gNewReferences is None:
-        gNewReferences = ReferenceLinkDatabase(text={},author={},book={})
+        gNewReferences = ReferenceLinkDatabase(category={},text={},author={},book={})
 
     if isinstance(reference,Reference):
         key = reference.Key()
         kind = reference.Kind()
     else:
         key = reference
-        kind = "text" if link.startswith("texts/") else "book"
+        kind = "category"
 
     if key:
         gNewReferences[kind][key] = ReferenceItem(link=link,count=count)

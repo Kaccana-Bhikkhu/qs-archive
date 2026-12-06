@@ -79,6 +79,7 @@ PosixJoin = posixpath.join
 PosixSplit = posixpath.split
 PosixRelpath = posixpath.relpath
 PosixNorm = posixpath.normpath
+PosixAbs = posixpath.abspath
 
 def RemoveHtmlTags(html: str,removeSpecialChars: bool = False) -> str:
     "Removes html tags. If removeSpecialChars, also removes escaped characters, e.g. &amp;"

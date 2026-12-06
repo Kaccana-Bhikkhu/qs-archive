@@ -46304,7 +46304,7 @@
       "fTagOrder": [
         200
       ],
-      "fTagOrderFlags": "E",
+      "fTagOrderFlags": "T",
       "annotations": [],
       "tags": [
         "Investigation of states",
@@ -209172,6 +209172,1616 @@
       ]
     },
     {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 0,
+      "fileNumber": 0,
+      "kind": "Reading group",
+      "flags": "",
+      "text": "",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Reading",
+          "flags": "2",
+          "text": "[_The Island_](), Chapter 18, pp. [302](The Island p. 302).",
+          "teachers": [
+            "AP",
+            "AA"
+          ],
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf\" target=\"_blank\" data-alt-href=\"../books/the-island.html\"><em>The Island</em></a> by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-amaro.html\">Ajahn Amaro</a>, Chapter 18, pp. <a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf#page=301\" target=\"_blank\" data-alt-href=\"../books/the-island.html\">302</a>. ",
+          "books": [
+            "The Island",
+            "The Island|302"
+          ]
+        },
+        {
+          "kind": "Read by",
+          "flags": "",
+          "text": "",
+          "teachers": [
+            "AP"
+          ],
+          "indentLevel": 2,
+          "body": ""
+        },
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "MN 44.1-12: The Shorter Series of Questions and Answers.",
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/mn44/en/sujato?reference=main#1.1\" target=\"_blank\" data-alt-href=\"../texts/MN44.html\">MN 44.1-12</a>: The Shorter Series of Questions and Answers.",
+          "texts": [
+            "MN 44.1"
+          ]
+        },
+        {
+          "kind": "Note",
+          "flags": "-",
+          "text": "The next session in which Ajahn Pasanno finishes reading MN 44 was not recorded.",
+          "indentLevel": 2,
+          "body": "<b>Note:</b> The next session in which Ajahn Pasanno finishes reading <a href=\"https://suttacentral.express/mn44/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/MN44.html\">MN 44</a> was not recorded.",
+          "texts": [
+            "MN 44"
+          ]
+        }
+      ],
+      "tags": [],
+      "qTagCount": 0,
+      "duration": "57:36.3",
+      "body": "[<span class=\"session-excerpt-header\">Session</span>] <b>Readings</b>{attribution}:",
+      "attribution": " by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>"
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 1,
+      "fileNumber": 1,
+      "kind": "Question",
+      "flags": "",
+      "text": "What does the relationship between clinging and the Five Aggregates described in MN 44.6 mean?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "SN 56.11: Dhammacakkappavattana Sutta ([Chanting book translation](Chanting Book V2 p. 2)).",
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/sn56.11/en/bodhi\" target=\"_blank\" data-alt-href=\"../texts/SN56_11.html\">SN 56.11</a>: Dhammacakkappavattana Sutta (<a href=\"https://www.abhayagiri.org/media/books/Chanting-Book-Vol-2-Web.pdf#page=11\" target=\"_blank\" data-alt-href=\"../books/chanting-book-v2.html\">Chanting book translation</a>).",
+          "books": [
+            "Chanting Book V2|2"
+          ],
+          "texts": [
+            "SN 56.11"
+          ]
+        }
+      ],
+      "tags": [
+        "Clinging",
+        "Aggregates",
+        "Elements",
+        "Volitional formations",
+        "Self-identity view",
+        "Suffering"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "7:00",
+          "9:56"
+        ]
+      ],
+      "duration": "2:56",
+      "mirror": "local",
+      "body": "“What does the relationship between clinging and the Five Aggregates described in <a href=\"https://suttacentral.express/mn44/en/sujato?reference=main#6.1\" target=\"_blank\" data-alt-href=\"../texts/MN44.html\">MN 44.6</a> mean?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "MN 44.6"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 2,
+      "fileNumber": 2,
+      "kind": "Question",
+      "flags": "",
+      "text": "When we say identity with the personality, that means seeing an 'I' in the aggregates?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Self-identity view",
+        "Personality",
+        "Aggregates",
+        "Impermanence",
+        "Conventions",
+        "Ajahn Chah"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "9:57",
+          "12:08"
+        ]
+      ],
+      "duration": "2:11",
+      "mirror": "local",
+      "body": "“When we say identity with the personality, that means seeing an &lsquo;I&rsquo; in the aggregates?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 3,
+      "fileNumber": 3,
+      "kind": "Question",
+      "flags": "",
+      "text": "I read that we need to let go of attavāda, of the belief in self or soul for stream entry. I thought that sakkāya-diṭṭhi and attavāda were different.",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Doctrine-of-self clinging",
+        "Stream entry",
+        "Self-identity view"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "12:26",
+          "13:10"
+        ]
+      ],
+      "duration": "0:44",
+      "mirror": "local",
+      "body": "“I read that we need to let go of attavāda, of the belief in self or soul for stream entry. I thought that sakkāya-diṭṭhi and attavāda were different.” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 4,
+      "fileNumber": 4,
+      "kind": "Reflection",
+      "flags": "d",
+      "text": "A lot of confidence comes for me in seeing change.",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Impermanence",
+        "Ajahn Pasanno",
+        "Faith",
+        "Fear",
+        "Restlessness and worry",
+        "Long-term practice",
+        "Relinquishment"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "26:29",
+          "27:45"
+        ]
+      ],
+      "duration": "1:16",
+      "mirror": "local",
+      "body": "<b>Reflection</b>{attribution}: A lot of confidence comes for me in seeing change.",
+      "attribution": " by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>"
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 5,
+      "fileNumber": 5,
+      "kind": "Question",
+      "flags": "",
+      "text": "Would you say that there were direct practices in the time that [fear and worry] was the clinging [for you] ... or was it more like an indirect practice that ripens over time and it's not so linear?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Fear",
+        "Restlessness and worry",
+        "Clinging",
+        "Ajahn Pasanno",
+        "Long-term practice",
+        "Mindfulness of body"
+      ],
+      "qTagCount": 5,
+      "clips": [
+        [
+          "$",
+          "27:45.5",
+          "29:31"
+        ]
+      ],
+      "duration": "1:45",
+      "mirror": "local",
+      "body": "“Would you say that there were direct practices in the time that [fear and worry] was the clinging [for you] &hellip; or was it more like an indirect practice that ripens over time and it&rsquo;s not so linear?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 6,
+      "fileNumber": 6,
+      "kind": "Question",
+      "flags": "dn",
+      "text": "How does [MN 44] end? Does the person become a stream enterer or an arahant?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [],
+      "qTagCount": 0,
+      "clips": [
+        [
+          "$",
+          "29:43.5",
+          "30:22"
+        ]
+      ],
+      "duration": "0:38",
+      "mirror": "local",
+      "body": "“How does [<a href=\"https://suttacentral.express/mn44/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/MN44.html\">MN 44</a>] end? Does the person become a stream enterer or an arahant?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "MN 44"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 7,
+      "fileNumber": 7,
+      "kind": "Reflection",
+      "flags": "s",
+      "text": "on the translation of samādhi while reading MN 44.12.",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Indirect quote",
+          "flags": "q",
+          "text": "The firm establishing of the mind.|how samādhi is translated into Thai",
+          "teachers": [
+            "AP"
+          ],
+          "tags": [
+            "Concentration",
+            "Translation",
+            "Thai"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Quote:</b>  “The firm establishing of the mind.” — how samādhi is translated into Thai."
+        }
+      ],
+      "tags": [
+        "Concentration",
+        "Translation",
+        "Thai",
+        "Language",
+        "Spaciousness"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "32:40",
+          "34:55"
+        ]
+      ],
+      "duration": "2:15",
+      "mirror": "local",
+      "body": "<b>Reflections</b>{attribution} on the translation of samādhi while reading <a href=\"https://suttacentral.express/mn44/en/sujato?reference=main#12.1\" target=\"_blank\" data-alt-href=\"../texts/MN44.html\">MN 44.12</a>.",
+      "attribution": " by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>",
+      "texts": [
+        "MN 44.12"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 8,
+      "fileNumber": 8,
+      "kind": "Question",
+      "flags": "d",
+      "text": "Do you think that striving is the right translation [of padhāna in MN 44.12]? That has a certain ...",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Translation",
+        "Right Effort",
+        "Bhikkhu Bodhi",
+        "Skillful qualities",
+        "Unskillful qualities"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "37:45",
+          "39:48"
+        ]
+      ],
+      "duration": "2:03",
+      "mirror": "local",
+      "body": "“Do you think that striving is the right translation [of padhāna in <a href=\"https://suttacentral.express/mn44/en/sujato?reference=main#12.1\" target=\"_blank\" data-alt-href=\"../texts/MN44.html\">MN 44.12</a>]? That has a certain &hellip;” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "MN 44.12"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 9,
+      "fileNumber": 9,
+      "kind": "Question",
+      "flags": "",
+      "text": "When we say perception, does that mean labelling?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Perception",
+        "Noting",
+        "Volitional formations",
+        "Memory"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "49:06",
+          "50:27"
+        ]
+      ],
+      "duration": "1:21",
+      "mirror": "local",
+      "body": "“When we say perception, does that mean labelling?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "excerptNumber": 10,
+      "fileNumber": 10,
+      "kind": "Question",
+      "flags": "d",
+      "text": "Do you say to stay with the body?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Mindfulness of body"
+      ],
+      "qTagCount": 1,
+      "clips": [
+        [
+          "$",
+          "50:33",
+          "51:35"
+        ]
+      ],
+      "duration": "1:02",
+      "mirror": "local",
+      "body": "“Do you say to stay with the body?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 62,
+      "excerptNumber": 0,
+      "fileNumber": 0,
+      "kind": "Reading group",
+      "flags": "",
+      "text": "",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Reading",
+          "flags": "s:2",
+          "text": "[_The Island_](), Chapter 18, pp. [303-306](The Island p. 303).",
+          "teachers": [
+            "AP",
+            "AA"
+          ],
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf\" target=\"_blank\" data-alt-href=\"../books/the-island.html\"><em>The Island</em></a> by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-amaro.html\">Ajahn Amaro</a>, Chapter 18, pp. <a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf#page=302\" target=\"_blank\" data-alt-href=\"../books/the-island.html\">303-306</a>. ",
+          "books": [
+            "The Island",
+            "The Island|303"
+          ]
+        },
+        {
+          "kind": "Read by",
+          "flags": "",
+          "text": "",
+          "teachers": [
+            "AP"
+          ],
+          "indentLevel": 2,
+          "body": ""
+        },
+        {
+          "kind": "Reading",
+          "flags": "2-",
+          "text": "_Being Dharma_ pp. 166-167.",
+          "teachers": [
+            "AChah"
+          ],
+          "tags": [],
+          "indentLevel": 2,
+          "body": "<a href=\"../books/being-dharma.html\"><em>Being Dharma</em></a> by <a href=\"../teachers/ajahn-chah.html\">Ajahn Chah</a>, pp. 166-167 (commercial). ",
+          "books": [
+            "Being Dharma|166"
+          ]
+        },
+        {
+          "kind": "Read by",
+          "flags": "",
+          "text": "",
+          "teachers": [
+            "AP"
+          ],
+          "indentLevel": 3,
+          "body": ""
+        },
+        {
+          "kind": "Sutta",
+          "flags": "s-",
+          "text": "SN 22.1; SN 24.1; MN 78.11.",
+          "tags": [],
+          "indentLevel": 2,
+          "body": "<b>Suttas:</b> <a href=\"https://suttacentral.express/sn22.1/en/bodhi\" target=\"_blank\" data-alt-href=\"../texts/SN22_1.html\">SN 22.1</a>; <a href=\"https://suttacentral.express/sn24.1/en/sujato\" target=\"_blank\">SN 24.1</a>; <a href=\"https://suttacentral.express/mn78/en/sujato?reference=main#11.1\" target=\"_blank\">MN 78.11</a>.",
+          "texts": [
+            "SN 22.1",
+            "SN 24.1",
+            "MN 78.11"
+          ]
+        },
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "SN 22.1: Nakulapitā Sutta.",
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/sn22.1/en/bodhi\" target=\"_blank\" data-alt-href=\"../texts/SN22_1.html\">SN 22.1</a>: Nakulapitā Sutta.",
+          "texts": [
+            "SN 22.1"
+          ]
+        }
+      ],
+      "tags": [],
+      "qTagCount": 0,
+      "duration": "56:11.2",
+      "body": "[<span class=\"session-excerpt-header\">Session</span>] <b>Readings</b>{attribution}:",
+      "attribution": " by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>"
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 62,
+      "excerptNumber": 1,
+      "fileNumber": 1,
+      "kind": "Question",
+      "flags": "",
+      "text": "I understood with stream entry that you don't identify with the self as the body anymore, but still greed and hatred are not significantly diminished ...? What are they referring to by greed and hatred?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "SN 13.1: The amount of suffering a stream enterer has relinquished.",
+          "tags": [
+            "Stream entry",
+            "Suffering",
+            "Similes"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/sn13.1/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/SN13.html#sn-13-1\">SN 13.1</a>: The amount of suffering a stream enterer has relinquished.",
+          "texts": [
+            "SN 13.1"
+          ]
+        }
+      ],
+      "tags": [
+        "Stream entry",
+        "Greed",
+        "Aversion"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "24:10.5",
+          "27:25"
+        ]
+      ],
+      "duration": "3:14",
+      "mirror": "local",
+      "body": "“I understood with stream entry that you don&rsquo;t identify with the self as the body anymore, but still greed and hatred are not significantly diminished &hellip;? What are they referring to by greed and hatred?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 62,
+      "excerptNumber": 2,
+      "fileNumber": 2,
+      "kind": "Question",
+      "flags": "",
+      "text": "Where I'm stuck is that he doesn't regard the khandhas as self [SN 22.1.14], yet viññāṇa is sense consciousness, so what is doing the regarding?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Aggregates",
+        "Not-self",
+        "Consciousness",
+        "Discernment"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "27:32",
+          "28:43"
+        ]
+      ],
+      "duration": "1:11",
+      "mirror": "local",
+      "body": "“Where I&rsquo;m stuck is that he doesn&rsquo;t regard the khandhas as self [<a href=\"https://suttacentral.express/sn22.1/en/sujato?reference=main#14.1\" target=\"_blank\" data-alt-href=\"../texts/SN22_1.html\">SN 22.1.14</a>], yet viññāṇa is sense consciousness, so what is doing the regarding?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "SN 22.1.14"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 62,
+      "excerptNumber": 3,
+      "fileNumber": 3,
+      "kind": "Question",
+      "flags": "",
+      "text": "In vipassanā meditation, if sensations arise, I always thought you watched them without any sort of analysis. Whereas if you're having to look at them as pleasant, unpleasant, or neutral, you're already judging ...?",
+      "teachers": [
+        "AP",
+        "AKd"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Fragment",
+          "flags": "",
+          "startTime": "41:39",
+          "endTime": "47:40",
+          "text": "",
+          "indentLevel": 1,
+          "body": "<audio-chip src=\"../../audio/excerpts/WR2025/WR2025_S62_F04.mp3\" title=\"Readings from The Island, S62 E3.1\" data-title-link=\"events/WR2025.html#WR2025_S62_F03\" data-duration=\"361\"><a href=\"../../audio/excerpts/WR2025/WR2025_S62_F04.mp3\" download=\"Readings from The Island, S62 E3.1.mp3\">Download audio</a> (6:01)</audio-chip>"
+        },
+        {
+          "kind": "Teaching",
+          "flags": "1",
+          "text": "Investigation and contemplation form an integral part of the path.",
+          "teachers": [
+            "AP",
+            "AKd"
+          ],
+          "tags": [
+            "Discernment",
+            "Investigation of states",
+            "Jainism",
+            "Delusion"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Teaching</b>: Investigation and contemplation form an integral part of the path."
+        },
+        {
+          "kind": "Sutta",
+          "flags": "-",
+          "text": "DN 16.3.50: The 37 Wings to Awakening.",
+          "tags": [
+            "Aids to Awakening",
+            "Bases of Success",
+            "Factors of Awakening",
+            "Right Effort",
+            "Faculties"
+          ],
+          "indentLevel": 2,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/dn16/en/sujato?reference=main#3.50.1\" target=\"_blank\" data-alt-href=\"../texts/DN16.html\">DN 16.3.50</a>: The 37 Wings to Awakening.",
+          "texts": [
+            "DN 16.3.50"
+          ]
+        },
+        {
+          "kind": "Sutta",
+          "flags": "-",
+          "text": "AN 3.137: Vīriyavāda: a teaching of effort.",
+          "tags": [
+            "Right Effort"
+          ],
+          "indentLevel": 2,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/an3.137/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/AN3_137.html\">AN 3.137</a>: Vīriyavāda: a teaching of effort.",
+          "texts": [
+            "AN 3.137"
+          ]
+        }
+      ],
+      "tags": [
+        "Insight meditation",
+        "Feeling",
+        "Discernment",
+        "Self-identity view"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "39:00",
+          "47:40"
+        ]
+      ],
+      "duration": "8:40",
+      "fragmentFTags": [
+        "Discernment"
+      ],
+      "mirror": "local",
+      "body": "“In vipassanā meditation, if sensations arise, I always thought you watched them without any sort of analysis. Whereas if you&rsquo;re having to look at them as pleasant, unpleasant, or neutral, you&rsquo;re already judging &hellip;?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-karunadhammo.html\">Ajahn Karuṇadhammo</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 62,
+      "excerptNumber": 3.1,
+      "fileNumber": 4,
+      "annotations": [
+        {
+          "kind": "Sutta",
+          "flags": "-",
+          "text": "DN 16.3.50: The 37 Wings to Awakening.",
+          "tags": [
+            "Aids to Awakening",
+            "Bases of Success",
+            "Factors of Awakening",
+            "Right Effort",
+            "Faculties"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/dn16/en/sujato?reference=main#3.50.1\" target=\"_blank\" data-alt-href=\"../texts/DN16.html\">DN 16.3.50</a>: The 37 Wings to Awakening.",
+          "texts": [
+            "DN 16.3.50"
+          ]
+        },
+        {
+          "kind": "Sutta",
+          "flags": "-",
+          "text": "AN 3.137: Vīriyavāda: a teaching of effort.",
+          "tags": [
+            "Right Effort"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/an3.137/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/AN3_137.html\">AN 3.137</a>: Vīriyavāda: a teaching of effort.",
+          "texts": [
+            "AN 3.137"
+          ]
+        }
+      ],
+      "kind": "Teaching",
+      "flags": "1f",
+      "teachers": [
+        "AP",
+        "AKd"
+      ],
+      "text": "Investigation and contemplation form an integral part of the path.",
+      "fTags": [
+        "Discernment"
+      ],
+      "fTagOrder": [
+        135
+      ],
+      "fTagOrderFlags": "E",
+      "tags": [
+        "Discernment",
+        "Investigation of states",
+        "Jainism",
+        "Delusion"
+      ],
+      "qTagCount": 1,
+      "clips": [
+        [
+          "$",
+          "41:39",
+          "47:40"
+        ]
+      ],
+      "duration": "6:01",
+      "mirror": "local",
+      "body": "<b>Teaching</b>{attribution}: Investigation and contemplation form an integral part of the path.",
+      "attribution": " by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-karunadhammo.html\">Ajahn Karuṇadhammo</a>"
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 62,
+      "excerptNumber": 4,
+      "fileNumber": 5,
+      "kind": "Reflection",
+      "flags": "s",
+      "text": "on the translation and meaning of sīlabatta-parāmāsa.",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [
+        "Attachment to precepts and practices"
+      ],
+      "fTagOrder": [
+        120
+      ],
+      "fTagOrderFlags": "E",
+      "annotations": [],
+      "tags": [
+        "Attachment to precepts and practices",
+        "Translation",
+        "Meditation/Techniques",
+        "Ajahn Sumedho",
+        "Conventions",
+        "Ajahn Chah",
+        "Culture/Thailand"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "48:14",
+          "53:23"
+        ]
+      ],
+      "duration": "5:09",
+      "mirror": "local",
+      "body": "<b>Reflections</b>{attribution} on the translation and meaning of sīlabatta-parāmāsa.",
+      "attribution": " by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>"
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 0,
+      "fileNumber": 0,
+      "kind": "Reading group",
+      "flags": "",
+      "text": "",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Reading",
+          "flags": "s:2",
+          "text": "[_The Island_](), Chapter 18, pp. [306-308](The Island p. 306).",
+          "teachers": [
+            "AP",
+            "AA"
+          ],
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf\" target=\"_blank\" data-alt-href=\"../books/the-island.html\"><em>The Island</em></a> by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-amaro.html\">Ajahn Amaro</a>, Chapter 18, pp. <a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf#page=305\" target=\"_blank\" data-alt-href=\"../books/the-island.html\">306-308</a>. ",
+          "books": [
+            "The Island",
+            "The Island|306"
+          ]
+        },
+        {
+          "kind": "Read by",
+          "flags": "",
+          "text": "",
+          "teachers": [
+            "AP"
+          ],
+          "indentLevel": 2,
+          "body": ""
+        },
+        {
+          "kind": "Sutta",
+          "flags": "s-",
+          "text": "SN 55.1; SN 55.2.",
+          "tags": [],
+          "indentLevel": 2,
+          "body": "<b>Suttas:</b> <a href=\"https://suttacentral.express/sn55.1/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/SN55_1.html\">SN 55.1</a>; <a href=\"https://suttacentral.express/sn55.2/en/sujato\" target=\"_blank\">SN 55.2</a>.",
+          "texts": [
+            "SN 55.1",
+            "SN 55.2"
+          ]
+        },
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "MN 78: Samaṇamaṇḍika Sutta.",
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/mn78/en/sujato\" target=\"_blank\">MN 78</a>: Samaṇamaṇḍika Sutta.",
+          "texts": [
+            "MN 78"
+          ]
+        }
+      ],
+      "tags": [],
+      "qTagCount": 0,
+      "duration": "59:48.3",
+      "body": "[<span class=\"session-excerpt-header\">Session</span>] <b>Readings</b>{attribution}:",
+      "attribution": " by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>"
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 1,
+      "fileNumber": 1,
+      "kind": "Indirect quote",
+      "flags": "d",
+      "text": "Above good, beyond evil; above merit, beyond demerit; above the wholesome, beyond the unwholesome.|Ajahn Chah",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Ajahn Chah",
+        "Liberation",
+        "Skillful qualities",
+        "Unskillful qualities"
+      ],
+      "qTagCount": 4,
+      "clips": [
+        [
+          "$",
+          "4:59",
+          "5:39"
+        ]
+      ],
+      "duration": "0:40",
+      "mirror": "local",
+      "body": "<b>Quote:</b>  “Above good, beyond evil; above merit, beyond demerit; above the wholesome, beyond the unwholesome.” — <a href=\"../teachers/ajahn-chah.html\">Ajahn Chah</a>.{attribution}",
+      "attribution": " Quoted by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 2,
+      "fileNumber": 2,
+      "kind": "Question",
+      "flags": "",
+      "text": "MN 78 mentions that an infant is self-centered but doesn't have the capacity for malice. How does selfishness obstruct realization? How does this relate to community life?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Indirect quote",
+          "flags": "",
+          "text": "Don't be selfish.|Ajahn Buddhadāsa",
+          "teachers": [
+            "AP"
+          ],
+          "tags": [
+            "Ajahn Buddhadāsa",
+            "Selfishness"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Quote:</b>  “Don&rsquo;t be selfish.” — <a href=\"../teachers/ajahn-buddhadasa.html\">Ajahn Buddhadāsa</a>."
+        }
+      ],
+      "tags": [
+        "Selfishness",
+        "Community",
+        "Judgementalism",
+        "Self-identity view"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "18:24",
+          "23:09"
+        ]
+      ],
+      "duration": "4:45",
+      "mirror": "local",
+      "body": "“<a href=\"https://suttacentral.express/mn78/en/sujato\" target=\"_blank\">MN 78</a> mentions that an infant is self-centered but doesn&rsquo;t have the capacity for malice. How does selfishness obstruct realization? How does this relate to community life?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "MN 78"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 3,
+      "fileNumber": 3,
+      "kind": "Question",
+      "flags": "",
+      "text": "How is heart used? Is it the mind? Is it the citta? Is it an aspect of mind? How is it to be construed?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Heart/mind",
+        "Pāli",
+        "Culture/West",
+        "Thai"
+      ],
+      "qTagCount": 1,
+      "clips": [
+        [
+          "$",
+          "23:11",
+          "24:29"
+        ]
+      ],
+      "duration": "1:18",
+      "mirror": "local",
+      "body": "“How is heart used? Is it the mind? Is it the citta? Is it an aspect of mind? How is it to be construed?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 4,
+      "fileNumber": 4,
+      "kind": "Comment",
+      "flags": "",
+      "text": "Maybe because we only really lose our sense of self when we become sotāpanna and lose sakkāya-diṭṭhi, maybe we need to be kind to ourselves and realize that it's a slow process.",
+      "teachers": [],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Response",
+          "flags": "",
+          "text": "",
+          "teachers": [
+            "AP"
+          ],
+          "tags": [
+            "Stream entry"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Response</b> by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+        }
+      ],
+      "tags": [
+        "Stream entry",
+        "Self-identity view",
+        "Compassion"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "24:37.7",
+          "25:08"
+        ]
+      ],
+      "duration": "0:30",
+      "mirror": "local",
+      "body": "<b>Comment</b>: Maybe because we only really lose our sense of self when we become sotāpanna and lose sakkāya-diṭṭhi, maybe we need to be kind to ourselves and realize that it&rsquo;s a slow process.",
+      "attribution": ""
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 5,
+      "fileNumber": 5,
+      "kind": "Question",
+      "flags": "",
+      "text": "MN 78.12-13 refers to unwholesome and wholesome states ceasing without remainder in jhāna states. My understanding is that jhānas are temporary.",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Unskillful qualities",
+        "Skillful qualities",
+        "Cessation",
+        "Jhāna",
+        "Impermanence",
+        "Arahant",
+        "Concentration"
+      ],
+      "qTagCount": 4,
+      "clips": [
+        [
+          "$",
+          "36:03",
+          "38:33"
+        ]
+      ],
+      "duration": "2:30",
+      "mirror": "local",
+      "body": "“<a href=\"https://suttacentral.express/mn78/en/sujato?reference=main#12.1\" target=\"_blank\">MN 78.12-13</a> refers to unwholesome and wholesome states ceasing without remainder in jhāna states. My understanding is that jhānas are temporary.” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "MN 78.12"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 6,
+      "fileNumber": 6,
+      "kind": "Question",
+      "flags": "",
+      "text": "Do jhānas have any long-term benefits? Can jhāna lead to cravings?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "SN 15.1: “Bound by ignorance and obstructed by craving.”",
+          "tags": [
+            "Ignorance",
+            "Craving"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/sn15.1/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/SN15.html#sn-15-1\">SN 15.1</a>: “Bound by ignorance and obstructed by craving.”",
+          "texts": [
+            "SN 15.1"
+          ]
+        },
+        {
+          "kind": "Story",
+          "flags": "",
+          "text": "Ajahn Buddhadāsa uses jhāna instead of anesthesia during an operation.",
+          "teachers": [
+            "AP"
+          ],
+          "tags": [
+            "Ajahn Buddhadāsa",
+            "Jhāna",
+            "Health care"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Story:</b> Ajahn Buddhadāsa uses jhāna instead of anesthesia during an operation."
+        }
+      ],
+      "tags": [
+        "Jhāna",
+        "Benefit/gratification",
+        "Craving",
+        "Spiritual urgency",
+        "Ajahn Buddhadāsa"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "38:36",
+          "42:57"
+        ]
+      ],
+      "duration": "4:21",
+      "mirror": "local",
+      "body": "“Do jhānas have any long-term benefits? Can jhāna lead to cravings?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 7,
+      "fileNumber": 7,
+      "kind": "Question",
+      "flags": "",
+      "text": "Regarding greed, hatred, and delusion ... How do you even know that these are gone? Maybe 10 years down the line it will come up again even for the Buddha?",
+      "teachers": [
+        "AP",
+        "AKd"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "MN 47: The Inquirer.",
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/mn47/en/bodhi\" target=\"_blank\" data-alt-href=\"../texts/MN47.html\">MN 47</a>: The Inquirer.",
+          "texts": [
+            "MN 47"
+          ]
+        },
+        {
+          "kind": "Follow-up",
+          "flags": "",
+          "text": "What is it that stream enterers don't have doubt about?",
+          "teachers": [
+            "AP",
+            "AKd"
+          ],
+          "tags": [
+            "Stream entry",
+            "Doubt"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Follow-up:</b> “What is it that stream enterers don&rsquo;t have doubt about?”"
+        }
+      ],
+      "tags": [
+        "Unwholesome Roots",
+        "Arahant"
+      ],
+      "qTagCount": 1,
+      "clips": [
+        [
+          "$",
+          "43:11",
+          "47:00"
+        ]
+      ],
+      "duration": "3:49",
+      "mirror": "local",
+      "body": "“Regarding greed, hatred, and delusion &hellip; How do you even know that these are gone? Maybe 10 years down the line it will come up again even for the Buddha?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-karunadhammo.html\">Ajahn Karuṇadhammo</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 8,
+      "fileNumber": 8,
+      "kind": "Question",
+      "flags": "",
+      "text": "In the eight classes of noble beings, the first one has not actually achieved stream entry, but he's still distinguished from an ordinary person. What has the person on the path to stream entry realized?",
+      "teachers": [
+        "AP",
+        "AKd"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Cut audio",
+          "flags": "",
+          "startTime": "54:32",
+          "endTime": "54:38",
+          "text": "",
+          "indentLevel": 1,
+          "body": ""
+        },
+        {
+          "kind": "Follow-up",
+          "flags": "n",
+          "text": "Would that person know for themselves if they were that?",
+          "teachers": [
+            "AP",
+            "AKd"
+          ],
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<b>Follow-up:</b> “Would that person know for themselves if they were that?”"
+        },
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "SN 25.1: \"A modicum of discernment.\"",
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/sn25.1/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/SN25.html#sn-25-1\">SN 25.1</a>: &ldquo;A modicum of discernment.&rdquo;",
+          "texts": [
+            "SN 25.1"
+          ]
+        }
+      ],
+      "tags": [
+        "Stages of awakening",
+        "Stream entry",
+        "Faith",
+        "Discernment"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "52:19",
+          "54:32"
+        ],
+        [
+          "$",
+          "54:38",
+          "55:23"
+        ]
+      ],
+      "duration": "2:58",
+      "mirror": "local",
+      "body": "“In the eight classes of noble beings, the first one has not actually achieved stream entry, but he&rsquo;s still distinguished from an ordinary person. What has the person on the path to stream entry realized?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-karunadhammo.html\">Ajahn Karuṇadhammo</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "excerptNumber": 9,
+      "fileNumber": 9,
+      "kind": "Question",
+      "flags": "",
+      "text": "Could you speak a bit about vitakka-vicāra, what that refers to experientially?",
+      "teachers": [
+        "AP",
+        "AKd"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Cut audio",
+          "flags": "",
+          "startTime": "56:41",
+          "endTime": "57:11",
+          "text": "",
+          "indentLevel": 1,
+          "body": ""
+        },
+        {
+          "kind": "Follow-up",
+          "flags": "",
+          "text": "In the transition from first jhāna to second jhāna, how does that fall away, and would there be an object [of meditation]?",
+          "teachers": [
+            "AP",
+            "AKd"
+          ],
+          "tags": [
+            "Directed thought and evaluation"
+          ],
+          "indentLevel": 1,
+          "body": "<b>Follow-up:</b> “In the transition from first jhāna to second jhāna, how does that fall away, and would there be an object [of meditation]?”"
+        }
+      ],
+      "tags": [
+        "Directed thought and evaluation",
+        "Ajahn Ṭhānissaro",
+        "Ajahn Chah"
+      ],
+      "qTagCount": 1,
+      "clips": [
+        [
+          "$",
+          "56:21",
+          "56:41"
+        ],
+        [
+          "$",
+          "57:11",
+          "59:38"
+        ]
+      ],
+      "duration": "2:47",
+      "mirror": "local",
+      "body": "“Could you speak a bit about vitakka-vicāra, what that refers to experientially?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-karunadhammo.html\">Ajahn Karuṇadhammo</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 64,
+      "excerptNumber": 0,
+      "fileNumber": 0,
+      "kind": "Reading group",
+      "flags": "",
+      "text": "",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [
+        {
+          "kind": "Reading",
+          "flags": "s:2",
+          "text": "[_The Island_](), Chapter 18, pp. [308-314](The Island p. 308).",
+          "teachers": [
+            "AP",
+            "AA"
+          ],
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf\" target=\"_blank\" data-alt-href=\"../books/the-island.html\"><em>The Island</em></a> by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a> and <a href=\"../teachers/ajahn-amaro.html\">Ajahn Amaro</a>, Chapter 18, pp. <a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf#page=307\" target=\"_blank\" data-alt-href=\"../books/the-island.html\">308-314</a>. ",
+          "books": [
+            "The Island",
+            "The Island|308"
+          ]
+        },
+        {
+          "kind": "Read by",
+          "flags": "",
+          "text": "",
+          "teachers": [
+            "AP"
+          ],
+          "indentLevel": 2,
+          "body": ""
+        },
+        {
+          "kind": "Sutta",
+          "flags": "s-",
+          "text": "SN 12.41; SN 45.158; SN 45.159; SN 55.6.",
+          "tags": [],
+          "indentLevel": 2,
+          "body": "<b>Suttas:</b> <a href=\"https://suttacentral.express/sn12.41/en/bodhi\" target=\"_blank\" data-alt-href=\"../texts/SN12_41.html\">SN 12.41</a>; <a href=\"https://suttacentral.express/sn45.158/en/bodhi\" target=\"_blank\">SN 45.158</a>; <a href=\"https://suttacentral.express/sn45.159/en/bodhi\" target=\"_blank\" data-alt-href=\"../texts/SN45_159.html\">SN 45.159</a>; <a href=\"https://suttacentral.express/sn55.6/en/sujato\" target=\"_blank\">SN 55.6</a>.",
+          "texts": [
+            "SN 12.41",
+            "SN 45.158",
+            "SN 45.159",
+            "SN 55.6"
+          ]
+        },
+        {
+          "kind": "Sutta",
+          "flags": "",
+          "text": "SN 55.5: With Sāriputta.",
+          "tags": [],
+          "indentLevel": 1,
+          "body": "<b>Sutta:</b> <a href=\"https://suttacentral.express/sn55.5/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/SN55_5.html\">SN 55.5</a>: With Sāriputta.",
+          "texts": [
+            "SN 55.5"
+          ]
+        }
+      ],
+      "tags": [],
+      "qTagCount": 0,
+      "duration": "58:42.8",
+      "body": "[<span class=\"session-excerpt-header\">Session</span>] <b>Readings</b>{attribution}:",
+      "attribution": " by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>"
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 64,
+      "excerptNumber": 1,
+      "fileNumber": 1,
+      "kind": "Question",
+      "flags": "",
+      "text": "How would you describe the good dhamma?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Hearing the true Dhamma",
+        "Dhamma",
+        "Truth",
+        "Characteristics of existence",
+        "Practicing in accordance with Dhamma"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "25:02",
+          "28:04"
+        ]
+      ],
+      "duration": "3:02",
+      "mirror": "local",
+      "body": "“How would you describe the good dhamma?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 64,
+      "excerptNumber": 2,
+      "fileNumber": 2,
+      "kind": "Question",
+      "flags": "",
+      "text": "You mentioned that one of the attributes of a sotāpanna was possessing the Noble Eightfold Path (SN 55.5)?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Stream entry",
+        "Eightfold Path"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "28:15",
+          "29:06"
+        ]
+      ],
+      "duration": "0:51",
+      "mirror": "local",
+      "body": "“You mentioned that one of the attributes of a sotāpanna was possessing the Noble Eightfold Path (<a href=\"https://suttacentral.express/sn55.5/en/sujato\" target=\"_blank\" data-alt-href=\"../texts/SN55_5.html\">SN 55.5</a>)?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "SN 55.5"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 64,
+      "excerptNumber": 3,
+      "fileNumber": 3,
+      "kind": "Indirect quote",
+      "flags": "q0",
+      "text": "_Jai yen yen sak noi_: Practice with a cool heart.",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [
+        "Thai"
+      ],
+      "fTagOrder": [
+        130
+      ],
+      "fTagOrderFlags": "T",
+      "annotations": [],
+      "tags": [
+        "Thai",
+        "Heart/mind",
+        "Attitude"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "36:13",
+          "36:39"
+        ]
+      ],
+      "duration": "0:26",
+      "mirror": "local",
+      "body": "<em>Jai yen yen sak noi</em>: Practice with a cool heart.",
+      "attribution": ""
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 64,
+      "excerptNumber": 4,
+      "fileNumber": 4,
+      "kind": "Teaching",
+      "flags": "",
+      "text": "Release (vossagga) is the release of the sense of self.",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [
+        "Release"
+      ],
+      "fTagOrder": [
+        95
+      ],
+      "fTagOrderFlags": "E",
+      "annotations": [],
+      "tags": [
+        "Release",
+        "Conceit",
+        "Fetters"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "36:39.5",
+          "37:15"
+        ]
+      ],
+      "duration": "0:35",
+      "mirror": "local",
+      "body": "Release (vossagga) is the release of the sense of self.{attribution}",
+      "attribution": " <b>Teaching</b> by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 64,
+      "excerptNumber": 5,
+      "fileNumber": 5,
+      "kind": "Question",
+      "flags": "",
+      "text": "I thought that direct knowledge was through insight, but SN 45.159 says that through direct knowledge we develop insight. What does this mean?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Knowledge and vision",
+        "Insight meditation",
+        "Practicing in accordance with Dhamma",
+        "Stream entry"
+      ],
+      "qTagCount": 2,
+      "clips": [
+        [
+          "$",
+          "47:24",
+          "49:03"
+        ]
+      ],
+      "duration": "1:39",
+      "mirror": "local",
+      "body": "“I thought that direct knowledge was through insight, but <a href=\"https://suttacentral.express/sn45.159/en/bodhi\" target=\"_blank\" data-alt-href=\"../texts/SN45_159.html\">SN 45.159</a> says that through direct knowledge we develop insight. What does this mean?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "SN 45.159"
+      ]
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 64,
+      "excerptNumber": 6,
+      "fileNumber": 6,
+      "kind": "Question",
+      "flags": "",
+      "text": "In DN 16.2.26, the Buddha says to have yourself as a refuge and an island and to have the Dhamma as a refuge and an island. But stream entry is the Buddha, Dhamma, Saṅgha. Is it because when the Buddha was alive it was very easy to have confidence in the Buddha and his teaching?",
+      "teachers": [
+        "AP"
+      ],
+      "fTags": [],
+      "annotations": [],
+      "tags": [
+        "Self-reliance",
+        "Three Refuges",
+        "Stream entry",
+        "Dhamma"
+      ],
+      "qTagCount": 3,
+      "clips": [
+        [
+          "$",
+          "56:32.5",
+          "58:26"
+        ]
+      ],
+      "duration": "1:53",
+      "mirror": "local",
+      "body": "“In <a href=\"https://suttacentral.express/dn16/en/sujato?reference=main#2.26.1\" target=\"_blank\" data-alt-href=\"../texts/DN16.html\">DN 16.2.26</a>, the Buddha says to have yourself as a refuge and an island and to have the Dhamma as a refuge and an island. But stream entry is the Buddha, Dhamma, Saṅgha. Is it because when the Buddha was alive it was very easy to have confidence in the Buddha and his teaching?” {attribution}",
+      "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>.",
+      "texts": [
+        "DN 16.2.26"
+      ]
+    },
+    {
       "event": "ChahQA2025",
       "sessionNumber": 1,
       "excerptNumber": 1,
@@ -219053,13 +220663,7 @@
       "teachers": [
         "AP"
       ],
-      "fTags": [
-        "Attachment to precepts and practices"
-      ],
-      "fTagOrder": [
-        160
-      ],
-      "fTagOrderFlags": "E",
+      "fTags": [],
       "annotations": [],
       "tags": [
         "Attachment to precepts and practices",
@@ -222588,7 +224192,7 @@
       "medium": "Hybrid",
       "tags": [],
       "website": "https://www.youtube.com/playlist?list=PLB7IFLhxK9eRThxqmOx4lmNrocr-J6l0H",
-      "description": "Ajahn Pasanno and Ajahn Jundee led a five-day retreat in Delhi in September 2018. There were fewer questions than usual.",
+      "description": "Ajahn Pasanno and Ajahn Jundee led a five-day retreat in Delhi in September 2018. There were fewer questions than usual for a retreat with Ajahn Pasanno.",
       "flags": "t",
       "sessions": 3,
       "excerpts": 5
@@ -223258,7 +224862,7 @@
         "AA"
       ],
       "startDate": "05/01/2025",
-      "endDate": "30/06/2025",
+      "endDate": "15/10/2025",
       "format": "Multiday event",
       "medium": "In-person",
       "tags": [
@@ -223267,8 +224871,8 @@
       "website": "https://amaravati.org/dhamma-audio-library/?wpv-category=audio&wpv-fpmtp_series=the-island-2025&wpv_aux_current_post_id=29850&wpv_aux_parent_post_id=29850&wpv_view_count=29392",
       "description": "Ajahn Pasanno stayed at Amaravati Monastery during much of 2025 to assist during Ajahn Amaro&rsquo;s sabbatical year. Before the sabbatical began, they took turns reading from <a href=\"https://www.abhayagiri.org/media/books/The-Island-Web-2020%20ed..pdf\" target=\"_blank\" data-alt-href=\"../books/the-island.html\"><em>The Island</em></a>, which they co-authored in 2009. Ajahn Pasanno continued reading <em>The Island</em> after Winter Retreat ended and completed the second half of the book shortly before Vassa began.",
       "flags": "",
-      "sessions": 60,
-      "excerpts": 380,
+      "sessions": 64,
+      "excerpts": 409,
       "books": [
         "The Island"
       ]
@@ -230868,6 +232472,54 @@
       "tags": []
     },
     {
+      "event": "WR2025",
+      "sessionNumber": 61,
+      "date": "24/06/2025",
+      "filename": "WR2025_S61_2025_0624.mp3",
+      "duration": "57:36.3",
+      "teachers": [
+        "AP"
+      ],
+      "sessionTitle": "Sotāpanna: The Spiritual Turning Point III – Part 2",
+      "tags": []
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 62,
+      "date": "01/08/2025",
+      "filename": "WR2025_S62_2025_0801.mp3",
+      "duration": "56:11.2",
+      "teachers": [
+        "AP"
+      ],
+      "sessionTitle": "Sotāpanna: The Spiritual Turning Point III – Part 3",
+      "tags": []
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 63,
+      "date": "08/08/2025",
+      "filename": "WR2025_S63_2025_0808.mp3",
+      "duration": "59:48.3",
+      "teachers": [
+        "AP"
+      ],
+      "sessionTitle": "Sotāpanna: The Spiritual Turning Point III – Part 4",
+      "tags": []
+    },
+    {
+      "event": "WR2025",
+      "sessionNumber": 64,
+      "date": "16/08/2025",
+      "filename": "WR2025_S64_2025_0816.mp3",
+      "duration": "58:42.8",
+      "teachers": [
+        "AP"
+      ],
+      "sessionTitle": "Sotāpanna: The Spiritual Turning Point III – Part 5",
+      "tags": []
+    },
+    {
       "event": "ChahQA2025",
       "sessionNumber": 1,
       "date": "17/06/2025",
@@ -235483,6 +237135,34 @@
       "url": "",
       "mirror": "local"
     },
+    "WR2025_S61_2025_0624.mp3": {
+      "filename": "WR2025_S61_2025_0624.mp3",
+      "duration": "57:36.3",
+      "event": "WR2025",
+      "url": "",
+      "mirror": "local"
+    },
+    "WR2025_S62_2025_0801.mp3": {
+      "filename": "WR2025_S62_2025_0801.mp3",
+      "duration": "56:11.2",
+      "event": "WR2025",
+      "url": "",
+      "mirror": "local"
+    },
+    "WR2025_S63_2025_0808.mp3": {
+      "filename": "WR2025_S63_2025_0808.mp3",
+      "duration": "59:48.3",
+      "event": "WR2025",
+      "url": "",
+      "mirror": "local"
+    },
+    "WR2025_S64_2025_0816.mp3": {
+      "filename": "WR2025_S64_2025_0816.mp3",
+      "duration": "58:42.8",
+      "event": "WR2025",
+      "url": "",
+      "mirror": "local"
+    },
     "Amaravati_2025_0617_Ajahn_Pasanno_-_Questions_and_Answers_on_Ajahn_Chah_s_Life_and_Teaching_p.1-2.mp3": {
       "filename": "Amaravati_2025_0617_Ajahn_Pasanno_-_Questions_and_Answers_on_Ajahn_Chah_s_Life_and_Teaching_p.1-2.mp3",
       "duration": "1:27:39",
@@ -237118,7 +238798,7 @@
       "group": "Monastics",
       "lineage": "Root teachers",
       "sessionCount": 1,
-      "excerptCount": 303,
+      "excerptCount": 305,
       "htmlFile": "ajahn-chah.html"
     },
     "ALee": {
@@ -237486,7 +239166,7 @@
       "photo": true,
       "group": "Monastics",
       "lineage": "Other Thai Forest teachers",
-      "excerptCount": 8,
+      "excerptCount": 9,
       "htmlFile": "ajahn-buddhadasa.html"
     },
     "APlien": {
@@ -237747,8 +239427,8 @@
       "group": "Monastics",
       "lineage": "Western disciples of Ajahn Chah",
       "eventCount": 88,
-      "sessionCount": 414,
-      "excerptCount": 3455,
+      "sessionCount": 418,
+      "excerptCount": 3488,
       "htmlFile": "ajahn-pasanno.html"
     },
     "AVira": {
@@ -237864,7 +239544,7 @@
       "lineage": "Western disciples of Ajahn Chah",
       "eventCount": 7,
       "sessionCount": 37,
-      "excerptCount": 383,
+      "excerptCount": 387,
       "htmlFile": "ajahn-amaro.html"
     },
     "ANyanadhammo": {
@@ -237982,7 +239662,7 @@
       "lineage": "Western disciples of Ajahn Chah",
       "eventCount": 26,
       "sessionCount": 49,
-      "excerptCount": 341,
+      "excerptCount": 345,
       "htmlFile": "ajahn-karunadhammo.html"
     },
     "AJoti": {
@@ -239173,7 +240853,7 @@
         "Skillful qualities"
       ],
       "subtopics": [],
-      "excerptCount": 145,
+      "excerptCount": 148,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 0
@@ -239238,7 +240918,7 @@
         "Eightfold Path"
       ],
       "subtopics": [],
-      "excerptCount": 83,
+      "excerptCount": 84,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
       "listIndex": 2
@@ -239850,7 +241530,7 @@
         "Right Effort"
       ],
       "subtopics": [],
-      "excerptCount": 153,
+      "excerptCount": 155,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
       "listIndex": 28
@@ -239944,7 +241624,7 @@
       ],
       "subtopics": [],
       "sessionCount": 1,
-      "excerptCount": 178,
+      "excerptCount": 180,
       "fTagCount": 5,
       "subtopicFTagCount": 4,
       "listIndex": 35
@@ -240092,7 +241772,7 @@
         "Mindfulness of body"
       ],
       "sessionCount": 3,
-      "excerptCount": 40,
+      "excerptCount": 41,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
       "listIndex": 383
@@ -240281,7 +241961,7 @@
       ],
       "subtopics": [],
       "sessionCount": 5,
-      "excerptCount": 147,
+      "excerptCount": 150,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
       "listIndex": 241
@@ -240342,7 +242022,7 @@
       "primaries": 1,
       "htmlFile": "factors-of-awakening.html",
       "sessionCount": 1,
-      "excerptCount": 29,
+      "excerptCount": 30,
       "fTagCount": 1,
       "listIndex": 104
     },
@@ -240495,7 +242175,7 @@
       ],
       "eventCount": 1,
       "sessionCount": 2,
-      "excerptCount": 111,
+      "excerptCount": 113,
       "fTagCount": 5,
       "subtopicFTagCount": 4,
       "listIndex": 54
@@ -240551,7 +242231,7 @@
       ],
       "eventCount": 1,
       "sessionCount": 2,
-      "excerptCount": 114,
+      "excerptCount": 115,
       "fTagCount": 4,
       "listIndex": 56
     },
@@ -240634,7 +242314,7 @@
       ],
       "subtopics": [],
       "sessionCount": 1,
-      "excerptCount": 172,
+      "excerptCount": 174,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
       "listIndex": 59
@@ -240887,7 +242567,7 @@
       "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
-      "excerptCount": 399,
+      "excerptCount": 401,
       "fTagCount": 6,
       "subtopicFTagCount": 6,
       "listIndex": 273
@@ -241100,7 +242780,7 @@
         "Dispassion"
       ],
       "sessionCount": 1,
-      "excerptCount": 69,
+      "excerptCount": 70,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
       "listIndex": 147
@@ -241132,7 +242812,7 @@
       ],
       "subtopics": [],
       "sessionCount": 1,
-      "excerptCount": 343,
+      "excerptCount": 344,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
       "listIndex": 148
@@ -241162,7 +242842,9 @@
       "partOfSubtopics": [
         "Liberation"
       ],
-      "excerptCount": 17,
+      "excerptCount": 18,
+      "fTagCount": 1,
+      "subtopicFTagCount": 1,
       "listIndex": 149
     },
     "Liberation": {
@@ -241192,7 +242874,7 @@
       ],
       "subtopics": [],
       "sessionCount": 1,
-      "excerptCount": 212,
+      "excerptCount": 213,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
       "listIndex": 150
@@ -241225,7 +242907,7 @@
       "copies": 1,
       "primaries": 1,
       "htmlFile": "aids-to-awakening.html",
-      "excerptCount": 7,
+      "excerptCount": 8,
       "listIndex": 84
     },
     "Bases of Success": {
@@ -241253,7 +242935,7 @@
       "copies": 2,
       "primaries": 1,
       "htmlFile": "bases-of-success.html",
-      "excerptCount": 19,
+      "excerptCount": 20,
       "fTagCount": 1,
       "listIndex": 92
     },
@@ -241281,7 +242963,7 @@
       "copies": 2,
       "primaries": 1,
       "htmlFile": "faculties.html",
-      "excerptCount": 11,
+      "excerptCount": 12,
       "listIndex": 98
     },
     "Concentration based on exertion and": {
@@ -241382,7 +243064,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "heartmind.html",
-      "excerptCount": 91,
+      "excerptCount": 93,
       "fTagCount": 3,
       "listIndex": 96
     },
@@ -241410,7 +243092,7 @@
         "Faith"
       ],
       "subtopics": [],
-      "excerptCount": 178,
+      "excerptCount": 180,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
       "listIndex": 99
@@ -241443,9 +243125,9 @@
         "Discernment"
       ],
       "subtopics": [],
-      "excerptCount": 272,
-      "fTagCount": 3,
-      "subtopicFTagCount": 3,
+      "excerptCount": 275,
+      "fTagCount": 4,
+      "subtopicFTagCount": 4,
       "listIndex": 103
     },
     "Investigation of states": {
@@ -241474,9 +243156,9 @@
       "partOfSubtopics": [
         "Discernment"
       ],
-      "excerptCount": 81,
+      "excerptCount": 82,
       "fTagCount": 3,
-      "subtopicFTagCount": 3,
+      "subtopicFTagCount": 2,
       "listIndex": 106
     },
     "Tranquility": {
@@ -241591,7 +243273,7 @@
         "Compassion"
       ],
       "subtopics": [],
-      "excerptCount": 178,
+      "excerptCount": 179,
       "fTagCount": 5,
       "subtopicFTagCount": 3,
       "listIndex": 114
@@ -241989,7 +243671,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "truth.html",
-      "excerptCount": 86,
+      "excerptCount": 87,
       "fTagCount": 4,
       "listIndex": 137
     },
@@ -242065,7 +243747,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "knowledge-and-vision.html",
-      "excerptCount": 42,
+      "excerptCount": 43,
       "fTagCount": 1,
       "listIndex": 144
     },
@@ -242123,7 +243805,7 @@
         "Stages of awakening"
       ],
       "subtopics": [],
-      "excerptCount": 54,
+      "excerptCount": 55,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
       "listIndex": 151
@@ -242151,7 +243833,7 @@
         "Stages of awakening"
       ],
       "sessionCount": 2,
-      "excerptCount": 91,
+      "excerptCount": 99,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
       "listIndex": 152
@@ -242253,7 +243935,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "hearing-the-true-dhamma.html",
-      "excerptCount": 53,
+      "excerptCount": 54,
       "fTagCount": 2,
       "listIndex": 156
     },
@@ -242304,7 +243986,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "practicing-in-accordance-with-dhamma.html",
-      "excerptCount": 41,
+      "excerptCount": 43,
       "fTagCount": 3,
       "listIndex": 158
     },
@@ -242375,7 +244057,7 @@
       "partOfSubtopics": [
         "Stages of awakening"
       ],
-      "excerptCount": 69,
+      "excerptCount": 71,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
       "listIndex": 161
@@ -242519,7 +244201,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "spiritual-urgency.html",
-      "excerptCount": 31,
+      "excerptCount": 32,
       "fTagCount": 2,
       "listIndex": 167
     },
@@ -242742,7 +244424,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "self-reliance.html",
-      "excerptCount": 39,
+      "excerptCount": 40,
       "fTagCount": 3,
       "listIndex": 178
     },
@@ -242784,7 +244466,7 @@
       "partOfSubtopics": [
         "Unwholesome Roots"
       ],
-      "excerptCount": 86,
+      "excerptCount": 89,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 179
@@ -242814,7 +244496,7 @@
         "Unwholesome Roots"
       ],
       "subtopics": [],
-      "excerptCount": 111,
+      "excerptCount": 112,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
       "listIndex": 180
@@ -242843,7 +244525,7 @@
       "partOfSubtopics": [
         "Sensual desire"
       ],
-      "excerptCount": 23,
+      "excerptCount": 24,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
       "listIndex": 181
@@ -242873,7 +244555,7 @@
         "Aversion"
       ],
       "subtopics": [],
-      "excerptCount": 162,
+      "excerptCount": 163,
       "fTagCount": 4,
       "subtopicFTagCount": 3,
       "listIndex": 182
@@ -242901,7 +244583,7 @@
         "Delusion"
       ],
       "subtopics": [],
-      "excerptCount": 86,
+      "excerptCount": 87,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 183
@@ -243017,7 +244699,7 @@
         "Ignorance"
       ],
       "subtopics": [],
-      "excerptCount": 34,
+      "excerptCount": 35,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
       "listIndex": 249
@@ -243173,7 +244855,7 @@
       ],
       "subtopics": [],
       "eventCount": 1,
-      "excerptCount": 105,
+      "excerptCount": 107,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 198
@@ -243202,7 +244884,7 @@
         "Doubt"
       ],
       "subtopics": [],
-      "excerptCount": 76,
+      "excerptCount": 77,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 199
@@ -243235,7 +244917,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "fetters.html",
-      "excerptCount": 22,
+      "excerptCount": 23,
       "fTagCount": 3,
       "listIndex": 200
     },
@@ -243268,7 +244950,7 @@
       ],
       "subtopics": [],
       "sessionCount": 1,
-      "excerptCount": 313,
+      "excerptCount": 319,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
       "listIndex": 201
@@ -243292,7 +244974,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "attachment-to-precepts-and-practices.html",
-      "excerptCount": 31,
+      "excerptCount": 32,
       "fTagCount": 3,
       "listIndex": 203
     },
@@ -243368,7 +245050,7 @@
         "Conceit"
       ],
       "subtopics": [],
-      "excerptCount": 74,
+      "excerptCount": 75,
       "fTagCount": 3,
       "subtopicFTagCount": 1,
       "listIndex": 208
@@ -243463,7 +245145,7 @@
       "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
-      "excerptCount": 113,
+      "excerptCount": 114,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 259
@@ -243519,7 +245201,7 @@
       "partOfSubtopics": [
         "Conceit"
       ],
-      "excerptCount": 54,
+      "excerptCount": 55,
       "fTagCount": 3,
       "subtopicFTagCount": 1,
       "listIndex": 221
@@ -243616,7 +245298,7 @@
       "partOfSubtopics": [
         "Conceit"
       ],
-      "excerptCount": 13,
+      "excerptCount": 14,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
       "listIndex": 225
@@ -243959,7 +245641,7 @@
         "Consciousness"
       ],
       "subtopics": [],
-      "excerptCount": 67,
+      "excerptCount": 68,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 246
@@ -244018,7 +245700,7 @@
       ],
       "subtopics": [],
       "sessionCount": 2,
-      "excerptCount": 105,
+      "excerptCount": 106,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 243
@@ -244042,7 +245724,7 @@
       "htmlFile": "perception.html",
       "eventCount": 1,
       "sessionCount": 4,
-      "excerptCount": 116,
+      "excerptCount": 117,
       "fTagCount": 3,
       "listIndex": 244
     },
@@ -244075,7 +245757,7 @@
         "Volitional formations"
       ],
       "subtopics": [],
-      "excerptCount": 93,
+      "excerptCount": 95,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
       "listIndex": 245
@@ -244200,7 +245882,7 @@
       "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
-      "excerptCount": 186,
+      "excerptCount": 188,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
       "listIndex": 263
@@ -244227,7 +245909,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "doctrine-of-self-clinging.html",
-      "excerptCount": 14,
+      "excerptCount": 15,
       "listIndex": 267
     },
     "Characteristics of existence": {
@@ -244258,7 +245940,7 @@
       "primaries": 0,
       "htmlFile": "characteristics-of-existence.html",
       "sessionCount": 1,
-      "excerptCount": 71,
+      "excerptCount": 72,
       "fTagCount": 2,
       "listIndex": 271
     },
@@ -244291,7 +245973,7 @@
       "subtopics": [],
       "eventCount": 2,
       "sessionCount": 2,
-      "excerptCount": 223,
+      "excerptCount": 226,
       "fTagCount": 6,
       "subtopicFTagCount": 6,
       "listIndex": 272
@@ -244321,7 +246003,7 @@
       "subtopics": [],
       "eventCount": 1,
       "sessionCount": 2,
-      "excerptCount": 175,
+      "excerptCount": 176,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
       "listIndex": 274
@@ -244478,7 +246160,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "benefitgratification.html",
-      "excerptCount": 21,
+      "excerptCount": 22,
       "listIndex": 282
     },
     "Drawbacks": {
@@ -244589,7 +246271,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "attitude.html",
-      "excerptCount": 11,
+      "excerptCount": 12,
       "listIndex": 287
     },
     "Personality": {
@@ -244612,7 +246294,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "personality.html",
-      "excerptCount": 64,
+      "excerptCount": 65,
       "fTagCount": 3,
       "listIndex": 288
     },
@@ -244679,7 +246361,7 @@
         "Fear"
       ],
       "subtopics": [],
-      "excerptCount": 122,
+      "excerptCount": 124,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
       "listIndex": 291
@@ -244769,7 +246451,7 @@
         "Three Refuges"
       ],
       "subtopics": [],
-      "excerptCount": 92,
+      "excerptCount": 93,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 295
@@ -244911,7 +246593,7 @@
       ],
       "subtopics": [],
       "sessionCount": 1,
-      "excerptCount": 121,
+      "excerptCount": 123,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 300
@@ -245790,7 +247472,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "meditationtechniques.html",
-      "excerptCount": 53,
+      "excerptCount": 54,
       "fTagCount": 3,
       "listIndex": 380
     },
@@ -245898,7 +247580,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "noting.html",
-      "excerptCount": 11,
+      "excerptCount": 12,
       "listIndex": 393
     },
     "Mantra": {
@@ -246076,7 +247758,7 @@
       "partOfSubtopics": [
         "Calming meditation"
       ],
-      "excerptCount": 120,
+      "excerptCount": 122,
       "fTagCount": 6,
       "subtopicFTagCount": 6,
       "listIndex": 402
@@ -246630,7 +248312,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "spaciousness.html",
-      "excerptCount": 55,
+      "excerptCount": 56,
       "fTagCount": 2,
       "listIndex": 433
     },
@@ -246731,7 +248413,7 @@
         "Long-term practice"
       ],
       "subtopics": [],
-      "excerptCount": 59,
+      "excerptCount": 61,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
       "listIndex": 437
@@ -247017,7 +248699,7 @@
       "primaries": 0,
       "htmlFile": "similes.html",
       "sessionCount": 1,
-      "excerptCount": 224,
+      "excerptCount": 225,
       "fTagCount": 3,
       "listIndex": 474
     },
@@ -247288,7 +248970,7 @@
       "subtopics": [],
       "eventCount": 7,
       "sessionCount": 44,
-      "excerptCount": 992,
+      "excerptCount": 996,
       "fTagCount": 7,
       "subtopicFTagCount": 7,
       "listIndex": 485
@@ -247912,7 +249594,7 @@
       ],
       "subtopics": [],
       "sessionCount": 2,
-      "excerptCount": 201,
+      "excerptCount": 202,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
       "listIndex": 512
@@ -247980,7 +249662,7 @@
       "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
-      "excerptCount": 506,
+      "excerptCount": 508,
       "fTagCount": 7,
       "subtopicFTagCount": 7,
       "listIndex": 515
@@ -249157,7 +250839,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "ajahn-buddhadasa.html",
-      "excerptCount": 36,
+      "excerptCount": 38,
       "fTagCount": 2,
       "listIndex": 558
     },
@@ -249485,7 +251167,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "ajahn-thanissaro.html",
-      "excerptCount": 51,
+      "excerptCount": 52,
       "fTagCount": 1,
       "listIndex": 585
     },
@@ -249917,7 +251599,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "bhikkhu-bodhi.html",
-      "excerptCount": 21,
+      "excerptCount": 22,
       "fTagCount": 1,
       "listIndex": 611
     },
@@ -253044,7 +254726,7 @@
       "primaries": 0,
       "htmlFile": "memory.html",
       "sessionCount": 1,
-      "excerptCount": 45,
+      "excerptCount": 46,
       "fTagCount": 3,
       "listIndex": 751
     },
@@ -253630,7 +255312,7 @@
         "Culture/Thailand"
       ],
       "subtopics": [],
-      "excerptCount": 222,
+      "excerptCount": 223,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 781
@@ -253696,7 +255378,7 @@
         "Culture/West"
       ],
       "subtopics": [],
-      "excerptCount": 218,
+      "excerptCount": 219,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
       "listIndex": 784
@@ -253854,7 +255536,7 @@
         "Language"
       ],
       "subtopics": [],
-      "excerptCount": 98,
+      "excerptCount": 99,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
       "listIndex": 790
@@ -253880,7 +255562,7 @@
         "Language"
       ],
       "sessionCount": 1,
-      "excerptCount": 181,
+      "excerptCount": 182,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
       "listIndex": 791
@@ -253928,8 +255610,8 @@
       "partOfSubtopics": [
         "Culture/Thailand"
       ],
-      "excerptCount": 74,
-      "fTagCount": 1,
+      "excerptCount": 77,
+      "fTagCount": 2,
       "subtopicFTagCount": 1,
       "listIndex": 793
     },
@@ -254013,7 +255695,7 @@
       "partOfSubtopics": [
         "Language"
       ],
-      "excerptCount": 173,
+      "excerptCount": 176,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
       "listIndex": 797
@@ -254410,7 +256092,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "jainism.html",
-      "excerptCount": 1,
+      "excerptCount": 2,
       "listIndex": 815
     },
     "Taoism": {
@@ -256049,7 +257731,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "conventions.html",
-      "excerptCount": 50,
+      "excerptCount": 52,
       "fTagCount": 2,
       "listIndex": 921
     },
@@ -256694,7 +258376,7 @@
         "Community"
       ],
       "subtopics": [],
-      "excerptCount": 96,
+      "excerptCount": 97,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
       "listIndex": 950
@@ -257187,7 +258869,7 @@
       "partOfSubtopics": [
         "Health"
       ],
-      "excerptCount": 64,
+      "excerptCount": 65,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
       "listIndex": 973
@@ -259778,12 +261460,12 @@
       "flags": "",
       "name": "Skillful qualities",
       "pali": "kusalā dhammā",
-      "excerptCount": 145,
+      "excerptCount": 148,
       "subsumed": false,
-      "text": "Skillful qualities (145) [kusalā dhammā]",
+      "text": "Skillful qualities (148) [kusalā dhammā]",
       "tag": "Skillful qualities",
       "subtagCount": 129,
-      "subtagExcerptCount": 3489
+      "subtagExcerptCount": 3514
     },
     {
       "level": 2,
@@ -259802,12 +261484,12 @@
       "flags": "*",
       "name": "Noble Eightfold Path",
       "pali": "ariya aṭṭaṅgika magga",
-      "excerptCount": 83,
+      "excerptCount": 84,
       "subsumed": false,
-      "text": "Noble Eightfold Path (83) [ariya aṭṭaṅgika magga]",
+      "text": "Noble Eightfold Path (84) [ariya aṭṭaṅgika magga]",
       "tag": "Eightfold Path",
       "subtagCount": 52,
-      "subtagExcerptCount": 2155
+      "subtagExcerptCount": 2168
     },
     {
       "level": 3,
@@ -259831,7 +261513,7 @@
       "text": "Right Intention (38) [sammā-saṅkappa]",
       "tag": "Right Intention",
       "subtagCount": 3,
-      "subtagExcerptCount": 403
+      "subtagExcerptCount": 404
     },
     {
       "level": 4,
@@ -259861,9 +261543,9 @@
       "flags": "",
       "name": "Non-cruelty",
       "pali": "avihiṃsā",
-      "excerptCount": 178,
+      "excerptCount": 179,
       "subsumed": true,
-      "text": "Non-cruelty [avihiṃsā] see Compassion (178)",
+      "text": "Non-cruelty [avihiṃsā] see Compassion (179)",
       "tag": "Compassion"
     },
     {
@@ -260100,12 +261782,12 @@
       "flags": "*",
       "name": "Right Effort",
       "pali": "sammā-vāyāma",
-      "excerptCount": 153,
+      "excerptCount": 155,
       "subsumed": false,
-      "text": "Right Effort (153) [sammā-vāyāma]",
+      "text": "Right Effort (155) [sammā-vāyāma]",
       "tag": "Right Effort",
       "subtagCount": 0,
-      "subtagExcerptCount": 153
+      "subtagExcerptCount": 155
     },
     {
       "level": 4,
@@ -260125,9 +261807,9 @@
       "flags": "h",
       "name": "Non-arising of unarisen evil unskillful qualities",
       "pali": "",
-      "excerptCount": 153,
+      "excerptCount": 155,
       "subsumed": true,
-      "text": "Non-arising of unarisen evil unskillful qualities see Right Effort (153)",
+      "text": "Non-arising of unarisen evil unskillful qualities see Right Effort (155)",
       "tag": "Right Effort"
     },
     {
@@ -260136,9 +261818,9 @@
       "flags": "h",
       "name": "Abandoning of arisen evil unskillful qualities",
       "pali": "",
-      "excerptCount": 153,
+      "excerptCount": 155,
       "subsumed": true,
-      "text": "Abandoning of arisen evil unskillful qualities see Right Effort (153)",
+      "text": "Abandoning of arisen evil unskillful qualities see Right Effort (155)",
       "tag": "Right Effort"
     },
     {
@@ -260147,9 +261829,9 @@
       "flags": "h",
       "name": "Arising of unarisen skillful qualities",
       "pali": "",
-      "excerptCount": 153,
+      "excerptCount": 155,
       "subsumed": true,
-      "text": "Arising of unarisen skillful qualities see Right Effort (153)",
+      "text": "Arising of unarisen skillful qualities see Right Effort (155)",
       "tag": "Right Effort"
     },
     {
@@ -260158,9 +261840,9 @@
       "flags": "h",
       "name": "Fulfillment of arisen skillful qualities",
       "pali": "",
-      "excerptCount": 153,
+      "excerptCount": 155,
       "subsumed": true,
-      "text": "Fulfillment of arisen skillful qualities see Right Effort (153)",
+      "text": "Fulfillment of arisen skillful qualities see Right Effort (155)",
       "tag": "Right Effort"
     },
     {
@@ -260174,7 +261856,7 @@
       "text": "Right Mindfulness (90) [sammā-sati]",
       "tag": "Right Mindfulness",
       "subtagCount": 17,
-      "subtagExcerptCount": 1209
+      "subtagExcerptCount": 1215
     },
     {
       "level": 4,
@@ -260182,12 +261864,12 @@
       "flags": "*",
       "name": "Mindfulness of body",
       "pali": "kāyagatā-sati",
-      "excerptCount": 178,
+      "excerptCount": 180,
       "subsumed": false,
-      "text": "Mindfulness of body (178) [kāyagatā-sati]",
+      "text": "Mindfulness of body (180) [kāyagatā-sati]",
       "tag": "Mindfulness of body",
       "subtagCount": 6,
-      "subtagExcerptCount": 602
+      "subtagExcerptCount": 605
     },
     {
       "level": 5,
@@ -260239,9 +261921,9 @@
       "flags": "",
       "name": "Elements",
       "pali": "dhātu",
-      "excerptCount": 40,
+      "excerptCount": 41,
       "subsumed": false,
-      "text": "Elements (40) [dhātu]",
+      "text": "Elements (41) [dhātu]",
       "tag": "Elements"
     },
     {
@@ -260288,7 +261970,7 @@
       "text": "Mindfulness of dhammas (17) [dhammā-sati]",
       "tag": "Mindfulness of dhammas",
       "subtagCount": 5,
-      "subtagExcerptCount": 442
+      "subtagExcerptCount": 446
     },
     {
       "level": 5,
@@ -260307,9 +261989,9 @@
       "flags": "",
       "name": "Five Aggregates",
       "pali": "pañcakkhandhā",
-      "excerptCount": 147,
+      "excerptCount": 150,
       "subsumed": false,
-      "text": "Five Aggregates (147) [pañcakkhandhā]",
+      "text": "Five Aggregates (150) [pañcakkhandhā]",
       "tag": "Aggregates"
     },
     {
@@ -260329,9 +262011,9 @@
       "flags": "",
       "name": "Seven Factors of Awakening",
       "pali": "satta bojjhaṅgā",
-      "excerptCount": 29,
+      "excerptCount": 30,
       "subsumed": false,
-      "text": "Seven Factors of Awakening (29) [satta bojjhaṅgā]",
+      "text": "Seven Factors of Awakening (30) [satta bojjhaṅgā]",
       "tag": "Factors of Awakening"
     },
     {
@@ -260389,7 +262071,7 @@
       "text": "Right Concentration (27) [sammā-samādhi]",
       "tag": "Right Concentration",
       "subtagCount": 9,
-      "subtagExcerptCount": 719
+      "subtagExcerptCount": 723
     },
     {
       "level": 4,
@@ -260397,9 +262079,9 @@
       "flags": "*",
       "name": "Jhāna",
       "pali": "Jhāna",
-      "excerptCount": 111,
+      "excerptCount": 113,
       "subsumed": false,
-      "text": "Jhāna (111)",
+      "text": "Jhāna (113)",
       "tag": "Jhāna"
     },
     {
@@ -260419,9 +262101,9 @@
       "flags": "*",
       "name": "Directed thought and evaluation",
       "pali": "vitakka-vicāra",
-      "excerptCount": 114,
+      "excerptCount": 115,
       "subsumed": false,
-      "text": "Directed thought and evaluation (114) [vitakka-vicāra]",
+      "text": "Directed thought and evaluation (115) [vitakka-vicāra]",
       "tag": "Directed thought and evaluation"
     },
     {
@@ -260452,9 +262134,9 @@
       "flags": "*",
       "name": "Concentration",
       "pali": "samādhi",
-      "excerptCount": 172,
+      "excerptCount": 174,
       "subsumed": false,
-      "text": "Concentration (172) [samādhi]",
+      "text": "Concentration (174) [samādhi]",
       "tag": "Concentration"
     },
     {
@@ -260501,7 +262183,7 @@
       "text": "Four Noble Truths (105) [cattāri ariya-saccāni]",
       "tag": "Four Noble Truths",
       "subtagCount": 20,
-      "subtagExcerptCount": 1571
+      "subtagExcerptCount": 1580
     },
     {
       "level": 3,
@@ -260514,7 +262196,7 @@
       "text": "Noble Truth of Suffering (35) [dukkha ariya-sacca]",
       "tag": "Noble Truth of Suffering",
       "subtagCount": 8,
-      "subtagExcerptCount": 877
+      "subtagExcerptCount": 881
     },
     {
       "level": 4,
@@ -260566,9 +262248,9 @@
       "flags": "",
       "name": "Suffering",
       "pali": "dukkha",
-      "excerptCount": 399,
+      "excerptCount": 401,
       "subsumed": false,
-      "text": "Suffering (399) [dukkha]",
+      "text": "Suffering (401) [dukkha]",
       "tag": "Suffering"
     },
     {
@@ -260599,9 +262281,9 @@
       "flags": "",
       "name": "Five aggregates affected by clinging",
       "pali": "pañcupādānakkhandhā",
-      "excerptCount": 147,
+      "excerptCount": 150,
       "subsumed": true,
-      "text": "Five aggregates affected by clinging [pañcupādānakkhandhā] see Aggregates (147)",
+      "text": "Five aggregates affected by clinging [pañcupādānakkhandhā] see Aggregates (150)",
       "tag": "Aggregates"
     },
     {
@@ -260661,7 +262343,7 @@
       "text": "Noble Truth of the Cessation of Suffering (114) [dukkha-nirodha ariya-saccaṃ]",
       "tag": "Cessation of Suffering",
       "subtagCount": 5,
-      "subtagExcerptCount": 684
+      "subtagExcerptCount": 688
     },
     {
       "level": 4,
@@ -260680,9 +262362,9 @@
       "flags": "",
       "name": "Cessation",
       "pali": "nirodha",
-      "excerptCount": 69,
+      "excerptCount": 70,
       "subsumed": false,
-      "text": "Cessation (69) [nirodha]",
+      "text": "Cessation (70) [nirodha]",
       "tag": "Cessation"
     },
     {
@@ -260691,9 +262373,9 @@
       "flags": "",
       "name": "Relinquishment",
       "pali": "paṭinissagga",
-      "excerptCount": 343,
+      "excerptCount": 344,
       "subsumed": false,
-      "text": "Relinquishment (343) [paṭinissagga]",
+      "text": "Relinquishment (344) [paṭinissagga]",
       "tag": "Relinquishment"
     },
     {
@@ -260702,9 +262384,9 @@
       "flags": "",
       "name": "Release",
       "pali": "vossagga",
-      "excerptCount": 17,
+      "excerptCount": 18,
       "subsumed": false,
-      "text": "Release (17) [vossagga]",
+      "text": "Release (18) [vossagga]",
       "tag": "Release"
     },
     {
@@ -260713,9 +262395,9 @@
       "flags": "",
       "name": "Liberation",
       "pali": "vimutti",
-      "excerptCount": 212,
+      "excerptCount": 213,
       "subsumed": false,
-      "text": "Liberation (212) [vimutti]",
+      "text": "Liberation (213) [vimutti]",
       "tag": "Liberation"
     },
     {
@@ -260724,9 +262406,9 @@
       "flags": "*",
       "name": "Noble Truth of the Path to the Cessation of Suffering",
       "pali": "dukkha-nirodha-gāminī paṭipadā ariya-sacca",
-      "excerptCount": 83,
+      "excerptCount": 84,
       "subsumed": true,
-      "text": "Noble Truth of the Path to the Cessation of Suffering [dukkha-nirodha-gāminī paṭipadā ariya-sacca] see Eightfold Path (83)",
+      "text": "Noble Truth of the Path to the Cessation of Suffering [dukkha-nirodha-gāminī paṭipadā ariya-sacca] see Eightfold Path (84)",
       "tag": "Eightfold Path"
     },
     {
@@ -260735,12 +262417,12 @@
       "flags": "*",
       "name": "Aids to Awakening",
       "pali": "bodhipakkhiyādhammā",
-      "excerptCount": 7,
+      "excerptCount": 8,
       "subsumed": false,
-      "text": "Aids to Awakening (7) [bodhipakkhiyādhammā]",
+      "text": "Aids to Awakening (8) [bodhipakkhiyādhammā]",
       "tag": "Aids to Awakening",
       "subtagCount": 6,
-      "subtagExcerptCount": 354
+      "subtagExcerptCount": 357
     },
     {
       "level": 3,
@@ -260759,9 +262441,9 @@
       "flags": "4",
       "name": "Four Right Efforts",
       "pali": "cattāro sammappadhānā",
-      "excerptCount": 153,
+      "excerptCount": 155,
       "subsumed": true,
-      "text": "Four Right Efforts [cattāro sammappadhānā] see Right Effort (153)",
+      "text": "Four Right Efforts [cattāro sammappadhānā] see Right Effort (155)",
       "tag": "Right Effort"
     },
     {
@@ -260770,9 +262452,9 @@
       "flags": "4",
       "name": "Four Bases of Success",
       "pali": "cattāro iddhipādā",
-      "excerptCount": 19,
+      "excerptCount": 20,
       "subsumed": false,
-      "text": "Four Bases of Success (19) [cattāro iddhipādā]",
+      "text": "Four Bases of Success (20) [cattāro iddhipādā]",
       "tag": "Bases of Success"
     },
     {
@@ -260781,9 +262463,9 @@
       "flags": "5",
       "name": "Five Faculties",
       "pali": "pañca indriyā",
-      "excerptCount": 11,
+      "excerptCount": 12,
       "subsumed": false,
-      "text": "Five Faculties (11) [pañca indriyā]",
+      "text": "Five Faculties (12) [pañca indriyā]",
       "tag": "Faculties"
     },
     {
@@ -260792,9 +262474,9 @@
       "flags": "5",
       "name": "Five Powers",
       "pali": "pañca balā",
-      "excerptCount": 11,
+      "excerptCount": 12,
       "subsumed": true,
-      "text": "Five Powers [pañca balā] see Faculties (11)",
+      "text": "Five Powers [pañca balā] see Faculties (12)",
       "tag": "Faculties"
     },
     {
@@ -260803,9 +262485,9 @@
       "flags": "7",
       "name": "Seven Factors of Awakening",
       "pali": "satta bojjhaṅgā",
-      "excerptCount": 29,
+      "excerptCount": 30,
       "subsumed": false,
-      "text": "Seven Factors of Awakening (29) [satta bojjhaṅgā]",
+      "text": "Seven Factors of Awakening (30) [satta bojjhaṅgā]",
       "tag": "Factors of Awakening"
     },
     {
@@ -260814,9 +262496,9 @@
       "flags": "8",
       "name": "Noble Eightfold Path",
       "pali": "ariya aṭṭaṅgika magga",
-      "excerptCount": 83,
+      "excerptCount": 84,
       "subsumed": false,
-      "text": "Noble Eightfold Path (83) [ariya aṭṭaṅgika magga]",
+      "text": "Noble Eightfold Path (84) [ariya aṭṭaṅgika magga]",
       "tag": "Eightfold Path"
     },
     {
@@ -260825,12 +262507,12 @@
       "flags": "*",
       "name": "Four Bases of Success",
       "pali": "cattāro iddhipādā",
-      "excerptCount": 19,
+      "excerptCount": 20,
       "subsumed": false,
-      "text": "Four Bases of Success (19) [cattāro iddhipādā]",
+      "text": "Four Bases of Success (20) [cattāro iddhipādā]",
       "tag": "Bases of Success",
       "subtagCount": 4,
-      "subtagExcerptCount": 513
+      "subtagExcerptCount": 518
     },
     {
       "level": 3,
@@ -260872,9 +262554,9 @@
       "flags": "",
       "name": "Heart/mind",
       "pali": "citta",
-      "excerptCount": 91,
+      "excerptCount": 93,
       "subsumed": false,
-      "text": "Heart/mind (91) [citta]",
+      "text": "Heart/mind (93) [citta]",
       "tag": "Heart/mind"
     },
     {
@@ -260883,9 +262565,9 @@
       "flags": "",
       "name": "Investigation",
       "pali": "vīmaṃsā",
-      "excerptCount": 272,
+      "excerptCount": 275,
       "subsumed": true,
-      "text": "Investigation [vīmaṃsā] see Discernment (272)",
+      "text": "Investigation [vīmaṃsā] see Discernment (275)",
       "tag": "Discernment"
     },
     {
@@ -260894,12 +262576,12 @@
       "flags": "*",
       "name": "Five Faculties",
       "pali": "pañca indriyā",
-      "excerptCount": 11,
+      "excerptCount": 12,
       "subsumed": false,
-      "text": "Five Faculties (11) [pañca indriyā]",
+      "text": "Five Faculties (12) [pañca indriyā]",
       "tag": "Faculties",
       "subtagCount": 5,
-      "subtagExcerptCount": 775
+      "subtagExcerptCount": 781
     },
     {
       "level": 3,
@@ -260907,9 +262589,9 @@
       "flags": "*",
       "name": "Faith",
       "pali": "saddhā",
-      "excerptCount": 178,
+      "excerptCount": 180,
       "subsumed": false,
-      "text": "Faith (178) [saddhā]",
+      "text": "Faith (180) [saddhā]",
       "tag": "Faith"
     },
     {
@@ -260940,9 +262622,9 @@
       "flags": "",
       "name": "Concentration",
       "pali": "samādhi",
-      "excerptCount": 172,
+      "excerptCount": 174,
       "subsumed": false,
-      "text": "Concentration (172) [samādhi]",
+      "text": "Concentration (174) [samādhi]",
       "tag": "Concentration"
     },
     {
@@ -260951,9 +262633,9 @@
       "flags": "*",
       "name": "Discernment",
       "pali": "paññā",
-      "excerptCount": 272,
+      "excerptCount": 275,
       "subsumed": false,
-      "text": "Discernment (272) [paññā]",
+      "text": "Discernment (275) [paññā]",
       "tag": "Discernment"
     },
     {
@@ -260962,12 +262644,12 @@
       "flags": "*",
       "name": "Seven Factors of Awakening",
       "pali": "satta bojjhaṅgā",
-      "excerptCount": 29,
+      "excerptCount": 30,
       "subsumed": false,
-      "text": "Seven Factors of Awakening (29) [satta bojjhaṅgā]",
+      "text": "Seven Factors of Awakening (30) [satta bojjhaṅgā]",
       "tag": "Factors of Awakening",
       "subtagCount": 7,
-      "subtagExcerptCount": 732
+      "subtagExcerptCount": 735
     },
     {
       "level": 3,
@@ -260986,9 +262668,9 @@
       "flags": "",
       "name": "Investigation of states",
       "pali": "dhamma-vicaya",
-      "excerptCount": 81,
+      "excerptCount": 82,
       "subsumed": false,
-      "text": "Investigation of states (81) [dhamma-vicaya]",
+      "text": "Investigation of states (82) [dhamma-vicaya]",
       "tag": "Investigation of states"
     },
     {
@@ -261030,9 +262712,9 @@
       "flags": "",
       "name": "Concentration",
       "pali": "samādhi",
-      "excerptCount": 172,
+      "excerptCount": 174,
       "subsumed": false,
-      "text": "Concentration (172) [samādhi]",
+      "text": "Concentration (174) [samādhi]",
       "tag": "Concentration"
     },
     {
@@ -261057,7 +262739,7 @@
       "text": "Divine Abidings (44) [brahmavihārā]",
       "tag": "Divine Abidings",
       "subtagCount": 4,
-      "subtagExcerptCount": 456
+      "subtagExcerptCount": 457
     },
     {
       "level": 3,
@@ -261076,9 +262758,9 @@
       "flags": "*",
       "name": "Compassion",
       "pali": "karuṇā",
-      "excerptCount": 178,
+      "excerptCount": 179,
       "subsumed": false,
-      "text": "Compassion (178) [karuṇā]",
+      "text": "Compassion (179) [karuṇā]",
       "tag": "Compassion"
     },
     {
@@ -261114,7 +262796,7 @@
       "text": "Seven Treasures (9) [satta dhanā]",
       "tag": "Treasures",
       "subtagCount": 12,
-      "subtagExcerptCount": 1025
+      "subtagExcerptCount": 1029
     },
     {
       "level": 3,
@@ -261122,9 +262804,9 @@
       "flags": "",
       "name": "Faith",
       "pali": "saddhā",
-      "excerptCount": 178,
+      "excerptCount": 180,
       "subsumed": false,
-      "text": "Faith (178) [saddhā]",
+      "text": "Faith (180) [saddhā]",
       "tag": "Faith"
     },
     {
@@ -261247,9 +262929,9 @@
       "flags": "",
       "name": "Discernment",
       "pali": "paññā",
-      "excerptCount": 272,
+      "excerptCount": 275,
       "subsumed": false,
-      "text": "Discernment (272) [paññā]",
+      "text": "Discernment (275) [paññā]",
       "tag": "Discernment"
     },
     {
@@ -261263,7 +262945,7 @@
       "text": "Ten Perfections (30) [dasa pāramiyo]",
       "tag": "Perfections",
       "subtagCount": 10,
-      "subtagExcerptCount": 1036
+      "subtagExcerptCount": 1040
     },
     {
       "level": 3,
@@ -261304,9 +262986,9 @@
       "flags": "",
       "name": "Discernment",
       "pali": "paññā",
-      "excerptCount": 272,
+      "excerptCount": 275,
       "subsumed": false,
-      "text": "Discernment (272) [paññā]",
+      "text": "Discernment (275) [paññā]",
       "tag": "Discernment"
     },
     {
@@ -261337,9 +263019,9 @@
       "flags": "",
       "name": "Truth",
       "pali": "sacca",
-      "excerptCount": 86,
+      "excerptCount": 87,
       "subsumed": false,
-      "text": "Truth (86) [sacca]",
+      "text": "Truth (87) [sacca]",
       "tag": "Truth"
     },
     {
@@ -261386,7 +263068,7 @@
       "text": "Progress of insight (20)",
       "tag": "Progress of insight",
       "subtagCount": 9,
-      "subtagExcerptCount": 838
+      "subtagExcerptCount": 844
     },
     {
       "level": 3,
@@ -261405,9 +263087,9 @@
       "flags": "",
       "name": "Concentration",
       "pali": "samādhi",
-      "excerptCount": 172,
+      "excerptCount": 174,
       "subsumed": false,
-      "text": "Concentration (172) [samādhi]",
+      "text": "Concentration (174) [samādhi]",
       "tag": "Concentration"
     },
     {
@@ -261416,9 +263098,9 @@
       "flags": "",
       "name": "Knowledge and vision",
       "pali": "ñāṇadassana",
-      "excerptCount": 42,
+      "excerptCount": 43,
       "subsumed": false,
-      "text": "Knowledge and vision (42) [ñāṇadassana]",
+      "text": "Knowledge and vision (43) [ñāṇadassana]",
       "tag": "Knowledge and vision"
     },
     {
@@ -261449,9 +263131,9 @@
       "flags": "*",
       "name": "Cessation",
       "pali": "nirodha",
-      "excerptCount": 69,
+      "excerptCount": 70,
       "subsumed": false,
-      "text": "Cessation (69) [nirodha]",
+      "text": "Cessation (70) [nirodha]",
       "tag": "Cessation"
     },
     {
@@ -261460,9 +263142,9 @@
       "flags": "*",
       "name": "Relinquishment",
       "pali": "paṭinissagga",
-      "excerptCount": 343,
+      "excerptCount": 344,
       "subsumed": false,
-      "text": "Relinquishment (343) [paṭinissagga]",
+      "text": "Relinquishment (344) [paṭinissagga]",
       "tag": "Relinquishment"
     },
     {
@@ -261471,9 +263153,9 @@
       "flags": "*",
       "name": "Release",
       "pali": "vossagga",
-      "excerptCount": 17,
+      "excerptCount": 18,
       "subsumed": false,
-      "text": "Release (17) [vossagga]",
+      "text": "Release (18) [vossagga]",
       "tag": "Release"
     },
     {
@@ -261482,9 +263164,9 @@
       "flags": "*",
       "name": "Liberation",
       "pali": "vimutti",
-      "excerptCount": 212,
+      "excerptCount": 213,
       "subsumed": false,
-      "text": "Liberation (212) [vimutti]",
+      "text": "Liberation (213) [vimutti]",
       "tag": "Liberation"
     },
     {
@@ -261493,12 +263175,12 @@
       "flags": "",
       "name": "Stages of awakening",
       "pali": "",
-      "excerptCount": 54,
+      "excerptCount": 55,
       "subsumed": false,
-      "text": "Stages of awakening (54)",
+      "text": "Stages of awakening (55)",
       "tag": "Stages of awakening",
       "subtagCount": 13,
-      "subtagExcerptCount": 486
+      "subtagExcerptCount": 496
     },
     {
       "level": 3,
@@ -261506,12 +263188,12 @@
       "flags": "",
       "name": "Stream entry",
       "pali": "sotāpanna",
-      "excerptCount": 91,
+      "excerptCount": 99,
       "subsumed": false,
-      "text": "Stream entry (91) [sotāpanna]",
+      "text": "Stream entry (99) [sotāpanna]",
       "tag": "Stream entry",
       "subtagCount": 6,
-      "subtagExcerptCount": 302
+      "subtagExcerptCount": 311
     },
     {
       "level": 4,
@@ -261524,7 +263206,7 @@
       "text": "Factors for stream entry (9) [sotāpattiyaṅga]",
       "tag": "Factors for stream entry",
       "subtagCount": 5,
-      "subtagExcerptCount": 231
+      "subtagExcerptCount": 233
     },
     {
       "level": 5,
@@ -261556,9 +263238,9 @@
       "flags": "",
       "name": "Hearing the true Dhamma",
       "pali": "saddhammassavana",
-      "excerptCount": 53,
+      "excerptCount": 54,
       "subsumed": false,
-      "text": "Hearing the true Dhamma (53) [saddhammassavana]",
+      "text": "Hearing the true Dhamma (54) [saddhammassavana]",
       "tag": "Hearing the true Dhamma"
     },
     {
@@ -261578,9 +263260,9 @@
       "flags": "",
       "name": "Practicing in accordance with Dhamma",
       "pali": "dhammā­nu­dhamma­p­paṭipatti",
-      "excerptCount": 41,
+      "excerptCount": 43,
       "subsumed": false,
-      "text": "Practicing in accordance with Dhamma (41) [dhammā­nu­dhamma­p­paṭipatti]",
+      "text": "Practicing in accordance with Dhamma (43) [dhammā­nu­dhamma­p­paṭipatti]",
       "tag": "Practicing in accordance with Dhamma"
     },
     {
@@ -261611,9 +263293,9 @@
       "flags": "",
       "name": "Arahant",
       "pali": "Arahant",
-      "excerptCount": 69,
+      "excerptCount": 71,
       "subsumed": false,
-      "text": "Arahant (69)",
+      "text": "Arahant (71)",
       "tag": "Arahant"
     },
     {
@@ -261671,7 +263353,7 @@
       "text": "Spiritual search (18) [ariya-pariyesanā]",
       "tag": "Spiritual search",
       "subtagCount": 2,
-      "subtagExcerptCount": 222
+      "subtagExcerptCount": 225
     },
     {
       "level": 3,
@@ -261679,9 +263361,9 @@
       "flags": "",
       "name": "Spiritual urgency",
       "pali": "saṃvega",
-      "excerptCount": 31,
+      "excerptCount": 32,
       "subsumed": false,
-      "text": "Spiritual urgency (31) [saṃvega]",
+      "text": "Spiritual urgency (32) [saṃvega]",
       "tag": "Spiritual urgency"
     },
     {
@@ -261690,9 +263372,9 @@
       "flags": "",
       "name": "Confidence",
       "pali": "pasāda",
-      "excerptCount": 178,
+      "excerptCount": 180,
       "subsumed": true,
-      "text": "Confidence [pasāda] see Faith (178)",
+      "text": "Confidence [pasāda] see Faith (180)",
       "tag": "Faith"
     },
     {
@@ -261800,9 +263482,9 @@
       "flags": "",
       "name": "Self-reliance",
       "pali": "",
-      "excerptCount": 39,
+      "excerptCount": 40,
       "subsumed": false,
-      "text": "Self-reliance (39)",
+      "text": "Self-reliance (40)",
       "tag": "Self-reliance"
     },
     {
@@ -261811,12 +263493,12 @@
       "flags": "",
       "name": "Unskillful qualities",
       "pali": "akusalā dhammā",
-      "excerptCount": 86,
+      "excerptCount": 89,
       "subsumed": false,
-      "text": "Unskillful qualities (86) [akusalā dhammā]",
+      "text": "Unskillful qualities (89) [akusalā dhammā]",
       "tag": "Unskillful qualities",
       "subtagCount": 40,
-      "subtagExcerptCount": 1579
+      "subtagExcerptCount": 1595
     },
     {
       "level": 2,
@@ -261824,12 +263506,12 @@
       "flags": "",
       "name": "Three Unwholesome Roots",
       "pali": "ti-akusala-mūlā",
-      "excerptCount": 111,
+      "excerptCount": 112,
       "subsumed": false,
-      "text": "Three Unwholesome Roots (111) [ti-akusala-mūlā]",
+      "text": "Three Unwholesome Roots (112) [ti-akusala-mūlā]",
       "tag": "Unwholesome Roots",
       "subtagCount": 3,
-      "subtagExcerptCount": 340
+      "subtagExcerptCount": 343
     },
     {
       "level": 3,
@@ -261837,9 +263519,9 @@
       "flags": "*",
       "name": "Greed",
       "pali": "lobha",
-      "excerptCount": 23,
+      "excerptCount": 24,
       "subsumed": false,
-      "text": "Greed (23) [lobha]",
+      "text": "Greed (24) [lobha]",
       "tag": "Greed"
     },
     {
@@ -261848,9 +263530,9 @@
       "flags": "*",
       "name": "Aversion",
       "pali": "dosa",
-      "excerptCount": 162,
+      "excerptCount": 163,
       "subsumed": false,
-      "text": "Aversion (162) [dosa]",
+      "text": "Aversion (163) [dosa]",
       "tag": "Aversion"
     },
     {
@@ -261859,9 +263541,9 @@
       "flags": "*",
       "name": "Delusion",
       "pali": "moha",
-      "excerptCount": 86,
+      "excerptCount": 87,
       "subsumed": false,
-      "text": "Delusion (86) [moha]",
+      "text": "Delusion (87) [moha]",
       "tag": "Delusion"
     },
     {
@@ -261875,7 +263557,7 @@
       "text": "Four Biases (4) [catarī agatī]",
       "tag": "Biases",
       "subtagCount": 4,
-      "subtagExcerptCount": 430
+      "subtagExcerptCount": 434
     },
     {
       "level": 3,
@@ -261894,9 +263576,9 @@
       "flags": "h",
       "name": "Bias from aversion",
       "pali": "dosāgati",
-      "excerptCount": 162,
+      "excerptCount": 163,
       "subsumed": true,
-      "text": "Bias from aversion [dosāgati] see Aversion (162)",
+      "text": "Bias from aversion [dosāgati] see Aversion (163)",
       "tag": "Aversion"
     },
     {
@@ -261905,9 +263587,9 @@
       "flags": "h",
       "name": "Bias from delustion",
       "pali": "mohāgati",
-      "excerptCount": 86,
+      "excerptCount": 87,
       "subsumed": true,
-      "text": "Bias from delustion [mohāgati] see Delusion (86)",
+      "text": "Bias from delustion [mohāgati] see Delusion (87)",
       "tag": "Delusion"
     },
     {
@@ -261916,9 +263598,9 @@
       "flags": "h",
       "name": "Bias from fear",
       "pali": "bhayāgati",
-      "excerptCount": 122,
+      "excerptCount": 124,
       "subsumed": true,
-      "text": "Bias from fear [bhayāgati] see Fear (122)",
+      "text": "Bias from fear [bhayāgati] see Fear (124)",
       "tag": "Fear"
     },
     {
@@ -261932,7 +263614,7 @@
       "text": "Outflows (10) [āsava]",
       "tag": "Outflows",
       "subtagCount": 4,
-      "subtagExcerptCount": 288
+      "subtagExcerptCount": 289
     },
     {
       "level": 3,
@@ -261962,9 +263644,9 @@
       "flags": "",
       "name": "Ignorance",
       "pali": "avijjāsava",
-      "excerptCount": 34,
+      "excerptCount": 35,
       "subsumed": false,
-      "text": "Ignorance (34) [avijjāsava]",
+      "text": "Ignorance (35) [avijjāsava]",
       "tag": "Ignorance"
     },
     {
@@ -261989,7 +263671,7 @@
       "text": "Five Hindrances (99) [pañca nīvaraṇāni]",
       "tag": "Hindrances",
       "subtagCount": 5,
-      "subtagExcerptCount": 432
+      "subtagExcerptCount": 435
     },
     {
       "level": 3,
@@ -262030,9 +263712,9 @@
       "flags": "*",
       "name": "Restlessness and worry",
       "pali": "uddhacca-kukkucca",
-      "excerptCount": 105,
+      "excerptCount": 107,
       "subsumed": false,
-      "text": "Restlessness and worry (105) [uddhacca-kukkucca]",
+      "text": "Restlessness and worry (107) [uddhacca-kukkucca]",
       "tag": "Restlessness and worry"
     },
     {
@@ -262041,9 +263723,9 @@
       "flags": "*",
       "name": "Doubt",
       "pali": "vicikiccha",
-      "excerptCount": 76,
+      "excerptCount": 77,
       "subsumed": false,
-      "text": "Doubt (76) [vicikiccha]",
+      "text": "Doubt (77) [vicikiccha]",
       "tag": "Doubt"
     },
     {
@@ -262052,12 +263734,12 @@
       "flags": "",
       "name": "Ten Fetters",
       "pali": "dasa saṃyojanā",
-      "excerptCount": 22,
+      "excerptCount": 23,
       "subsumed": false,
-      "text": "Ten Fetters (22) [dasa saṃyojanā]",
+      "text": "Ten Fetters (23) [dasa saṃyojanā]",
       "tag": "Fetters",
       "subtagCount": 10,
-      "subtagExcerptCount": 669
+      "subtagExcerptCount": 681
     },
     {
       "level": 3,
@@ -262065,9 +263747,9 @@
       "flags": "*",
       "name": "Self-identity view",
       "pali": "sakkāya-diṭṭhi",
-      "excerptCount": 313,
+      "excerptCount": 319,
       "subsumed": false,
-      "text": "Self-identity view (313) [sakkāya-diṭṭhi]",
+      "text": "Self-identity view (319) [sakkāya-diṭṭhi]",
       "tag": "Self-identity view"
     },
     {
@@ -262076,9 +263758,9 @@
       "flags": "",
       "name": "Doubt",
       "pali": "vicikicchā",
-      "excerptCount": 76,
+      "excerptCount": 77,
       "subsumed": false,
-      "text": "Doubt (76) [vicikicchā]",
+      "text": "Doubt (77) [vicikicchā]",
       "tag": "Doubt"
     },
     {
@@ -262087,9 +263769,9 @@
       "flags": "",
       "name": "Attachment to precepts and practices",
       "pali": "sīlabbata-parāmāsa",
-      "excerptCount": 31,
+      "excerptCount": 32,
       "subsumed": false,
-      "text": "Attachment to precepts and practices (31) [sīlabbata-parāmāsa]",
+      "text": "Attachment to precepts and practices (32) [sīlabbata-parāmāsa]",
       "tag": "Attachment to precepts and practices"
     },
     {
@@ -262142,9 +263824,9 @@
       "flags": "*",
       "name": "Conceit",
       "pali": "māna",
-      "excerptCount": 74,
+      "excerptCount": 75,
       "subsumed": false,
-      "text": "Conceit (74) [māna]",
+      "text": "Conceit (75) [māna]",
       "tag": "Conceit"
     },
     {
@@ -262153,9 +263835,9 @@
       "flags": "",
       "name": "Restlessness",
       "pali": "uddhacca",
-      "excerptCount": 105,
+      "excerptCount": 107,
       "subsumed": true,
-      "text": "Restlessness [uddhacca] see Restlessness and worry (105)",
+      "text": "Restlessness [uddhacca] see Restlessness and worry (107)",
       "tag": "Restlessness and worry"
     },
     {
@@ -262164,9 +263846,9 @@
       "flags": "",
       "name": "Ignorance",
       "pali": "avijjā",
-      "excerptCount": 34,
+      "excerptCount": 35,
       "subsumed": false,
-      "text": "Ignorance (34) [avijjā]",
+      "text": "Ignorance (35) [avijjā]",
       "tag": "Ignorance"
     },
     {
@@ -262186,9 +263868,9 @@
       "flags": "",
       "name": "Defilement",
       "pali": "kilesa",
-      "excerptCount": 111,
+      "excerptCount": 112,
       "subsumed": true,
-      "text": "Defilement [kilesa] see Unwholesome Roots (111)",
+      "text": "Defilement [kilesa] see Unwholesome Roots (112)",
       "tag": "Unwholesome Roots"
     },
     {
@@ -262213,7 +263895,7 @@
       "text": "Proliferation (214) [papañca]",
       "tag": "Proliferation",
       "subtagCount": 3,
-      "subtagExcerptCount": 456
+      "subtagExcerptCount": 458
     },
     {
       "level": 3,
@@ -262221,9 +263903,9 @@
       "flags": "",
       "name": "Craving",
       "pali": "taṇhā",
-      "excerptCount": 113,
+      "excerptCount": 114,
       "subsumed": false,
-      "text": "Craving (113) [taṇhā]",
+      "text": "Craving (114) [taṇhā]",
       "tag": "Craving"
     },
     {
@@ -262243,9 +263925,9 @@
       "flags": "",
       "name": "Conceit",
       "pali": "māna",
-      "excerptCount": 74,
+      "excerptCount": 75,
       "subsumed": false,
-      "text": "Conceit (74) [māna]",
+      "text": "Conceit (75) [māna]",
       "tag": "Conceit"
     },
     {
@@ -262260,7 +263942,7 @@
       "tag": "",
       "virtualTag": "Conceit-related",
       "subtagCount": 8,
-      "subtagExcerptCount": 469
+      "subtagExcerptCount": 476
     },
     {
       "level": 3,
@@ -262268,9 +263950,9 @@
       "flags": "",
       "name": "Self-identity view",
       "pali": "sakkāya-diṭṭhi",
-      "excerptCount": 313,
+      "excerptCount": 319,
       "subsumed": false,
-      "text": "Self-identity view (313) [sakkāya-diṭṭhi]",
+      "text": "Self-identity view (319) [sakkāya-diṭṭhi]",
       "tag": "Self-identity view"
     },
     {
@@ -262279,9 +263961,9 @@
       "flags": "",
       "name": "Conceit",
       "pali": "māna",
-      "excerptCount": 74,
+      "excerptCount": 75,
       "subsumed": false,
-      "text": "Conceit (74) [māna]",
+      "text": "Conceit (75) [māna]",
       "tag": "Conceit"
     },
     {
@@ -262290,9 +263972,9 @@
       "flags": "",
       "name": "Judgementalism",
       "pali": "",
-      "excerptCount": 54,
+      "excerptCount": 55,
       "subsumed": false,
-      "text": "Judgementalism (54)",
+      "text": "Judgementalism (55)",
       "tag": "Judgementalism"
     },
     {
@@ -262334,9 +264016,9 @@
       "flags": "",
       "name": "Selfishness",
       "pali": "",
-      "excerptCount": 13,
+      "excerptCount": 14,
       "subsumed": false,
-      "text": "Selfishness (13)",
+      "text": "Selfishness (14)",
       "tag": "Selfishness"
     },
     {
@@ -262367,9 +264049,9 @@
       "flags": "",
       "name": "Selfish love",
       "pali": "piya",
-      "excerptCount": 186,
+      "excerptCount": 188,
       "subsumed": true,
-      "text": "Selfish love [piya] see Clinging (186)",
+      "text": "Selfish love [piya] see Clinging (188)",
       "tag": "Clinging"
     },
     {
@@ -262450,7 +264132,7 @@
       "tag": "",
       "virtualTag": "Indeterminate qualities",
       "subtagCount": 48,
-      "subtagExcerptCount": 2022
+      "subtagExcerptCount": 2036
     },
     {
       "level": 2,
@@ -262463,7 +264145,7 @@
       "text": "Four Nutriments (12) [cattāro āhārā]",
       "tag": "Nutriment",
       "subtagCount": 4,
-      "subtagExcerptCount": 260
+      "subtagExcerptCount": 261
     },
     {
       "level": 3,
@@ -262504,9 +264186,9 @@
       "flags": "",
       "name": "Consciousness",
       "pali": "viññāṇa",
-      "excerptCount": 67,
+      "excerptCount": 68,
       "subsumed": false,
-      "text": "Consciousness (67) [viññāṇa]",
+      "text": "Consciousness (68) [viññāṇa]",
       "tag": "Consciousness"
     },
     {
@@ -262515,12 +264197,12 @@
       "flags": "*",
       "name": "Five Aggregates",
       "pali": "pañcakkhandhā",
-      "excerptCount": 147,
+      "excerptCount": 150,
       "subsumed": false,
-      "text": "Five Aggregates (147) [pañcakkhandhā]",
+      "text": "Five Aggregates (150) [pañcakkhandhā]",
       "tag": "Aggregates",
       "subtagCount": 5,
-      "subtagExcerptCount": 438
+      "subtagExcerptCount": 443
     },
     {
       "level": 3,
@@ -262539,9 +264221,9 @@
       "flags": "*",
       "name": "Feeling",
       "pali": "vedanā",
-      "excerptCount": 105,
+      "excerptCount": 106,
       "subsumed": false,
-      "text": "Feeling (105) [vedanā]",
+      "text": "Feeling (106) [vedanā]",
       "tag": "Feeling"
     },
     {
@@ -262550,9 +264232,9 @@
       "flags": "*",
       "name": "Perception",
       "pali": "saññā",
-      "excerptCount": 116,
+      "excerptCount": 117,
       "subsumed": false,
-      "text": "Perception (116) [saññā]",
+      "text": "Perception (117) [saññā]",
       "tag": "Perception"
     },
     {
@@ -262561,9 +264243,9 @@
       "flags": "*",
       "name": "Volitional formations",
       "pali": "saṅkhārā",
-      "excerptCount": 93,
+      "excerptCount": 95,
       "subsumed": false,
-      "text": "Volitional formations (93) [saṅkhārā]",
+      "text": "Volitional formations (95) [saṅkhārā]",
       "tag": "Volitional formations"
     },
     {
@@ -262572,9 +264254,9 @@
       "flags": "*",
       "name": "Consciousness",
       "pali": "viññāṇa",
-      "excerptCount": 67,
+      "excerptCount": 68,
       "subsumed": false,
-      "text": "Consciousness (67) [viññāṇa]",
+      "text": "Consciousness (68) [viññāṇa]",
       "tag": "Consciousness"
     },
     {
@@ -262599,7 +264281,7 @@
       "text": "Dependent origination (55) [paticca-samuppāda]",
       "tag": "Dependent origination",
       "subtagCount": 20,
-      "subtagExcerptCount": 1364
+      "subtagExcerptCount": 1374
     },
     {
       "level": 3,
@@ -262607,9 +264289,9 @@
       "flags": "*",
       "name": "Ignorance",
       "pali": "avijjā",
-      "excerptCount": 34,
+      "excerptCount": 35,
       "subsumed": false,
-      "text": "Ignorance (34) [avijjā]",
+      "text": "Ignorance (35) [avijjā]",
       "tag": "Ignorance"
     },
     {
@@ -262618,9 +264300,9 @@
       "flags": "",
       "name": "Volitional formations",
       "pali": "saṅkhāra",
-      "excerptCount": 93,
+      "excerptCount": 95,
       "subsumed": false,
-      "text": "Volitional formations (93) [saṅkhāra]",
+      "text": "Volitional formations (95) [saṅkhāra]",
       "tag": "Volitional formations"
     },
     {
@@ -262629,9 +264311,9 @@
       "flags": "",
       "name": "Consciousness",
       "pali": "viññāṇa",
-      "excerptCount": 67,
+      "excerptCount": 68,
       "subsumed": false,
-      "text": "Consciousness (67) [viññāṇa]",
+      "text": "Consciousness (68) [viññāṇa]",
       "tag": "Consciousness"
     },
     {
@@ -262640,9 +264322,9 @@
       "flags": "",
       "name": "Name and form",
       "pali": "nāma-rūpa",
-      "excerptCount": 147,
+      "excerptCount": 150,
       "subsumed": true,
-      "text": "Name and form [nāma-rūpa] see Aggregates (147)",
+      "text": "Name and form [nāma-rūpa] see Aggregates (150)",
       "tag": "Aggregates"
     },
     {
@@ -262673,12 +264355,12 @@
       "flags": "",
       "name": "Feeling",
       "pali": "vedanā",
-      "excerptCount": 105,
+      "excerptCount": 106,
       "subsumed": false,
-      "text": "Feeling (105) [vedanā]",
+      "text": "Feeling (106) [vedanā]",
       "tag": "Feeling",
       "subtagCount": 3,
-      "subtagExcerptCount": 414
+      "subtagExcerptCount": 415
     },
     {
       "level": 4,
@@ -262719,12 +264401,12 @@
       "flags": "*",
       "name": "Craving",
       "pali": "taṇhā",
-      "excerptCount": 113,
+      "excerptCount": 114,
       "subsumed": false,
-      "text": "Craving (113) [taṇhā]",
+      "text": "Craving (114) [taṇhā]",
       "tag": "Craving",
       "subtagCount": 3,
-      "subtagExcerptCount": 284
+      "subtagExcerptCount": 285
     },
     {
       "level": 4,
@@ -262765,12 +264447,12 @@
       "flags": "",
       "name": "Clinging",
       "pali": "upādāna",
-      "excerptCount": 186,
+      "excerptCount": 188,
       "subsumed": false,
-      "text": "Clinging (186) [upādāna]",
+      "text": "Clinging (188) [upādāna]",
       "tag": "Clinging",
       "subtagCount": 4,
-      "subtagExcerptCount": 392
+      "subtagExcerptCount": 396
     },
     {
       "level": 4,
@@ -262800,9 +264482,9 @@
       "flags": "h",
       "name": "Precepts-and-practices clinging",
       "pali": "sīlabbatupādāna",
-      "excerptCount": 31,
+      "excerptCount": 32,
       "subsumed": true,
-      "text": "Precepts-and-practices clinging [sīlabbatupādāna] see Attachment to precepts and practices (31)",
+      "text": "Precepts-and-practices clinging [sīlabbatupādāna] see Attachment to precepts and practices (32)",
       "tag": "Attachment to precepts and practices"
     },
     {
@@ -262811,9 +264493,9 @@
       "flags": "",
       "name": "Doctrine-of-self clinging",
       "pali": "attavādupādāna",
-      "excerptCount": 14,
+      "excerptCount": 15,
       "subsumed": false,
-      "text": "Doctrine-of-self clinging (14) [attavādupādāna]",
+      "text": "Doctrine-of-self clinging (15) [attavādupādāna]",
       "tag": "Doctrine-of-self clinging"
     },
     {
@@ -262844,9 +264526,9 @@
       "flags": "",
       "name": "Suffering",
       "pali": "dukkha",
-      "excerptCount": 399,
+      "excerptCount": 401,
       "subsumed": false,
-      "text": "Suffering (399) [dukkha]",
+      "text": "Suffering (401) [dukkha]",
       "tag": "Suffering"
     },
     {
@@ -262855,12 +264537,12 @@
       "flags": "",
       "name": "Characteristics of existence",
       "pali": "",
-      "excerptCount": 71,
+      "excerptCount": 72,
       "subsumed": false,
-      "text": "Characteristics of existence (71)",
+      "text": "Characteristics of existence (72)",
       "tag": "Characteristics of existence",
       "subtagCount": 9,
-      "subtagExcerptCount": 914
+      "subtagExcerptCount": 921
     },
     {
       "level": 3,
@@ -262868,9 +264550,9 @@
       "flags": "*",
       "name": "Impermanence",
       "pali": "anicca",
-      "excerptCount": 223,
+      "excerptCount": 226,
       "subsumed": false,
-      "text": "Impermanence (223) [anicca]",
+      "text": "Impermanence (226) [anicca]",
       "tag": "Impermanence"
     },
     {
@@ -262879,9 +264561,9 @@
       "flags": "*",
       "name": "Suffering",
       "pali": "dukkha",
-      "excerptCount": 399,
+      "excerptCount": 401,
       "subsumed": false,
-      "text": "Suffering (399) [dukkha]",
+      "text": "Suffering (401) [dukkha]",
       "tag": "Suffering"
     },
     {
@@ -262890,9 +264572,9 @@
       "flags": "*",
       "name": "Not-self",
       "pali": "anatta",
-      "excerptCount": 175,
+      "excerptCount": 176,
       "subsumed": false,
-      "text": "Not-self (175) [anatta]",
+      "text": "Not-self (176) [anatta]",
       "tag": "Not-self"
     },
     {
@@ -262972,7 +264654,7 @@
       "text": "Three Aspects of Understanding (13)",
       "tag": "Aspects of Understanding",
       "subtagCount": 3,
-      "subtagExcerptCount": 57
+      "subtagExcerptCount": 58
     },
     {
       "level": 3,
@@ -262980,9 +264662,9 @@
       "flags": "",
       "name": "Benefit/gratification",
       "pali": "assāda",
-      "excerptCount": 21,
+      "excerptCount": 22,
       "subsumed": false,
-      "text": "Benefit/gratification (21) [assāda]",
+      "text": "Benefit/gratification (22) [assāda]",
       "tag": "Benefit/gratification"
     },
     {
@@ -263035,9 +264717,9 @@
       "flags": "",
       "name": "Attitude",
       "pali": "",
-      "excerptCount": 11,
+      "excerptCount": 12,
       "subsumed": false,
-      "text": "Attitude (11)",
+      "text": "Attitude (12)",
       "tag": "Attitude"
     },
     {
@@ -263046,12 +264728,12 @@
       "flags": "",
       "name": "Personality",
       "pali": "",
-      "excerptCount": 64,
+      "excerptCount": 65,
       "subsumed": false,
-      "text": "Personality (64)",
+      "text": "Personality (65)",
       "tag": "Personality",
       "subtagCount": 2,
-      "subtagExcerptCount": 184
+      "subtagExcerptCount": 185
     },
     {
       "level": 3,
@@ -263081,9 +264763,9 @@
       "flags": "*",
       "name": "Fear",
       "pali": "bhaya",
-      "excerptCount": 122,
+      "excerptCount": 124,
       "subsumed": false,
-      "text": "Fear (122) [bhaya]",
+      "text": "Fear (124) [bhaya]",
       "tag": "Fear"
     },
     {
@@ -263125,12 +264807,12 @@
       "flags": "",
       "name": "Three Refuges",
       "pali": "tisaraṇa",
-      "excerptCount": 92,
+      "excerptCount": 93,
       "subsumed": false,
-      "text": "Three Refuges (92) [tisaraṇa]",
+      "text": "Three Refuges (93) [tisaraṇa]",
       "tag": "Three Refuges",
       "subtagCount": 6,
-      "subtagExcerptCount": 548
+      "subtagExcerptCount": 550
     },
     {
       "level": 2,
@@ -263184,9 +264866,9 @@
       "flags": "CE",
       "name": "Dhamma",
       "pali": "Dhamma",
-      "excerptCount": 121,
+      "excerptCount": 123,
       "subsumed": false,
-      "text": "Dhamma (121)",
+      "text": "Dhamma (123)",
       "tag": "Dhamma"
     },
     {
@@ -263807,7 +265489,7 @@
       "text": "Meditation (133) [bhāvanā]",
       "tag": "Meditation",
       "subtagCount": 70,
-      "subtagExcerptCount": 2159
+      "subtagExcerptCount": 2173
     },
     {
       "level": 2,
@@ -263826,9 +265508,9 @@
       "flags": "",
       "name": "Right Effort",
       "pali": "sammā-vāyāma",
-      "excerptCount": 153,
+      "excerptCount": 155,
       "subsumed": false,
-      "text": "Right Effort (153) [sammā-vāyāma]",
+      "text": "Right Effort (155) [sammā-vāyāma]",
       "tag": "Right Effort"
     },
     {
@@ -263842,7 +265524,7 @@
       "text": "Four Foundations of Mindfulness [cattāro satipaṭṭhānā] see Right Mindfulness (90)",
       "tag": "Right Mindfulness",
       "subtagCount": 12,
-      "subtagExcerptCount": 878
+      "subtagExcerptCount": 881
     },
     {
       "level": 3,
@@ -263850,12 +265532,12 @@
       "flags": "",
       "name": "Mindfulness of body",
       "pali": "kāyagatā-sati",
-      "excerptCount": 178,
+      "excerptCount": 180,
       "subsumed": false,
-      "text": "Mindfulness of body (178) [kāyagatā-sati]",
+      "text": "Mindfulness of body (180) [kāyagatā-sati]",
       "tag": "Mindfulness of body",
       "subtagCount": 6,
-      "subtagExcerptCount": 602
+      "subtagExcerptCount": 605
     },
     {
       "level": 4,
@@ -263907,9 +265589,9 @@
       "flags": "",
       "name": "Elements",
       "pali": "dhātu",
-      "excerptCount": 40,
+      "excerptCount": 41,
       "subsumed": false,
-      "text": "Elements (40) [dhātu]",
+      "text": "Elements (41) [dhātu]",
       "tag": "Elements"
     },
     {
@@ -264000,7 +265682,7 @@
       "text": "Right Concentration (27) [sammā-samādhi]",
       "tag": "Right Concentration",
       "subtagCount": 8,
-      "subtagExcerptCount": 623
+      "subtagExcerptCount": 626
     },
     {
       "level": 3,
@@ -264008,9 +265690,9 @@
       "flags": "",
       "name": "Jhāna",
       "pali": "Jhāna",
-      "excerptCount": 111,
+      "excerptCount": 113,
       "subsumed": false,
-      "text": "Jhāna (111)",
+      "text": "Jhāna (113)",
       "tag": "Jhāna"
     },
     {
@@ -264030,9 +265712,9 @@
       "flags": "",
       "name": "Directed thought and evaluation",
       "pali": "vitakka-vicāra",
-      "excerptCount": 114,
+      "excerptCount": 115,
       "subsumed": false,
-      "text": "Directed thought and evaluation (114) [vitakka-vicāra]",
+      "text": "Directed thought and evaluation (115) [vitakka-vicāra]",
       "tag": "Directed thought and evaluation"
     },
     {
@@ -264096,12 +265778,12 @@
       "flags": "",
       "name": "Meditation/Techniques",
       "pali": "",
-      "excerptCount": 53,
+      "excerptCount": 54,
       "subsumed": false,
-      "text": "Meditation/Techniques (53)",
+      "text": "Meditation/Techniques (54)",
       "tag": "Meditation/Techniques",
       "subtagCount": 19,
-      "subtagExcerptCount": 887
+      "subtagExcerptCount": 891
     },
     {
       "level": 3,
@@ -264131,9 +265813,9 @@
       "flags": "*",
       "name": "Elements",
       "pali": "dhātu",
-      "excerptCount": 40,
+      "excerptCount": 41,
       "subsumed": false,
-      "text": "Elements (40) [dhātu]",
+      "text": "Elements (41) [dhātu]",
       "tag": "Elements"
     },
     {
@@ -264169,7 +265851,7 @@
       "text": "Divine Abidings (44) [brahmavihārā]",
       "tag": "Divine Abidings",
       "subtagCount": 4,
-      "subtagExcerptCount": 456
+      "subtagExcerptCount": 457
     },
     {
       "level": 4,
@@ -264188,9 +265870,9 @@
       "flags": "",
       "name": "Compassion",
       "pali": "karuṇā",
-      "excerptCount": 178,
+      "excerptCount": 179,
       "subsumed": false,
-      "text": "Compassion (178) [karuṇā]",
+      "text": "Compassion (179) [karuṇā]",
       "tag": "Compassion"
     },
     {
@@ -264243,9 +265925,9 @@
       "flags": "",
       "name": "Noting",
       "pali": "",
-      "excerptCount": 11,
+      "excerptCount": 12,
       "subsumed": false,
-      "text": "Noting (11)",
+      "text": "Noting (12)",
       "tag": "Noting"
     },
     {
@@ -264344,9 +266026,9 @@
       "flags": "",
       "name": "Insight meditation",
       "pali": "vipassanā",
-      "excerptCount": 120,
+      "excerptCount": 122,
       "subsumed": false,
-      "text": "Insight meditation (120) [vipassanā]",
+      "text": "Insight meditation (122) [vipassanā]",
       "tag": "Insight meditation"
     },
     {
@@ -264360,7 +266042,7 @@
       "text": "Recollection (98) [anusati]",
       "tag": "Recollection",
       "subtagCount": 10,
-      "subtagExcerptCount": 632
+      "subtagExcerptCount": 634
     },
     {
       "level": 3,
@@ -264456,9 +266138,9 @@
       "flags": "",
       "name": "Mindfulness of body",
       "pali": "kāyagatā-sati",
-      "excerptCount": 178,
+      "excerptCount": 180,
       "subsumed": false,
-      "text": "Mindfulness of body (178) [kāyagatā-sati]",
+      "text": "Mindfulness of body (180) [kāyagatā-sati]",
       "tag": "Mindfulness of body"
     },
     {
@@ -264483,7 +266165,7 @@
       "text": "Four Protective Meditations (5) [caturārakkhā bhāvanā]",
       "tag": "Protective Meditations",
       "subtagCount": 4,
-      "subtagExcerptCount": 459
+      "subtagExcerptCount": 461
     },
     {
       "level": 3,
@@ -264491,9 +266173,9 @@
       "flags": "",
       "name": "Mindfulness of body",
       "pali": "",
-      "excerptCount": 178,
+      "excerptCount": 180,
       "subsumed": false,
-      "text": "Mindfulness of body (178)",
+      "text": "Mindfulness of body (180)",
       "tag": "Mindfulness of body"
     },
     {
@@ -264630,7 +266312,7 @@
       "text": "Meditation/Results (21)",
       "tag": "Meditation/Results",
       "subtagCount": 8,
-      "subtagExcerptCount": 394
+      "subtagExcerptCount": 395
     },
     {
       "level": 3,
@@ -264693,9 +266375,9 @@
       "flags": "",
       "name": "Spaciousness",
       "pali": "",
-      "excerptCount": 55,
+      "excerptCount": 56,
       "subsumed": false,
-      "text": "Spaciousness (55)",
+      "text": "Spaciousness (56)",
       "tag": "Spaciousness"
     },
     {
@@ -264737,9 +266419,9 @@
       "flags": "",
       "name": "Long-term practice",
       "pali": "",
-      "excerptCount": 59,
+      "excerptCount": 61,
       "subsumed": false,
-      "text": "Long-term practice (59)",
+      "text": "Long-term practice (61)",
       "tag": "Long-term practice"
     },
     {
@@ -264753,7 +266435,7 @@
       "text": "Teaching Dhamma (259)",
       "tag": "Teaching Dhamma",
       "subtagCount": 40,
-      "subtagExcerptCount": 2082
+      "subtagExcerptCount": 2091
     },
     {
       "level": 2,
@@ -264766,7 +266448,7 @@
       "text": "The Gradual Teaching (25) [anupubbikathā]",
       "tag": "Gradual Teaching",
       "subtagCount": 24,
-      "subtagExcerptCount": 1648
+      "subtagExcerptCount": 1656
     },
     {
       "level": 3,
@@ -264834,7 +266516,7 @@
       "text": "Four Noble Truths (105) [cattāri ariya-saccāni]",
       "tag": "Four Noble Truths",
       "subtagCount": 19,
-      "subtagExcerptCount": 1400
+      "subtagExcerptCount": 1408
     },
     {
       "level": 4,
@@ -264847,7 +266529,7 @@
       "text": "Noble Truth of Suffering (35) [dukkha ariya-sacca]",
       "tag": "Noble Truth of Suffering",
       "subtagCount": 7,
-      "subtagExcerptCount": 559
+      "subtagExcerptCount": 562
     },
     {
       "level": 5,
@@ -264921,9 +266603,9 @@
       "flags": "",
       "name": "Five aggregates affected by clinging",
       "pali": "pañcupādānakkhandhā",
-      "excerptCount": 147,
+      "excerptCount": 150,
       "subsumed": true,
-      "text": "Five aggregates affected by clinging [pañcupādānakkhandhā] see Aggregates (147)",
+      "text": "Five aggregates affected by clinging [pañcupādānakkhandhā] see Aggregates (150)",
       "tag": "Aggregates"
     },
     {
@@ -264983,7 +266665,7 @@
       "text": "Noble Truth of the Cessation of Suffering (114) [dukkha-nirodha ariya-saccaṃ]",
       "tag": "Cessation of Suffering",
       "subtagCount": 5,
-      "subtagExcerptCount": 684
+      "subtagExcerptCount": 688
     },
     {
       "level": 5,
@@ -265002,9 +266684,9 @@
       "flags": "",
       "name": "Cessation",
       "pali": "nirodha",
-      "excerptCount": 69,
+      "excerptCount": 70,
       "subsumed": false,
-      "text": "Cessation (69) [nirodha]",
+      "text": "Cessation (70) [nirodha]",
       "tag": "Cessation"
     },
     {
@@ -265013,9 +266695,9 @@
       "flags": "",
       "name": "Relinquishment",
       "pali": "paṭinissagga",
-      "excerptCount": 343,
+      "excerptCount": 344,
       "subsumed": false,
-      "text": "Relinquishment (343) [paṭinissagga]",
+      "text": "Relinquishment (344) [paṭinissagga]",
       "tag": "Relinquishment"
     },
     {
@@ -265024,9 +266706,9 @@
       "flags": "",
       "name": "Release",
       "pali": "vossagga",
-      "excerptCount": 17,
+      "excerptCount": 18,
       "subsumed": false,
-      "text": "Release (17) [vossagga]",
+      "text": "Release (18) [vossagga]",
       "tag": "Release"
     },
     {
@@ -265035,9 +266717,9 @@
       "flags": "",
       "name": "Liberation",
       "pali": "vimutti",
-      "excerptCount": 212,
+      "excerptCount": 213,
       "subsumed": false,
-      "text": "Liberation (212) [vimutti]",
+      "text": "Liberation (213) [vimutti]",
       "tag": "Liberation"
     },
     {
@@ -265046,9 +266728,9 @@
       "flags": "",
       "name": "Noble Truth of the Path to the Cessation of Suffering",
       "pali": "dukkha-nirodha-gāminī paṭipadā ariya-sacca",
-      "excerptCount": 83,
+      "excerptCount": 84,
       "subsumed": true,
-      "text": "Noble Truth of the Path to the Cessation of Suffering [dukkha-nirodha-gāminī paṭipadā ariya-sacca] see Eightfold Path (83)",
+      "text": "Noble Truth of the Path to the Cessation of Suffering [dukkha-nirodha-gāminī paṭipadā ariya-sacca] see Eightfold Path (84)",
       "tag": "Eightfold Path"
     },
     {
@@ -265158,9 +266840,9 @@
       "flags": "",
       "name": "Similes",
       "pali": "opammā",
-      "excerptCount": 224,
+      "excerptCount": 225,
       "subsumed": false,
-      "text": "Similes (224) [opammā]",
+      "text": "Similes (225) [opammā]",
       "tag": "Similes"
     },
     {
@@ -265231,7 +266913,7 @@
       "text": "Teachers (30)",
       "tag": "Teachers",
       "subtagCount": 182,
-      "subtagExcerptCount": 1978
+      "subtagExcerptCount": 1987
     },
     {
       "level": 2,
@@ -265244,7 +266926,7 @@
       "text": "Monastic teachers (4)",
       "tag": "Monastic teachers",
       "subtagCount": 152,
-      "subtagExcerptCount": 1925
+      "subtagExcerptCount": 1934
     },
     {
       "level": 3,
@@ -265257,7 +266939,7 @@
       "text": "Thai Forest Tradition (121)",
       "tag": "Thai Forest Tradition",
       "subtagCount": 103,
-      "subtagExcerptCount": 1859
+      "subtagExcerptCount": 1867
     },
     {
       "level": 4,
@@ -265287,9 +266969,9 @@
       "flags": "",
       "name": "Ajahn Chah Subhaddo",
       "pali": "",
-      "excerptCount": 992,
+      "excerptCount": 996,
       "subsumed": false,
-      "text": "Ajahn Chah Subhaddo (992)",
+      "text": "Ajahn Chah Subhaddo (996)",
       "tag": "Ajahn Chah"
     },
     {
@@ -265303,7 +266985,7 @@
       "text": "Ajahn Chah lineage (17)",
       "tag": "Ajahn Chah lineage",
       "subtagCount": 60,
-      "subtagExcerptCount": 986
+      "subtagExcerptCount": 989
     },
     {
       "level": 5,
@@ -265582,7 +267264,7 @@
       "text": "Western Ajahn Chah lineage (11)",
       "tag": "Western Ajahn Chah lineage",
       "subtagCount": 35,
-      "subtagExcerptCount": 899
+      "subtagExcerptCount": 902
     },
     {
       "level": 6,
@@ -265590,9 +267272,9 @@
       "flags": "",
       "name": "Ajahn Sumedho",
       "pali": "",
-      "excerptCount": 201,
+      "excerptCount": 202,
       "subsumed": false,
-      "text": "Ajahn Sumedho (201)",
+      "text": "Ajahn Sumedho (202)",
       "tag": "Ajahn Sumedho"
     },
     {
@@ -265623,9 +267305,9 @@
       "flags": "",
       "name": "Ajahn Pasanno",
       "pali": "",
-      "excerptCount": 506,
+      "excerptCount": 508,
       "subsumed": false,
-      "text": "Ajahn Pasanno (506)",
+      "text": "Ajahn Pasanno (508)",
       "tag": "Ajahn Pasanno"
     },
     {
@@ -265980,7 +267662,7 @@
       "text": "Other Thai Forest teachers (1)",
       "tag": "Other Thai Forest teachers",
       "subtagCount": 38,
-      "subtagExcerptCount": 294
+      "subtagExcerptCount": 297
     },
     {
       "level": 5,
@@ -265994,7 +267676,7 @@
       "tag": "",
       "virtualTag": "Thai teachers",
       "subtagCount": 32,
-      "subtagExcerptCount": 235
+      "subtagExcerptCount": 237
     },
     {
       "level": 6,
@@ -266101,9 +267783,9 @@
       "flags": "",
       "name": "Ajahn Buddhadāsa Indapañño",
       "pali": "",
-      "excerptCount": 36,
+      "excerptCount": 38,
       "subsumed": false,
-      "text": "Ajahn Buddhadāsa Indapañño (36)",
+      "text": "Ajahn Buddhadāsa Indapañño (38)",
       "tag": "Ajahn Buddhadāsa"
     },
     {
@@ -266371,7 +268053,7 @@
       "tag": "",
       "virtualTag": "Western teachers",
       "subtagCount": 4,
-      "subtagExcerptCount": 66
+      "subtagExcerptCount": 67
     },
     {
       "level": 6,
@@ -266401,9 +268083,9 @@
       "flags": "",
       "name": "Ajahn Ṭhānissaro",
       "pali": "",
-      "excerptCount": 51,
+      "excerptCount": 52,
       "subsumed": false,
-      "text": "Ajahn Ṭhānissaro (51)",
+      "text": "Ajahn Ṭhānissaro (52)",
       "tag": "Ajahn Ṭhānissaro"
     },
     {
@@ -266576,7 +268258,7 @@
       "text": "Other Theravāda monastics",
       "tag": "Other Theravāda monastics",
       "subtagCount": 14,
-      "subtagExcerptCount": 64
+      "subtagExcerptCount": 65
     },
     {
       "level": 4,
@@ -266694,9 +268376,9 @@
       "flags": "",
       "name": "Bhikkhu Bodhi",
       "pali": "",
-      "excerptCount": 21,
+      "excerptCount": 22,
       "subsumed": false,
-      "text": "Bhikkhu Bodhi (21)",
+      "text": "Bhikkhu Bodhi (22)",
       "tag": "Bhikkhu Bodhi"
     },
     {
@@ -268079,7 +269761,7 @@
       "text": "Nature of the cosmos (26)",
       "tag": "Nature of the cosmos",
       "subtagCount": 26,
-      "subtagExcerptCount": 775
+      "subtagExcerptCount": 776
     },
     {
       "level": 2,
@@ -268273,7 +269955,7 @@
       "text": "Nature of mind (90)",
       "tag": "Nature of mind",
       "subtagCount": 5,
-      "subtagExcerptCount": 222
+      "subtagExcerptCount": 223
     },
     {
       "level": 3,
@@ -268281,9 +269963,9 @@
       "flags": "",
       "name": "Memory",
       "pali": "sati",
-      "excerptCount": 45,
+      "excerptCount": 46,
       "subsumed": false,
-      "text": "Memory (45) [sati]",
+      "text": "Memory (46) [sati]",
       "tag": "Memory"
     },
     {
@@ -268567,7 +270249,7 @@
       "text": "Cultural context (24)",
       "tag": "Cultural context",
       "subtagCount": 28,
-      "subtagExcerptCount": 945
+      "subtagExcerptCount": 950
     },
     {
       "level": 2,
@@ -268619,9 +270301,9 @@
       "flags": "p",
       "name": "Culture/Thailand",
       "pali": "",
-      "excerptCount": 222,
+      "excerptCount": 223,
       "subsumed": false,
-      "text": "Culture/Thailand (222)",
+      "text": "Culture/Thailand (223)",
       "tag": "Culture/Thailand"
     },
     {
@@ -268652,9 +270334,9 @@
       "flags": "p",
       "name": "Culture/West",
       "pali": "",
-      "excerptCount": 218,
+      "excerptCount": 219,
       "subsumed": false,
-      "text": "Culture/West (218)",
+      "text": "Culture/West (219)",
       "tag": "Culture/West"
     },
     {
@@ -268722,12 +270404,12 @@
       "flags": "",
       "name": "Language",
       "pali": "",
-      "excerptCount": 98,
+      "excerptCount": 99,
       "subsumed": false,
-      "text": "Language (98)",
+      "text": "Language (99)",
       "tag": "Language",
       "subtagCount": 8,
-      "subtagExcerptCount": 444
+      "subtagExcerptCount": 449
     },
     {
       "level": 3,
@@ -268735,9 +270417,9 @@
       "flags": "",
       "name": "Pāli",
       "pali": "",
-      "excerptCount": 181,
+      "excerptCount": 182,
       "subsumed": false,
-      "text": "Pāli (181)",
+      "text": "Pāli (182)",
       "tag": "Pāli"
     },
     {
@@ -268757,12 +270439,12 @@
       "flags": "",
       "name": "Thai language",
       "pali": "",
-      "excerptCount": 74,
+      "excerptCount": 77,
       "subsumed": false,
-      "text": "Thai language (74)",
+      "text": "Thai language (77)",
       "tag": "Thai",
       "subtagCount": 2,
-      "subtagExcerptCount": 82
+      "subtagExcerptCount": 85
     },
     {
       "level": 4,
@@ -268803,9 +270485,9 @@
       "flags": "",
       "name": "Translation",
       "pali": "",
-      "excerptCount": 173,
+      "excerptCount": 176,
       "subsumed": false,
-      "text": "Translation (173)",
+      "text": "Translation (176)",
       "tag": "Translation"
     },
     {
@@ -268898,7 +270580,7 @@
       "text": "Spiritual traditions (30)",
       "tag": "Spiritual traditions",
       "subtagCount": 18,
-      "subtagExcerptCount": 248
+      "subtagExcerptCount": 249
     },
     {
       "level": 2,
@@ -269009,9 +270691,9 @@
       "flags": "",
       "name": "Jainism",
       "pali": "",
-      "excerptCount": 1,
+      "excerptCount": 2,
       "subsumed": false,
-      "text": "Jainism (1)",
+      "text": "Jainism (2)",
       "tag": "Jainism"
     },
     {
@@ -270072,7 +271754,7 @@
       "text": "Everyday life practice (61)",
       "tag": "Everyday life",
       "subtagCount": 75,
-      "subtagExcerptCount": 1319
+      "subtagExcerptCount": 1323
     },
     {
       "level": 2,
@@ -270217,9 +271899,9 @@
       "flags": "",
       "name": "Conventions",
       "pali": "",
-      "excerptCount": 50,
+      "excerptCount": 52,
       "subsumed": false,
-      "text": "Conventions (50)",
+      "text": "Conventions (52)",
       "tag": "Conventions"
     },
     {
@@ -270547,12 +272229,12 @@
       "flags": "",
       "name": "Community",
       "pali": "",
-      "excerptCount": 96,
+      "excerptCount": 97,
       "subsumed": false,
-      "text": "Community (96)",
+      "text": "Community (97)",
       "tag": "Community",
       "subtagCount": 35,
-      "subtagExcerptCount": 489
+      "subtagExcerptCount": 491
     },
     {
       "level": 3,
@@ -270810,12 +272492,12 @@
       "flags": "",
       "name": "Health care",
       "pali": "",
-      "excerptCount": 64,
+      "excerptCount": 65,
       "subsumed": false,
-      "text": "Health care (64)",
+      "text": "Health care (65)",
       "tag": "Health care",
       "subtagCount": 1,
-      "subtagExcerptCount": 79
+      "subtagExcerptCount": 80
     },
     {
       "level": 4,
@@ -274803,7 +276485,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/impermanence.html",
-      "excerptCount": 223,
+      "excerptCount": 226,
       "fTagCount": 6
     },
     "Suffering": {
@@ -274817,7 +276499,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/suffering.html",
-      "excerptCount": 399,
+      "excerptCount": 401,
       "fTagCount": 6
     },
     "Pain": {
@@ -274845,7 +276527,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/fear.html",
-      "excerptCount": 122,
+      "excerptCount": 124,
       "fTagCount": 5
     },
     "Sickness": {
@@ -274917,7 +276599,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/three-refuges.html",
-      "excerptCount": 92,
+      "excerptCount": 93,
       "fTagCount": 3
     },
     "Buddha": {
@@ -274952,7 +276634,7 @@
         "Recollection/Dhamma": "+"
       },
       "htmlPath": "clusters/dhamma.html",
-      "excerptCount": 150,
+      "excerptCount": 152,
       "fTagCount": 5
     },
     "Saṅgha": {
@@ -275151,7 +276833,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/eightfold-path.html",
-      "excerptCount": 83,
+      "excerptCount": 84,
       "fTagCount": 2
     },
     "Right View": {
@@ -275254,7 +276936,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/right-effort.html",
-      "excerptCount": 153,
+      "excerptCount": 155,
       "fTagCount": 4
     },
     "Right Mindfulness": {
@@ -275294,7 +276976,7 @@
         "Jhāna": "+"
       },
       "htmlPath": "clusters/right-concentration.html",
-      "excerptCount": 264,
+      "excerptCount": 267,
       "fTagCount": 6
     },
     "Meditation": {
@@ -275329,7 +277011,7 @@
         "Body scanning": "+"
       },
       "htmlPath": "clusters/mindfulness-of-body.html",
-      "excerptCount": 268,
+      "excerptCount": 271,
       "fTagCount": 7
     },
     "Mindfulness of breathing": {
@@ -275418,7 +277100,7 @@
         "Insight meditation": "+"
       },
       "htmlPath": "clusters/calming-meditation.html",
-      "excerptCount": 152,
+      "excerptCount": 154,
       "fTagCount": 6
     },
     "Continuity of mindfulness": {
@@ -275476,7 +277158,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/long-term-practice.html",
-      "excerptCount": 59,
+      "excerptCount": 61,
       "fTagCount": 4
     },
     "Skillful qualities": {
@@ -275490,7 +277172,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/skillful-qualities.html",
-      "excerptCount": 145,
+      "excerptCount": 148,
       "fTagCount": 3
     },
     "Faith": {
@@ -275504,7 +277186,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/faith.html",
-      "excerptCount": 178,
+      "excerptCount": 180,
       "fTagCount": 5
     },
     "Energy": {
@@ -275550,7 +277232,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/concentration.html",
-      "excerptCount": 172,
+      "excerptCount": 174,
       "fTagCount": 5
     },
     "Discernment": {
@@ -275568,7 +277250,7 @@
         "Appropriate attention": "+"
       },
       "htmlPath": "clusters/discernment.html",
-      "excerptCount": 379,
+      "excerptCount": 382,
       "fTagCount": 6
     },
     "Desire": {
@@ -275652,7 +277334,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/compassion.html",
-      "excerptCount": 178,
+      "excerptCount": 179,
       "fTagCount": 5
     },
     "Equanimity": {
@@ -275682,7 +277364,7 @@
         "Unskillful qualities": "+"
       },
       "htmlPath": "clusters/unwholesome-roots.html",
-      "excerptCount": 187,
+      "excerptCount": 191,
       "fTagCount": 5
     },
     "Hindrances": {
@@ -275712,7 +277394,7 @@
         "Greed": "+"
       },
       "htmlPath": "clusters/sensual-desire.html",
-      "excerptCount": 133,
+      "excerptCount": 134,
       "fTagCount": 5
     },
     "Aversion": {
@@ -275728,7 +277410,7 @@
         "Ill-will": "+"
       },
       "htmlPath": "clusters/aversion.html",
-      "excerptCount": 186,
+      "excerptCount": 187,
       "fTagCount": 5
     },
     "Sloth and torpor": {
@@ -275756,7 +277438,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/restlessness-and-worry.html",
-      "excerptCount": 105,
+      "excerptCount": 107,
       "fTagCount": 3
     },
     "Doubt": {
@@ -275770,7 +277452,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/doubt.html",
-      "excerptCount": 76,
+      "excerptCount": 77,
       "fTagCount": 3
     },
     "Delusion": {
@@ -275784,7 +277466,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/delusion.html",
-      "excerptCount": 86,
+      "excerptCount": 87,
       "fTagCount": 3
     },
     "Proliferation": {
@@ -275826,7 +277508,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/self-identity-view.html",
-      "excerptCount": 313,
+      "excerptCount": 319,
       "fTagCount": 5
     },
     "Conceit": {
@@ -275848,7 +277530,7 @@
         "Self-pity": "-"
       },
       "htmlPath": "clusters/conceit.html",
-      "excerptCount": 201,
+      "excerptCount": 203,
       "fTagCount": 7
     },
     "Conditionality": {
@@ -275904,7 +277586,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/not-self.html",
-      "excerptCount": 175,
+      "excerptCount": 176,
       "fTagCount": 5
     },
     "Nature of mind": {
@@ -275969,7 +277651,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/ignorance.html",
-      "excerptCount": 34,
+      "excerptCount": 35,
       "fTagCount": 1
     },
     "Volitional formations": {
@@ -275983,7 +277665,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/volitional-formations.html",
-      "excerptCount": 93,
+      "excerptCount": 95,
       "fTagCount": 4
     },
     "Consciousness": {
@@ -275997,7 +277679,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/consciousness.html",
-      "excerptCount": 67,
+      "excerptCount": 68,
       "fTagCount": 3
     },
     "Aggregates": {
@@ -276011,7 +277693,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/aggregates.html",
-      "excerptCount": 147,
+      "excerptCount": 150,
       "fTagCount": 5
     },
     "Sense bases": {
@@ -276053,7 +277735,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/feeling.html",
-      "excerptCount": 105,
+      "excerptCount": 106,
       "fTagCount": 3
     },
     "Craving": {
@@ -276067,7 +277749,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/craving.html",
-      "excerptCount": 113,
+      "excerptCount": 114,
       "fTagCount": 3
     },
     "Clinging": {
@@ -276081,7 +277763,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/clinging.html",
-      "excerptCount": 186,
+      "excerptCount": 188,
       "fTagCount": 4
     },
     "Becoming": {
@@ -276116,7 +277798,7 @@
         "Cessation": "+"
       },
       "htmlPath": "clusters/dispassion.html",
-      "excerptCount": 145,
+      "excerptCount": 146,
       "fTagCount": 6
     },
     "Relinquishment": {
@@ -276130,7 +277812,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/relinquishment.html",
-      "excerptCount": 343,
+      "excerptCount": 344,
       "fTagCount": 4
     },
     "Liberation": {
@@ -276146,8 +277828,8 @@
         "Release": "+"
       },
       "htmlPath": "clusters/liberation.html",
-      "excerptCount": 226,
-      "fTagCount": 5
+      "excerptCount": 228,
+      "fTagCount": 6
     },
     "Stages of awakening": {
       "tag": "Stages of awakening",
@@ -276165,7 +277847,7 @@
         "Arahant": "+"
       },
       "htmlPath": "clusters/stages-of-awakening.html",
-      "excerptCount": 191,
+      "excerptCount": 200,
       "fTagCount": 6
     },
     "Nibbāna": {
@@ -276266,7 +277948,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/ajahn-chah.html",
-      "excerptCount": 992,
+      "excerptCount": 996,
       "fTagCount": 7
     },
     "Ajahn Liem": {
@@ -276294,7 +277976,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/ajahn-sumedho.html",
-      "excerptCount": 201,
+      "excerptCount": 202,
       "fTagCount": 4
     },
     "Ajahn Pasanno": {
@@ -276308,7 +277990,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/ajahn-pasanno.html",
-      "excerptCount": 506,
+      "excerptCount": 508,
       "fTagCount": 7
     },
     "Ajahn Amaro": {
@@ -276563,7 +278245,7 @@
         "Translation": "+"
       },
       "htmlPath": "clusters/language.html",
-      "excerptCount": 377,
+      "excerptCount": 381,
       "fTagCount": 6
     },
     "Culture/Thailand": {
@@ -276580,7 +278262,7 @@
         "History/Thai Buddhism": "+"
       },
       "htmlPath": "clusters/culturethailand.html",
-      "excerptCount": 335,
+      "excerptCount": 339,
       "fTagCount": 7
     },
     "Culture/West": {
@@ -276594,7 +278276,7 @@
       "progressMemo": "",
       "subtags": {},
       "htmlPath": "tags/culturewest.html",
-      "excerptCount": 218,
+      "excerptCount": 219,
       "fTagCount": 4
     },
     "Everyday life": {
@@ -276633,7 +278315,7 @@
         "Pandemic": "-"
       },
       "htmlPath": "clusters/health.html",
-      "excerptCount": 131,
+      "excerptCount": 132,
       "fTagCount": 7
     },
     "Family": {
@@ -276682,7 +278364,7 @@
         "Leadership": "+"
       },
       "htmlPath": "clusters/community.html",
-      "excerptCount": 196,
+      "excerptCount": 197,
       "fTagCount": 6
     },
     "Environment": {
@@ -278507,7 +280189,7 @@
         "Death",
         "Grief"
       ],
-      "excerptCount": 970,
+      "excerptCount": 976,
       "fTagCount": 36
     },
     "refuges": {
@@ -278523,7 +280205,7 @@
         "Dhamma",
         "Saṅgha"
       ],
-      "excerptCount": 454,
+      "excerptCount": 456,
       "fTagCount": 19
     },
     "foundations": {
@@ -278579,7 +280261,7 @@
         "Right Mindfulness",
         "Right Concentration"
       ],
-      "excerptCount": 1090,
+      "excerptCount": 1096,
       "fTagCount": 44
     },
     "meditation": {
@@ -278603,7 +280285,7 @@
         "Knowing itself",
         "Long-term practice"
       ],
-      "excerptCount": 1200,
+      "excerptCount": 1206,
       "fTagCount": 55
     },
     "skillful": {
@@ -278628,7 +280310,7 @@
         "Compassion",
         "Equanimity"
       ],
-      "excerptCount": 1506,
+      "excerptCount": 1515,
       "fTagCount": 58
     },
     "unskillful": {
@@ -278652,7 +280334,7 @@
         "Self-identity view",
         "Conceit"
       ],
-      "excerptCount": 1258,
+      "excerptCount": 1272,
       "fTagCount": 49
     },
     "perspectives": {
@@ -278670,7 +280352,7 @@
         "Nature of mind",
         "Realms of existence"
       ],
-      "excerptCount": 761,
+      "excerptCount": 762,
       "fTagCount": 28
     },
     "origination": {
@@ -278693,7 +280375,7 @@
         "Clinging",
         "Becoming"
       ],
-      "excerptCount": 738,
+      "excerptCount": 745,
       "fTagCount": 32
     },
     "fruits": {
@@ -278710,8 +280392,8 @@
         "Stages of awakening",
         "Nibbāna"
       ],
-      "excerptCount": 856,
-      "fTagCount": 26
+      "excerptCount": 868,
+      "fTagCount": 27
     },
     "teachers": {
       "code": "teachers",
@@ -278731,7 +280413,7 @@
         "Ajahn Pasanno",
         "Ajahn Amaro"
       ],
-      "excerptCount": 1787,
+      "excerptCount": 1793,
       "fTagCount": 45
     },
     "monastic": {
@@ -278783,7 +280465,7 @@
         "Culture/Thailand",
         "Culture/West"
       ],
-      "excerptCount": 840,
+      "excerptCount": 845,
       "fTagCount": 21
     },
     "everyday": {
@@ -278805,7 +280487,7 @@
         "Commerce/economics",
         "Technology"
       ],
-      "excerptCount": 808,
+      "excerptCount": 810,
       "fTagCount": 48
     }
   },

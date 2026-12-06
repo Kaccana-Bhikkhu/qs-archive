@@ -277,10 +277,11 @@ def TextEntries() -> Iterable[AutoCompleteEntry]:
 
     dhammapada = Suttaplex.DhammapadaVerses()
     BuildReferences.ReadReferenceDatabase()
+    category = BuildReferences.gSavedReferences["category"]
     savedTexts = BuildReferences.gSavedReferences["text"]
     
-    yield Entry("Sutta references","texts/Sutta.html",icon="DhammaWheel.png",excerptCount=savedTexts["Sutta"]["count"])
-    yield Entry("Vinaya references","texts/Vinaya.html",icon="DhammaWheel.png",excerptCount=savedTexts["Vinaya"]["count"])
+    yield Entry("Sutta references","texts/Sutta.html",icon="DhammaWheel.png",excerptCount=category["Sutta"]["count"])
+    yield Entry("Vinaya references","texts/Vinaya.html",icon="DhammaWheel.png",excerptCount=category["Vinaya"]["count"])
 
     for textData in gDatabase["text"].values():
         textRecord = savedTexts.get(textData["uid"])
@@ -310,9 +311,10 @@ def BookEntries() -> Iterable[AutoCompleteEntry]:
     "Yield an entry for each about book referenced."
 
     BuildReferences.ReadReferenceDatabase()
+    category = BuildReferences.gSavedReferences["category"]
     savedBooks = BuildReferences.gSavedReferences["book"]
-    yield Entry("Commentary references","books/Commentary.html",icon="book-open",excerptCount=savedBooks["Commentary"]["count"])
-    yield Entry("Modern book references","books/Modern.html",icon="book-open",excerptCount=savedBooks["Modern"]["count"])
+    yield Entry("Commentary references","books/Commentary.html",icon="book-open",excerptCount=category["Commentary"]["count"])
+    yield Entry("Modern book references","books/Modern.html",icon="book-open",excerptCount=category["Modern"]["count"])
 
     for book,bookData in savedBooks.items():
         try:

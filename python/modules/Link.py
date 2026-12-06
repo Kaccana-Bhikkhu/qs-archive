@@ -437,9 +437,9 @@ class Linker:
             return item["mirror"]
 
         for mirror in self._UncheckedMirrors(item):
-            mirrorToCheck = self.CheckUploadMirror(mirror,item)
-            url = self.URL(item,mirrorToCheck)
             try:
+                mirrorToCheck = self.CheckUploadMirror(mirror,item)
+                url = self.URL(item,mirrorToCheck)
                 if self.mirrorValidator[mirrorToCheck].ValidLink(url,item):
                     item["mirror"] = mirror
                     return mirror
