@@ -248,12 +248,14 @@ def CategoryEntries() -> Iterable[AutoCompleteEntry]:
 
         yield Entry(text,href,
                     excerptCount = int(splitText[2]),
-                    icon="All.png")
+                    icon="fa-star" if "featured" in text else "All.png")
 
 def AboutEntries() -> Iterable[AutoCompleteEntry]:
     "Yield an entry for each about page by scanning Search-instructions.html for menu options"
-    
+
+    yield Entry("Search","search/Text-search.html",icon="fa-search")
     yield Entry("Search instructions","search/Search-instructions.html",icon="text")
+    yield Entry("Daily featured excerpts","search/Featured.html",icon="fa-star")
     
     technicalAboutPage = Utils.ReadFile(Utils.PosixJoin(gOptions.pagesDir,"about","Search-query-language.html"))
     soup = BeautifulSoup(technicalAboutPage,"html.parser")

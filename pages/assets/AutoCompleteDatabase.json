@@ -12507,7 +12507,7 @@
     "link": "indexes/AllExcerpts-featured.html",
     "long": "",
     "number": "",
-    "icon": "<img src=\"images/icons/All.png\">",
+    "icon": "<i class=\"fa fa-star\"></i>",
     "suffix": "",
     "excerptCount": 846
   },
@@ -12566,11 +12566,29 @@
     "excerptCount": 379
   },
   {
+    "short": "Search",
+    "link": "search/Text-search.html",
+    "long": "",
+    "number": "",
+    "icon": "<i class=\"fa fa-search\"></i>",
+    "suffix": "",
+    "excerptCount": 0
+  },
+  {
     "short": "Search instructions",
     "link": "search/Search-instructions.html",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"text\"></i>",
+    "suffix": "",
+    "excerptCount": 0
+  },
+  {
+    "short": "Daily featured excerpts",
+    "link": "search/Featured.html",
+    "long": "",
+    "number": "",
+    "icon": "<i class=\"fa fa-star\"></i>",
     "suffix": "",
     "excerptCount": 0
   },

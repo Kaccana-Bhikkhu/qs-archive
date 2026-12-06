@@ -339,7 +339,7 @@ export async function loadHomepage(loadedFrame) {
     });
 }
 
-function dropdownMenuClick(clickedItem) {
+function dropdownMenuClick(clickedItem,altKey = false) {
     // Toggle the menu item clicked (a div.dropdown element)
     // Close all other menus; clickedItem === null closes all menus.
     gNavBar.querySelectorAll('.dropdown').forEach(function(dropdownMenu) {
@@ -356,7 +356,10 @@ function dropdownMenuClick(clickedItem) {
     } else
         searchWindow.classList.remove('active');
     if (searchWindow.classList.contains('active')) {
-        showFloatingSearch();
+        if (altKey)
+            searchWithinThisPage();
+        else
+            showFloatingSearch();
     } else {
         closeFloatingSearch();
     }
@@ -405,8 +408,8 @@ function setupNavMenuTriggers() {
     });
 
     // Clicking the search button toggles the floating search bar
-    document.getElementById('nav-search-icon').addEventListener('click', function() {
-        dropdownMenuClick(this);
+    document.getElementById('nav-search-icon').addEventListener('click', function(event) {
+        dropdownMenuClick(this,event.altKey);
     });
     // Handle clicking the search button
     document.getElementById('floating-search-go').addEventListener('click', function(event) {
