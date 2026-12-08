@@ -20,32 +20,32 @@
     "_modified": "2026-12-06 13:42:11.032972"
   },
   "indexes/Tags_print.html": {
-    "md5": "cfafb90ab6bd53365444f5b9c8109218",
-    "_modified": "2026-12-06 13:42:11.152180"
+    "md5": "e9a91888ed2a664856bd11ba86c43636",
+    "_modified": "2026-12-08 16:16:53.490323"
   },
   "drilldown/root.html": {
-    "md5": "9233770f6b2f04adbe13cd01bd65f463",
-    "_modified": "2026-12-06 13:42:11.271229"
+    "md5": "2efbed8adf9546a60ba23018c8ed63ca",
+    "_modified": "2026-12-08 16:16:53.576289"
   },
   "indexes/NumericalTags.html": {
     "md5": "92eabe9dd40f16da97eb517e01a5c155",
     "_modified": "2026-12-06 13:42:11.290437"
   },
   "indexes/SortedTags.html": {
-    "md5": "071a8a025744c5c09bb69fcbf4437318",
-    "_modified": "2026-12-06 13:42:11.344511"
+    "md5": "e1b4f6512b8f022c397db6d9c270649d",
+    "_modified": "2026-12-08 16:16:53.641131"
   },
   "indexes/SortedTags_print.html": {
-    "md5": "5c156e0a35f8419314a67d6acb378cc4",
-    "_modified": "2026-12-06 13:42:11.368388"
+    "md5": "38b0668e0c5f141b74d78525fb09cab7",
+    "_modified": "2026-12-08 16:16:53.661796"
   },
   "indexes/AlphabeticalTags_print.html": {
-    "md5": "5588facfc832e45ba3372a7506de0ad2",
-    "_modified": "2026-12-06 13:42:11.399942"
+    "md5": "abdf46bb25c98af6067d586f4a90a4ec",
+    "_modified": "2026-12-08 16:16:53.686034"
   },
   "indexes/AlphabeticalTags.html": {
-    "md5": "3c8532cfcd3b444ee2e6e20115b09688",
-    "_modified": "2026-12-06 13:42:11.464342"
+    "md5": "33ceafe4b15949255638315e63cf2637",
+    "_modified": "2026-12-08 16:16:53.740339"
   },
   "indexes/EnglishTags.html": {
     "md5": "0f70330c9cc5fc64f61ba6c3900e14aa",
@@ -60,8 +60,8 @@
     "_modified": "2026-12-06 13:42:11.469341"
   },
   "indexes/ProperTags.html": {
-    "md5": "97d1f071b13669f0f7ef86b811f990d7",
-    "_modified": "2026-12-06 13:42:11.471342"
+    "md5": "d5132e2a7b590188429b838daeeea0be",
+    "_modified": "2026-12-08 16:16:53.746715"
   },
   "indexes/EventsBySeries.html": {
     "md5": "c50983062c62cce13b0bfdba2f13d75c",
@@ -166,8 +166,8 @@
   },
   "events/TG2014.html": {
     "searchChip": "calendar_2014 Thanksgiving Monastic Retreat__@TG2014",
-    "md5": "5f5cb6455f32a8694e9c5b823ec63bca",
-    "_modified": "2026-12-06 13:42:12.835779"
+    "md5": "13f163eabd166b84d646c3a9a2f8519e",
+    "_modified": "2026-12-08 16:16:55.204436"
   },
   "events/WR2015.html": {
     "searchChip": "calendar_The Four Foundations of Mindfulness__@WR2015",
@@ -366,8 +366,8 @@
   },
   "events/WR2025.html": {
     "searchChip": "calendar_Readings from The Island__@WR2025",
-    "md5": "e9ed73de9028e4e08890e4a35188e319",
-    "_modified": "2026-12-06 15:33:50.740375"
+    "md5": "fd1e75036cb8bd816e8546d65224fdda",
+    "_modified": "2026-12-08 16:42:23.629919"
   },
   "events/ChahQA2025.html": {
     "searchChip": "calendar_Questions and Answers about Ajahn Chah__@ChahQA2025",
@@ -385,8 +385,8 @@
     "_modified": "2026-12-06 13:42:14.363117"
   },
   "sitemap.xml": {
-    "md5": "e8baa7e488693ba52b737d0d33aca779",
-    "_modified": "2026-12-06 15:34:18.175771"
+    "md5": "e013ae55acffab0cbe0f6f1c9c713545",
+    "_modified": "2026-12-08 16:46:34.457253"
   },
   "index.html": {
     "md5": "5de9fc92901d63a0bdd81c64dd1d3640",
@@ -18779,8 +18779,8 @@
     "_modified": "2026-12-06 15:34:12.993282"
   },
   "about/Introduction.html": {
-    "md5": "01a3097ad8dbc84c91266ff6b5a021e0",
-    "_modified": "2026-12-06 15:34:13.111722"
+    "md5": "7bc5151cb8b38a4f352c49bd55052c39",
+    "_modified": "2026-12-08 16:46:34.404480"
   },
   "about/Event-series.html": {
     "md5": "a641cf16e510d120ac9e957f2f94acba",
@@ -18795,8 +18795,8 @@
     "_modified": "2026-12-06 15:34:13.114825"
   },
   "about/Status.html": {
-    "md5": "d7c1bef8d7edf88d36c68f582e218b60",
-    "_modified": "2026-12-06 15:34:13.115706"
+    "md5": "1e166169a2e29ed8828baff3a8a3212e",
+    "_modified": "2026-12-08 16:46:34.410681"
   },
   "about/Want-to-help.html": {
     "md5": "54427fe6076ec1bbf80037405da95db2",
@@ -19633,8 +19633,8 @@
   },
   "events/WR2013.html": {
     "searchChip": "calendar_The Fourth Foundation of Mindfulness__@WR2013",
-    "md5": "9f44cefab7d50d01821f91cefcde0254",
-    "_modified": "2026-12-06 13:42:12.429859"
+    "md5": "6374ad43483bf733bf7674242d4d020e",
+    "_modified": "2026-12-08 16:38:16.556837"
   },
   "tags/unattractiveness-quote.html": {
     "searchChip": "tag_Unattractiveness – Quotes__~([Unattractiveness] &Quotes&)",
@@ -22464,8 +22464,8 @@
   },
   "events/TG2011.html": {
     "searchChip": "calendar_Thanksgiving Retreat 2011__@TG2011",
-    "md5": "4e7f4c0afe7af534984dca2578fcb833",
-    "_modified": "2026-12-06 13:42:12.256881"
+    "md5": "1b4ce8c272e06a08813d241435de00d5",
+    "_modified": "2026-12-08 16:42:21.469622"
   },
   "events/TG2012.html": {
     "searchChip": "calendar_Thanksgiving Retreat 2012__@TG2012",
@@ -23508,8 +23508,8 @@
   },
   "events/SRD2018.html": {
     "searchChip": "calendar_Recollections of Ajahn Chah: 100th Birthday Anniversary Celebration__@SRD2018",
-    "md5": "812da99134621cd596f2823f33cf8520",
-    "_modified": "2026-12-06 15:33:49.628172"
+    "md5": "49ca9642fa2f15c5d8bd2bf06926d73d",
+    "_modified": "2026-12-08 16:16:56.034910"
   },
   "tags/virtue-2.html": {
     "searchChip": "tag_Virtue__[Virtue]",
@@ -24903,8 +24903,8 @@
   },
   "events/TG2021.html": {
     "searchChip": "calendar_2021 Abhayagiri Online Thanksgiving Retreat__@TG2021",
-    "md5": "8ba0d16618b3bbe57d97e82e0af6407d",
-    "_modified": "2026-12-06 13:42:13.867460"
+    "md5": "dccc9e8542e0710c2153ae0321927658",
+    "_modified": "2026-12-08 16:42:23.179826"
   },
   "events/ALBA2025.html": {
     "searchChip": "calendar_Amaravati Lay Buddhist Association Day Retreat__@ALBA2025",
@@ -25642,8 +25642,8 @@
   },
   "events/UD2026-3.html": {
     "searchChip": "calendar_Dāna Pārami__@UD2026-3",
-    "md5": "7aa067620e5e0c4427d1dd79628b3982",
-    "_modified": "2026-12-06 13:42:14.460144"
+    "md5": "a58d3f23c8d783e542ab190b931f20d1",
+    "_modified": "2026-12-08 16:16:57.002494"
   },
   "events/TG2020.html": {
     "searchChip": "calendar_Online Thanksgiving Retreat__@TG2020",
@@ -25652,13 +25652,13 @@
   },
   "events/SRD2016.html": {
     "searchChip": "calendar_The Anxiety of Impermanence and the Impermanence of Anxiety__@SRD2016",
-    "md5": "e95b2fab52e807a20ef42dbc28fec338",
-    "_modified": "2026-12-06 15:33:49.313680"
+    "md5": "6209cc069e012b1525f7371cfb084ec7",
+    "_modified": "2026-12-08 16:16:55.726191"
   },
   "events/Dhammarama2018.html": {
     "searchChip": "calendar_2018 AVT Retreat in Delhi__@Dhammarama2018",
-    "md5": "7eda8e48b676e29c94a1f5d7ce80e041",
-    "_modified": "2026-12-06 13:42:13.588046"
+    "md5": "bb0c7f077f254fc19d8c59932c351651",
+    "_modified": "2026-12-08 16:16:56.059736"
   },
   "texts/MN132.html": {
     "searchChip": "DhammaWheel.png_MN 132: Ānandabhaddekarattasutta__\"$MN132\"",
@@ -25946,8 +25946,8 @@
   },
   "events/MValley2020.html": {
     "searchChip": "calendar_Q & A with Dr. Manijeh Motaghy__@MValley2020",
-    "md5": "4898348fb46c9399880e37247f1a277b",
-    "_modified": "2026-12-06 13:42:13.673158"
+    "md5": "c922c289067a3e700ca0364a2ac7247c",
+    "_modified": "2026-12-08 16:16:56.137787"
   },
   "texts/Ud8_1.html": {
     "searchChip": "DhammaWheel.png_Ud 8.1: Paṭhamanibbānapaṭisaṃyuttasutta__\"$Ud8.1\"",

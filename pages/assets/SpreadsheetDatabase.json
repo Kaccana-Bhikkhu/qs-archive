@@ -78028,7 +78028,7 @@
         {
           "kind": "Reference",
           "flags": "",
-          "text": "A Chanting Guide p. 193: \"The Victor's Cage.\"",
+          "text": "A Chanting Guide p. 280: \"The Victor's Cage.\"",
           "tags": [],
           "indentLevel": 1
         }
@@ -138389,13 +138389,13 @@
         },
         {
           "kind": "Indirect quote",
-          "flags": "",
-          "text": "Ajahn Buddhadāsa began his Dhamma talks with, 'Friends and relatives in ageing, sickness, and death and the experience of suffering.'",
+          "flags": "0",
+          "text": "Ajahn Paññānanda began his Dhamma talks with, \"Friends and relatives in ageing, sickness, and death and the experience of suffering.\"",
           "teachers": [
             "AP"
           ],
           "tags": [
-            "Ajahn Buddhadāsa",
+            "Ajahn Paññānanda",
             "Spiritual friendship",
             "Noble Truth of Suffering"
           ],
@@ -191512,7 +191512,7 @@
       "fileNumber": 14,
       "kind": "Question",
       "flags": "",
-      "text": "In Thai we do the (??? Thai phrase) for our [deceased] parents. How can we know they really see our words, the dedication, the dana, the goodness that we try to do? They might be reborn in a different life. What are your thoughts on that?",
+      "text": "In Thai we do the _uthit boon suan kuson_ for our [deceased] parents. How can we know they really see our words, the dedication, the dana, the goodness that we try to do? They might be reborn in a different life. What are your thoughts on that?",
       "teachers": [
         "AP",
         "ANy"
@@ -194022,7 +194022,7 @@
       "format": "Multiday event",
       "medium": "Hybrid",
       "tags": [],
-      "website": "https://www.youtube.com/playlist?list=PLB7IFLhxK9eRThxqmOx4lmNrocr-J6l0H",
+      "website": "",
       "description": "Ajahn Pasanno and Ajahn Jundee led a five-day retreat in Delhi in September 2018. There were fewer questions than usual for a retreat with Ajahn Pasanno.",
       "flags": "t",
       "sessions": 3,
@@ -207875,7 +207875,7 @@
       "photo": true,
       "group": "Monastics",
       "lineage": "Other Thai Forest teachers",
-      "excerptCount": 9,
+      "excerptCount": 8,
       "htmlFile": "ajahn-buddhadasa.html"
     },
     "APlien": {
@@ -219548,7 +219548,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "ajahn-buddhadasa.html",
-      "excerptCount": 38,
+      "excerptCount": 37,
       "fTagCount": 2,
       "listIndex": 558
     },
@@ -219569,7 +219569,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "ajahn-pannananda.html",
-      "excerptCount": 9,
+      "excerptCount": 10,
       "fTagCount": 1,
       "listIndex": 561
     },
@@ -229901,7 +229901,7 @@
       "year": "1972",
       "commentary": false,
       "filename": "The Life of the Buddha.pdf",
-      "remoteUrl": "https://download.pariyatti.org/free/_moIbLs95/The%20Life%20of%20the%20Buddha.pdf",
+      "remoteUrl": "",
       "otherUrl": "https://pariyatti.org/products/1375",
       "author": [
         "Nyanamoli"
@@ -229929,7 +229929,7 @@
       "year": "1952",
       "commentary": false,
       "filename": "Buddhist Dictionary_free.pdf",
-      "remoteUrl": "https://download.pariyatti.org/free/1476/Buddhist%20Dictionary_free.pdf",
+      "remoteUrl": "",
       "otherUrl": "https://pariyatti.org/products/1476",
       "author": [
         "Nyanatiloka"
@@ -229953,12 +229953,12 @@
       "abbreviation": "A Chanting Guide",
       "title": "_A Chanting Guide_",
       "attribution": "by the Dhammayut Order in the United States",
-      "pdfPageOffset": 8,
+      "pdfPageOffset": 1,
       "year": "2013",
       "commentary": false,
-      "filename": "chanting.pdf",
-      "remoteUrl": "https://www.accesstoinsight.org/lib/authors/dhammayut/chanting.pdf",
-      "otherUrl": "https://www.accesstoinsight.org/lib/authors/dhammayut/index.html",
+      "filename": "ChantingGuide_251113.pdf",
+      "remoteUrl": "https://www.dhammatalks.org/Archive/Writings/Ebooks/ChantingGuide_251113.pdf",
+      "otherUrl": "https://www.dhammatalks.org/books/ChantingGuide/",
       "author": [
         "Dhammayut"
       ]
@@ -236362,9 +236362,9 @@
       "flags": "",
       "name": "Ajahn Buddhadāsa Indapañño",
       "pali": "",
-      "excerptCount": 38,
+      "excerptCount": 37,
       "subsumed": false,
-      "text": "Ajahn Buddhadāsa Indapañño (38)",
+      "text": "Ajahn Buddhadāsa Indapañño (37)",
       "tag": "Ajahn Buddhadāsa"
     },
     {
@@ -236395,9 +236395,9 @@
       "flags": "",
       "name": "Ajahn Paññānanda Padumuttaro",
       "pali": "",
-      "excerptCount": 9,
+      "excerptCount": 10,
       "subsumed": false,
-      "text": "Ajahn Paññānanda Padumuttaro (9)",
+      "text": "Ajahn Paññānanda Padumuttaro (10)",
       "tag": "Ajahn Paññānanda"
     },
     {

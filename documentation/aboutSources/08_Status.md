@@ -3,7 +3,7 @@
 ## New in the December 2026 release:
  - New content:
     - Finished [Winter Retreat 2013](event:WR2013)
-    - [Winter Retreat 2025](event:WR2025) through the end of ??? (Session ??)
+    - [Winter Retreat 2025](event:WR2025) through Session 64.
     - Spirit Rock Daylong [The Anxiety of Impermanence and the Impermanence of Anxiety](event:SRD2016)
     - [Q & A with Dr. Manijeh Motaghy](event:MValley2020)
     - [Thanksgiving Retreat 2020](event:TG2020) -- unfortunate audio glitches make Ajahn Pasanno's Q&A sessions unusable
