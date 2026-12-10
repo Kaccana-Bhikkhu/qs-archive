@@ -637,7 +637,7 @@ def CollectKeyTopics(database:dict[str]) -> None:
             }
             keyTopic[subtopic["topicCode"]] = currentKeyTopic
         
-        if "subtopics" not in database["tag"][subtopic["tag"]]:
+        if "partOfSubtopics" not in database["tag"][subtopic["tag"]]:
             database["tag"][subtopic["tag"]]["partOfSubtopics"] = [] # Add to this empty list later on
 
         if subtopic["flags"] in SUBTAG_FLAGS:
@@ -649,8 +649,6 @@ def CollectKeyTopics(database:dict[str]) -> None:
             subtopic["subtags"] = {}
             subtopic["topicCode"] = currentKeyTopic["code"]
 
-            if "subtopics" not in database["tag"][subtopic["tag"]]:
-                database["tag"][subtopic["tag"]]["subtopics"] = []
             database["tag"][subtopic["tag"]]["partOfSubtopics"].append(subtopic["tag"])
 
             if not subtopic["displayAs"]:
