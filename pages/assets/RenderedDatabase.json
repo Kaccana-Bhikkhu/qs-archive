@@ -3629,14 +3629,12 @@
       "annotations": [
         {
           "kind": "Indirect quote",
-          "flags": "q",
+          "flags": "qn",
           "text": "It's like taking the church with you.",
           "teachers": [
             "JKappel"
           ],
-          "tags": [
-            "Ajahn Chah"
-          ],
+          "tags": [],
           "indentLevel": 1,
           "body": "<b>Quote:</b>  “It&rsquo;s like taking the church with you.”"
         }
@@ -44594,8 +44592,8 @@
             "AP"
           ],
           "tags": [
-            "Ajahn Chah",
             "Suffering",
+            "Ajahn Chah",
             "Similes"
           ],
           "indentLevel": 1,
@@ -108408,9 +108406,9 @@
           ],
           "text": "Learn how to slow down and chew your food well.|The Supreme Patriarch's advice to new monks",
           "tags": [
+            "Food",
             "Ajahn Pasanno",
             "Wat Pah Nanachat",
-            "Food",
             "Pace of life",
             "Health"
           ],
@@ -235845,7 +235843,7 @@
       "duration": "1:02:00",
       "event": "SRD2016",
       "url": "https://dharmaseed.org/talks/66308/20160702-Ajahn_Pasanno-SR-the_anxiety_of_impermanence_and_the_impermanence_of_anxiety-66308.mp3",
-      "mirror": "local"
+      "mirror": "remote"
     },
     "Upasika Day Meditation on Ten Perceptions.mp3": {
       "filename": "Upasika Day Meditation on Ten Perceptions.mp3",
@@ -236118,7 +236116,7 @@
       "duration": "4:20:56",
       "event": "SRD2018",
       "url": "https://dharmaseed.org/talks/50181/20180527-Ajahn_Pasanno-SR-recollections_of_ajahn_chah_100th_birthday_anniversary_celebration-50181.mp3",
-      "mirror": "local"
+      "mirror": "remote"
     },
     "2018-06-02 Upasika day Chanting (Part 1 of 3).mp3": {
       "filename": "2018-06-02 Upasika day Chanting (Part 1 of 3).mp3",
@@ -238833,7 +238831,7 @@
       "group": "Monastics",
       "lineage": "Root teachers",
       "sessionCount": 1,
-      "excerptCount": 305,
+      "excerptCount": 303,
       "htmlFile": "ajahn-chah.html"
     },
     "ALee": {
@@ -276372,6 +276370,66 @@
     "about/Search-instructions.html": {
       "oldPage": "about/Search-instructions.html",
       "newPage": "search/Search-instructions.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-jitindriya-quoted-by.html": {
+      "oldPage": "teachers/ajahn-jitindriya-quoted-by.html",
+      "newPage": "teachers/ajahn-jitindriya-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-jotipalo-quoted-by.html": {
+      "oldPage": "teachers/ajahn-jotipalo-quoted-by.html",
+      "newPage": "teachers/ajahn-jotipalo.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-karunadhammo-quoted-by.html": {
+      "oldPage": "teachers/ajahn-karunadhammo-quoted-by.html",
+      "newPage": "teachers/ajahn-karunadhammo-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-naniko-quoted-by.html": {
+      "oldPage": "teachers/ajahn-naniko-quoted-by.html",
+      "newPage": "teachers/ajahn-naniko-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-pasanno-quoted-by-2.html": {
+      "oldPage": "teachers/ajahn-pasanno-quoted-by-2.html",
+      "newPage": "teachers/ajahn-pasanno-quoted-by.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-pasanno-quoted-by-3.html": {
+      "oldPage": "teachers/ajahn-pasanno-quoted-by-3.html",
+      "newPage": "teachers/ajahn-pasanno-quoted-by.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-sundara-quoted-by.html": {
+      "oldPage": "teachers/ajahn-sundara-quoted-by.html",
+      "newPage": "teachers/ajahn-sundara-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/debbie-stamp-quoted-by.html": {
+      "oldPage": "teachers/debbie-stamp-quoted-by.html",
+      "newPage": "teachers/debbie-stamp.html",
+      "type": "Hard"
+    },
+    "teachers/jack-kornfield-quoted-by.html": {
+      "oldPage": "teachers/jack-kornfield-quoted-by.html",
+      "newPage": "teachers/jack-kornfield-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/joseph-kappel-quoted-by.html": {
+      "oldPage": "teachers/joseph-kappel-quoted-by.html",
+      "newPage": "teachers/joseph-kappel-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/kittisaro-quoted-by.html": {
+      "oldPage": "teachers/kittisaro-quoted-by.html",
+      "newPage": "teachers/kittisaro-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/thanissara-quoted-by.html": {
+      "oldPage": "teachers/thanissara-quoted-by.html",
+      "newPage": "teachers/thanissara-d-quote.html",
       "type": "Hard"
     }
   },

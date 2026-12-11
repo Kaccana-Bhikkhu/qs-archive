@@ -412,7 +412,9 @@ def CheckIndirectSpeech() -> None:
             firstTag = item["tags"][0] if item["tags"] else "<no tags>"
             quotedTeacher = Database.TeacherLookup(firstTag)
             if quotedTeacher:
-                if ParseCSV.ExcerptFlag.UNNAMED_SPEAKER not in item["flags"]:
+                if ParseCSV.ExcerptFlag.UNNAMED_SPEAKER in item["flags"]:
+                   Alert.notice(item,"has flag UNNAMED_SPEAKER ('q'). The first tag should not be a teacher.")
+                else:
                     name = gDatabase["teacher"][quotedTeacher]["attributionName"]
                     if name not in item["text"]:
                         Alert.notice(item,"should credit",repr(name))

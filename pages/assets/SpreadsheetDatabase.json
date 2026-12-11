@@ -3213,14 +3213,12 @@
       "annotations": [
         {
           "kind": "Indirect quote",
-          "flags": "q",
+          "flags": "qn",
           "text": "It's like taking the church with you.",
           "teachers": [
             "JKappel"
           ],
-          "tags": [
-            "Ajahn Chah"
-          ],
+          "tags": [],
           "indentLevel": 1
         }
       ],
@@ -39606,8 +39604,8 @@
             "AP"
           ],
           "tags": [
-            "Ajahn Chah",
             "Suffering",
+            "Ajahn Chah",
             "Similes"
           ],
           "indentLevel": 1
@@ -93904,9 +93902,9 @@
           ],
           "text": "Learn how to slow down and chew your food well.|The Supreme Patriarch's advice to new monks",
           "tags": [
+            "Food",
             "Ajahn Pasanno",
             "Wat Pah Nanachat",
-            "Food",
             "Pace of life",
             "Health"
           ],
@@ -207538,7 +207536,7 @@
       "group": "Monastics",
       "lineage": "Root teachers",
       "sessionCount": 1,
-      "excerptCount": 305,
+      "excerptCount": 303,
       "htmlFile": "ajahn-chah.html"
     },
     "ALee": {
@@ -241142,7 +241140,7 @@
       "sessions": 36,
       "excerpts": 252,
       "answersListenedTo": 252,
-      "tagsApplied": 1726,
+      "tagsApplied": 1725,
       "invalidTags": 0,
       "duration": "10:49:27"
     },
@@ -245939,6 +245937,66 @@
     "about/Search-instructions.html": {
       "oldPage": "about/Search-instructions.html",
       "newPage": "search/Search-instructions.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-jitindriya-quoted-by.html": {
+      "oldPage": "teachers/ajahn-jitindriya-quoted-by.html",
+      "newPage": "teachers/ajahn-jitindriya-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-jotipalo-quoted-by.html": {
+      "oldPage": "teachers/ajahn-jotipalo-quoted-by.html",
+      "newPage": "teachers/ajahn-jotipalo.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-karunadhammo-quoted-by.html": {
+      "oldPage": "teachers/ajahn-karunadhammo-quoted-by.html",
+      "newPage": "teachers/ajahn-karunadhammo-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-naniko-quoted-by.html": {
+      "oldPage": "teachers/ajahn-naniko-quoted-by.html",
+      "newPage": "teachers/ajahn-naniko-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-pasanno-quoted-by-2.html": {
+      "oldPage": "teachers/ajahn-pasanno-quoted-by-2.html",
+      "newPage": "teachers/ajahn-pasanno-quoted-by.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-pasanno-quoted-by-3.html": {
+      "oldPage": "teachers/ajahn-pasanno-quoted-by-3.html",
+      "newPage": "teachers/ajahn-pasanno-quoted-by.html",
+      "type": "Hard"
+    },
+    "teachers/ajahn-sundara-quoted-by.html": {
+      "oldPage": "teachers/ajahn-sundara-quoted-by.html",
+      "newPage": "teachers/ajahn-sundara-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/debbie-stamp-quoted-by.html": {
+      "oldPage": "teachers/debbie-stamp-quoted-by.html",
+      "newPage": "teachers/debbie-stamp.html",
+      "type": "Hard"
+    },
+    "teachers/jack-kornfield-quoted-by.html": {
+      "oldPage": "teachers/jack-kornfield-quoted-by.html",
+      "newPage": "teachers/jack-kornfield-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/joseph-kappel-quoted-by.html": {
+      "oldPage": "teachers/joseph-kappel-quoted-by.html",
+      "newPage": "teachers/joseph-kappel-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/kittisaro-quoted-by.html": {
+      "oldPage": "teachers/kittisaro-quoted-by.html",
+      "newPage": "teachers/kittisaro-d-quote.html",
+      "type": "Hard"
+    },
+    "teachers/thanissara-quoted-by.html": {
+      "oldPage": "teachers/thanissara-quoted-by.html",
+      "newPage": "teachers/thanissara-d-quote.html",
       "type": "Hard"
     }
   },
