@@ -43564,7 +43564,7 @@
       "excerptNumber": 5,
       "fileNumber": 5,
       "kind": "Question",
-      "flags": "Q",
+      "flags": "",
       "text": "MN 44.14 defines perception and feeling as mental formations. I thought those were just conditional arising on account of contact (MN 109.9)?",
       "teachers": [
         "AP"
@@ -43577,6 +43577,14 @@
       ],
       "fTagOrderFlags": "E",
       "annotations": [
+        {
+          "kind": "Edited audio",
+          "flags": "",
+          "startTime": "",
+          "endTime": "",
+          "text": "WR2013_S24_F05.mp3",
+          "indentLevel": 1
+        },
         {
           "kind": "Teaching",
           "flags": "",
@@ -43627,11 +43635,12 @@
       "qTagCount": 5,
       "clips": [
         [
-          "$",
-          "14:33",
-          "19:11"
+          "WR2013_S24_F05.mp3",
+          "0:00",
+          ""
         ]
       ],
+      "startTimeInSession": "14:33",
       "duration": "4:38"
     },
     {
@@ -53902,8 +53911,17 @@
       "fTagOrder": [
         60
       ],
-      "fTagOrderFlags": "T",
-      "annotations": [],
+      "fTagOrderFlags": "E",
+      "annotations": [
+        {
+          "kind": "Edited audio",
+          "flags": "",
+          "startTime": "",
+          "endTime": "1:24",
+          "text": "TG2013_S03_F20.mp3",
+          "indentLevel": 1
+        }
+      ],
       "tags": [
         "Right Intention",
         "Kamma",
@@ -53912,12 +53930,13 @@
       "qTagCount": 3,
       "clips": [
         [
-          "$",
-          "1:04:16",
-          "1:05:54"
+          "TG2013_S03_F20.mp3",
+          "0:00",
+          ""
         ]
       ],
-      "duration": "1:38"
+      "startTimeInSession": "1:04:16",
+      "duration": "1:24"
     },
     {
       "event": "TG2013",
@@ -194284,7 +194303,7 @@
       "medium": "Online",
       "tags": [],
       "website": "https://www.abhayagiri.org/talks/7629-manijeh-motaghys-group-tea-time-qa-with-luang-por-pasanno",
-      "description": "Manijeh Motaghy facilitates a question and answer session on Zoom with Venerable Ajahn Pasanno regarding how to use the Buddha’s teachings to relieve the stress of life.",
+      "description": "Manijeh Motaghy facilitates a question and answer session on Zoom with Ajahn Pasanno regarding how to use the Buddha’s teachings to relieve the stress of life.",
       "flags": "",
       "sessions": 1,
       "excerpts": 9
@@ -203549,6 +203568,12 @@
       "event": "WR2013",
       "url": "https://www.abhayagiri.org/media/discs/APasannoRetreats/2013%20Fourth%20Foundation%20of%20Mindfulness/Audio/AP_02_08_2013_Winter_Retreat_Readings-The_Five_Khandhas_4.mp3"
     },
+    "WR2013_S24_F05.mp3": {
+      "filename": "WR2013_S24_F05.mp3",
+      "duration": "4:38",
+      "event": "WR2013",
+      "url": ""
+    },
     "AP_02_09_2013_Winter_Retreat_Readings-The_Five_Khandhas_5.mp3": {
       "filename": "AP_02_09_2013_Winter_Retreat_Readings-The_Five_Khandhas_5.mp3",
       "duration": "43:06",
@@ -203806,6 +203831,12 @@
       "duration": "1:06:00",
       "event": "TG2013",
       "url": "https://www.abhayagiri.org/media/discs/APasannoRetreats/2013%20Thanksgiving%20Retreat/Audio/AP_11_25_2013_Monastic_Retreat_eve_Questions_and_Answers_3.mp3"
+    },
+    "TG2013_S03_F20.mp3": {
+      "filename": "TG2013_S03_F20.mp3",
+      "duration": "1:24",
+      "event": "TG2013",
+      "url": ""
     },
     "AP_11_26_2013_Monastic_Retreat_eve_Questions_and_Answers_4.mp3": {
       "filename": "AP_11_26_2013_Monastic_Retreat_eve_Questions_and_Answers_4.mp3",
@@ -209561,7 +209592,6 @@
       "partOfSubtopics": [
         "Skillful qualities"
       ],
-      "subtopics": [],
       "excerptCount": 148,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -209589,7 +209619,6 @@
       "partOfSubtopics": [
         "Middle Path"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "excerptCount": 51,
       "fTagCount": 4,
@@ -209626,7 +209655,6 @@
       "partOfSubtopics": [
         "Eightfold Path"
       ],
-      "subtopics": [],
       "excerptCount": 84,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -209654,7 +209682,6 @@
       "partOfSubtopics": [
         "Right View"
       ],
-      "subtopics": [],
       "excerptCount": 70,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -209687,9 +209714,9 @@
       "partOfSubtopics": [
         "Right Intention"
       ],
-      "subtopics": [],
       "excerptCount": 38,
       "fTagCount": 1,
+      "subtopicFTagCount": 1,
       "listIndex": 4
     },
     "Renunciation": {
@@ -209715,7 +209742,6 @@
         "Renunciation",
         "Right Intention"
       ],
-      "subtopics": [],
       "excerptCount": 35,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
@@ -209753,7 +209779,6 @@
       "partOfSubtopics": [
         "Right Speech"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 2,
       "excerptCount": 69,
@@ -210005,7 +210030,6 @@
       "partOfSubtopics": [
         "Right Action"
       ],
-      "subtopics": [],
       "excerptCount": 11,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
@@ -210202,7 +210226,6 @@
       "partOfSubtopics": [
         "Right Livelihood"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
       "excerptCount": 43,
@@ -210238,7 +210261,6 @@
       "partOfSubtopics": [
         "Right Effort"
       ],
-      "subtopics": [],
       "excerptCount": 155,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -210291,7 +210313,6 @@
       "partOfSubtopics": [
         "Right Mindfulness"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 4,
       "excerptCount": 90,
@@ -210331,7 +210352,6 @@
       "partOfSubtopics": [
         "Mindfulness of body"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 180,
       "fTagCount": 5,
@@ -210360,7 +210380,6 @@
       "partOfSubtopics": [
         "Mindfulness of breathing"
       ],
-      "subtopics": [],
       "eventCount": 3,
       "sessionCount": 12,
       "excerptCount": 278,
@@ -210536,7 +210555,6 @@
       "partOfSubtopics": [
         "Mindfulness of feeling"
       ],
-      "subtopics": [],
       "sessionCount": 2,
       "excerptCount": 42,
       "fTagCount": 1,
@@ -210634,7 +210652,6 @@
       "partOfSubtopics": [
         "Hindrances"
       ],
-      "subtopics": [],
       "sessionCount": 5,
       "excerptCount": 99,
       "fTagCount": 5,
@@ -210668,7 +210685,6 @@
       "partOfSubtopics": [
         "Aggregates"
       ],
-      "subtopics": [],
       "sessionCount": 5,
       "excerptCount": 150,
       "fTagCount": 5,
@@ -210696,7 +210712,6 @@
       "partOfSubtopics": [
         "Sense bases"
       ],
-      "subtopics": [],
       "sessionCount": 2,
       "excerptCount": 107,
       "fTagCount": 2,
@@ -210762,7 +210777,6 @@
       "partOfSubtopics": [
         "Four Noble Truths"
       ],
-      "subtopics": [],
       "excerptCount": 105,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -210819,7 +210833,6 @@
       "partOfSubtopics": [
         "Mindfulness"
       ],
-      "subtopics": [],
       "excerptCount": 211,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
@@ -210856,7 +210869,6 @@
       "partOfSubtopics": [
         "Right Concentration"
       ],
-      "subtopics": [],
       "excerptCount": 27,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
@@ -210991,7 +211003,6 @@
       "partOfSubtopics": [
         "Happiness"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "excerptCount": 257,
       "fTagCount": 5,
@@ -211021,7 +211032,6 @@
       "partOfSubtopics": [
         "Concentration"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 174,
       "fTagCount": 5,
@@ -211056,7 +211066,6 @@
       "partOfSubtopics": [
         "Equanimity"
       ],
-      "subtopics": [],
       "excerptCount": 94,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
@@ -211138,7 +211147,6 @@
       "partOfSubtopics": [
         "Noble Truth of Suffering"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 35,
       "fTagCount": 3,
@@ -211187,7 +211195,6 @@
       "partOfSubtopics": [
         "Ageing"
       ],
-      "subtopics": [],
       "excerptCount": 54,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -211215,7 +211222,6 @@
       "partOfSubtopics": [
         "Sickness"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 132,
       "fTagCount": 3,
@@ -211242,7 +211248,6 @@
       "partOfSubtopics": [
         "Death"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 2,
       "excerptCount": 171,
@@ -211273,7 +211278,6 @@
       "partOfSubtopics": [
         "Suffering"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
       "excerptCount": 401,
@@ -211305,7 +211309,6 @@
       "partOfSubtopics": [
         "Pain"
       ],
-      "subtopics": [],
       "excerptCount": 82,
       "fTagCount": 4,
       "subtopicFTagCount": 3,
@@ -211333,7 +211336,6 @@
       "partOfSubtopics": [
         "Grief"
       ],
-      "subtopics": [],
       "excerptCount": 57,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -211365,7 +211367,6 @@
       "partOfSubtopics": [
         "Cause of Suffering"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 76,
       "fTagCount": 4,
@@ -211428,7 +211429,6 @@
       "partOfSubtopics": [
         "Cessation of Suffering"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 114,
       "fTagCount": 3,
@@ -211458,7 +211458,6 @@
       "partOfSubtopics": [
         "Dispassion"
       ],
-      "subtopics": [],
       "sessionCount": 2,
       "excerptCount": 63,
       "fTagCount": 3,
@@ -211519,7 +211518,6 @@
       "partOfSubtopics": [
         "Relinquishment"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 344,
       "fTagCount": 4,
@@ -211581,7 +211579,6 @@
       "partOfSubtopics": [
         "Liberation"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 213,
       "fTagCount": 5,
@@ -211718,7 +211715,6 @@
       "partOfSubtopics": [
         "Desire"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "excerptCount": 96,
       "fTagCount": 4,
@@ -211748,7 +211744,6 @@
       "partOfSubtopics": [
         "Energy"
       ],
-      "subtopics": [],
       "excerptCount": 96,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -211800,7 +211795,6 @@
       "partOfSubtopics": [
         "Faith"
       ],
-      "subtopics": [],
       "excerptCount": 180,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
@@ -211833,7 +211827,6 @@
       "partOfSubtopics": [
         "Discernment"
       ],
-      "subtopics": [],
       "excerptCount": 275,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -211952,7 +211945,6 @@
         "Goodwill",
         "Right Intention"
       ],
-      "subtopics": [],
       "eventCount": 2,
       "excerptCount": 211,
       "fTagCount": 5,
@@ -211979,9 +211971,9 @@
       "primaries": 1,
       "htmlFile": "compassion.html",
       "partOfSubtopics": [
+        "Right Intention",
         "Compassion"
       ],
-      "subtopics": [],
       "excerptCount": 179,
       "fTagCount": 5,
       "subtopicFTagCount": 3,
@@ -212061,7 +212053,6 @@
       "partOfSubtopics": [
         "Virtue"
       ],
-      "subtopics": [],
       "excerptCount": 127,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -212177,7 +212168,6 @@
       "partOfSubtopics": [
         "Vinaya"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
       "excerptCount": 132,
@@ -212292,7 +212282,6 @@
       "partOfSubtopics": [
         "Generosity"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 2,
       "excerptCount": 178,
@@ -212352,7 +212341,6 @@
       "partOfSubtopics": [
         "Patience"
       ],
-      "subtopics": [],
       "excerptCount": 105,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -212513,7 +212501,6 @@
       "partOfSubtopics": [
         "Stages of awakening"
       ],
-      "subtopics": [],
       "excerptCount": 55,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -212619,7 +212606,6 @@
       "partOfSubtopics": [
         "Spiritual friendship"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
       "excerptCount": 90,
@@ -212840,7 +212826,6 @@
       "partOfSubtopics": [
         "Nibbāna"
       ],
-      "subtopics": [],
       "eventCount": 2,
       "sessionCount": 3,
       "excerptCount": 96,
@@ -212934,7 +212919,6 @@
       "partOfSubtopics": [
         "Gratitude"
       ],
-      "subtopics": [],
       "excerptCount": 138,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -213004,7 +212988,6 @@
       "partOfSubtopics": [
         "Contentment"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 45,
       "fTagCount": 3,
@@ -213204,7 +213187,6 @@
       "partOfSubtopics": [
         "Unwholesome Roots"
       ],
-      "subtopics": [],
       "excerptCount": 112,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
@@ -213263,7 +213245,6 @@
       "partOfSubtopics": [
         "Aversion"
       ],
-      "subtopics": [],
       "excerptCount": 163,
       "fTagCount": 4,
       "subtopicFTagCount": 3,
@@ -213291,7 +213272,6 @@
       "partOfSubtopics": [
         "Delusion"
       ],
-      "subtopics": [],
       "excerptCount": 87,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -213377,7 +213357,6 @@
       "partOfSubtopics": [
         "Becoming"
       ],
-      "subtopics": [],
       "excerptCount": 60,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -213407,7 +213386,6 @@
       "partOfSubtopics": [
         "Ignorance"
       ],
-      "subtopics": [],
       "excerptCount": 35,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
@@ -213434,7 +213412,6 @@
       "partOfSubtopics": [
         "Views"
       ],
-      "subtopics": [],
       "excerptCount": 92,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -213468,7 +213445,6 @@
       "partOfSubtopics": [
         "Sensual desire"
       ],
-      "subtopics": [],
       "sessionCount": 2,
       "excerptCount": 110,
       "fTagCount": 4,
@@ -213531,7 +213507,6 @@
       "partOfSubtopics": [
         "Sloth and torpor"
       ],
-      "subtopics": [],
       "excerptCount": 76,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -213562,7 +213537,6 @@
       "partOfSubtopics": [
         "Restlessness and worry"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "excerptCount": 107,
       "fTagCount": 3,
@@ -213592,7 +213566,6 @@
       "partOfSubtopics": [
         "Doubt"
       ],
-      "subtopics": [],
       "excerptCount": 77,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -213657,7 +213630,6 @@
       "partOfSubtopics": [
         "Self-identity view"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 319,
       "fTagCount": 5,
@@ -213758,7 +213730,6 @@
       "partOfSubtopics": [
         "Conceit"
       ],
-      "subtopics": [],
       "excerptCount": 75,
       "fTagCount": 3,
       "subtopicFTagCount": 1,
@@ -213816,7 +213787,6 @@
       "partOfSubtopics": [
         "Proliferation"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 5,
       "excerptCount": 214,
@@ -213851,7 +213821,6 @@
       "partOfSubtopics": [
         "Craving"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
       "excerptCount": 114,
@@ -214295,7 +214264,6 @@
       "partOfSubtopics": [
         "Contact"
       ],
-      "subtopics": [],
       "excerptCount": 37,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
@@ -214349,7 +214317,6 @@
       "partOfSubtopics": [
         "Consciousness"
       ],
-      "subtopics": [],
       "excerptCount": 68,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -214407,7 +214374,6 @@
       "partOfSubtopics": [
         "Feeling"
       ],
-      "subtopics": [],
       "sessionCount": 2,
       "excerptCount": 106,
       "fTagCount": 3,
@@ -214465,7 +214431,6 @@
       "partOfSubtopics": [
         "Volitional formations"
       ],
-      "subtopics": [],
       "excerptCount": 95,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -214492,7 +214457,6 @@
       "partOfSubtopics": [
         "Conditionality"
       ],
-      "subtopics": [],
       "excerptCount": 173,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -214531,7 +214495,6 @@
       "partOfSubtopics": [
         "Dependent origination"
       ],
-      "subtopics": [],
       "excerptCount": 55,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -214588,7 +214551,6 @@
       "partOfSubtopics": [
         "Clinging"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
       "excerptCount": 188,
@@ -214679,7 +214641,6 @@
       "partOfSubtopics": [
         "Impermanence"
       ],
-      "subtopics": [],
       "eventCount": 2,
       "sessionCount": 2,
       "excerptCount": 226,
@@ -214709,7 +214670,6 @@
       "partOfSubtopics": [
         "Not-self"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 2,
       "excerptCount": 176,
@@ -215069,7 +215029,6 @@
       "partOfSubtopics": [
         "Fear"
       ],
-      "subtopics": [],
       "excerptCount": 124,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
@@ -215159,7 +215118,6 @@
       "partOfSubtopics": [
         "Three Refuges"
       ],
-      "subtopics": [],
       "excerptCount": 93,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -215193,7 +215151,6 @@
       "partOfSubtopics": [
         "Buddha"
       ],
-      "subtopics": [],
       "excerptCount": 107,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -215220,7 +215177,6 @@
       "partOfSubtopics": [
         "Buddha/Biography"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
       "excerptCount": 145,
@@ -215300,7 +215256,6 @@
       "partOfSubtopics": [
         "Dhamma"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 123,
       "fTagCount": 3,
@@ -215341,7 +215296,6 @@
         "Saṅgha",
         "Fourfold Assembly"
       ],
-      "subtopics": [],
       "sessionCount": 2,
       "excerptCount": 100,
       "fTagCount": 5,
@@ -215450,7 +215404,6 @@
       "partOfSubtopics": [
         "Chanting"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 4,
       "excerptCount": 123,
@@ -215912,7 +215865,6 @@
       "partOfSubtopics": [
         "Precepts"
       ],
-      "subtopics": [],
       "excerptCount": 67,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -216114,7 +216066,6 @@
       "partOfSubtopics": [
         "Meditation"
       ],
-      "subtopics": [],
       "eventCount": 8,
       "sessionCount": 1,
       "excerptCount": 133,
@@ -216439,7 +216390,6 @@
       "partOfSubtopics": [
         "Calming meditation"
       ],
-      "subtopics": [],
       "excerptCount": 61,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -216506,7 +216456,6 @@
       "partOfSubtopics": [
         "Recollection"
       ],
-      "subtopics": [],
       "eventCount": 2,
       "sessionCount": 2,
       "excerptCount": 98,
@@ -216766,7 +216715,6 @@
       "partOfSubtopics": [
         "Posture/Walking"
       ],
-      "subtopics": [],
       "excerptCount": 62,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -216973,7 +216921,6 @@
       "partOfSubtopics": [
         "Continuity of mindfulness"
       ],
-      "subtopics": [],
       "excerptCount": 74,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -217045,7 +216992,6 @@
       "partOfSubtopics": [
         "Direct experience"
       ],
-      "subtopics": [],
       "excerptCount": 70,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -217074,7 +217020,6 @@
       "partOfSubtopics": [
         "Knowing itself"
       ],
-      "subtopics": [],
       "excerptCount": 122,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
@@ -217121,7 +217066,6 @@
       "partOfSubtopics": [
         "Long-term practice"
       ],
-      "subtopics": [],
       "excerptCount": 61,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -217160,7 +217104,6 @@
       "partOfSubtopics": [
         "Teaching Dhamma"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 259,
       "fTagCount": 3,
@@ -217542,7 +217485,6 @@
       "partOfSubtopics": [
         "Teachers"
       ],
-      "subtopics": [],
       "excerptCount": 30,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -217602,7 +217544,6 @@
       "partOfSubtopics": [
         "Thai Forest Tradition"
       ],
-      "subtopics": [],
       "eventCount": 3,
       "sessionCount": 3,
       "excerptCount": 121,
@@ -217650,7 +217591,6 @@
       "partOfSubtopics": [
         "Ajahn Mun"
       ],
-      "subtopics": [],
       "excerptCount": 87,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -217676,7 +217616,6 @@
       "partOfSubtopics": [
         "Ajahn Chah"
       ],
-      "subtopics": [],
       "eventCount": 7,
       "sessionCount": 44,
       "excerptCount": 996,
@@ -217813,7 +217752,6 @@
       "partOfSubtopics": [
         "Ajahn Liem"
       ],
-      "subtopics": [],
       "sessionCount": 2,
       "excerptCount": 51,
       "fTagCount": 2,
@@ -218301,7 +218239,6 @@
       "partOfSubtopics": [
         "Ajahn Sumedho"
       ],
-      "subtopics": [],
       "sessionCount": 2,
       "excerptCount": 202,
       "fTagCount": 4,
@@ -218368,7 +218305,6 @@
       "partOfSubtopics": [
         "Ajahn Pasanno"
       ],
-      "subtopics": [],
       "eventCount": 1,
       "sessionCount": 1,
       "excerptCount": 508,
@@ -218698,7 +218634,6 @@
       "partOfSubtopics": [
         "Ajahn Amaro"
       ],
-      "subtopics": [],
       "excerptCount": 133,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -221637,7 +221572,6 @@
       "partOfSubtopics": [
         "Wat Pah Pong"
       ],
-      "subtopics": [],
       "excerptCount": 145,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -221704,7 +221638,6 @@
       "partOfSubtopics": [
         "Wat Pah Nanachat"
       ],
-      "subtopics": [],
       "excerptCount": 114,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -222132,7 +222065,6 @@
       "partOfSubtopics": [
         "Abhayagiri"
       ],
-      "subtopics": [],
       "eventCount": 5,
       "sessionCount": 10,
       "excerptCount": 305,
@@ -223036,7 +222968,6 @@
       "partOfSubtopics": [
         "Kamma"
       ],
-      "subtopics": [],
       "excerptCount": 174,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -223062,7 +222993,6 @@
       "partOfSubtopics": [
         "Rebirth"
       ],
-      "subtopics": [],
       "excerptCount": 97,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -223115,7 +223045,6 @@
       "partOfSubtopics": [
         "Realms of existence"
       ],
-      "subtopics": [],
       "excerptCount": 28,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -223411,7 +223340,6 @@
       "partOfSubtopics": [
         "Nature of mind"
       ],
-      "subtopics": [],
       "excerptCount": 90,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
@@ -223933,7 +223861,6 @@
       "partOfSubtopics": [
         "Culture/Natural environment"
       ],
-      "subtopics": [],
       "excerptCount": 62,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -224020,7 +223947,6 @@
       "partOfSubtopics": [
         "Culture/Thailand"
       ],
-      "subtopics": [],
       "excerptCount": 223,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -224086,7 +224012,6 @@
       "partOfSubtopics": [
         "Culture/West"
       ],
-      "subtopics": [],
       "excerptCount": 219,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -224140,7 +224065,6 @@
       "partOfSubtopics": [
         "Women's monastic forms"
       ],
-      "subtopics": [],
       "excerptCount": 11,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
@@ -224244,7 +224168,6 @@
       "partOfSubtopics": [
         "Language"
       ],
-      "subtopics": [],
       "excerptCount": 99,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -225065,7 +224988,6 @@
       "partOfSubtopics": [
         "Requisites"
       ],
-      "subtopics": [],
       "excerptCount": 24,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
@@ -225382,7 +225304,6 @@
       "partOfSubtopics": [
         "Monastic life"
       ],
-      "subtopics": [],
       "eventCount": 3,
       "sessionCount": 11,
       "excerptCount": 281,
@@ -225410,7 +225331,6 @@
       "partOfSubtopics": [
         "Monastic life/Motivation"
       ],
-      "subtopics": [],
       "excerptCount": 43,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -225698,7 +225618,6 @@
       "partOfSubtopics": [
         "Mutual lay/Saṅgha support"
       ],
-      "subtopics": [],
       "excerptCount": 64,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
@@ -225726,7 +225645,6 @@
       "partOfSubtopics": [
         "Fourfold Assembly"
       ],
-      "subtopics": [],
       "excerptCount": 4,
       "listIndex": 871
     },
@@ -225749,6 +225667,7 @@
       "primaries": 1,
       "htmlFile": "communal-harmony.html",
       "partOfSubtopics": [
+        "Fourfold Assembly",
         "Community"
       ],
       "sessionCount": 1,
@@ -226084,7 +226003,6 @@
       "partOfSubtopics": [
         "Ascetic practices"
       ],
-      "subtopics": [],
       "sessionCount": 1,
       "excerptCount": 37,
       "fTagCount": 3,
@@ -226389,7 +226307,6 @@
       "partOfSubtopics": [
         "Everyday life"
       ],
-      "subtopics": [],
       "excerptCount": 61,
       "fTagCount": 4,
       "subtopicFTagCount": 3,
@@ -226574,7 +226491,6 @@
       "partOfSubtopics": [
         "Health"
       ],
-      "subtopics": [],
       "excerptCount": 29,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
@@ -226719,7 +226635,6 @@
       "partOfSubtopics": [
         "Family"
       ],
-      "subtopics": [],
       "excerptCount": 101,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
@@ -226816,7 +226731,6 @@
       "partOfSubtopics": [
         "Relationships"
       ],
-      "subtopics": [],
       "excerptCount": 43,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -226890,7 +226804,6 @@
       "partOfSubtopics": [
         "Work"
       ],
-      "subtopics": [],
       "excerptCount": 60,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -227084,7 +226997,6 @@
       "partOfSubtopics": [
         "Community"
       ],
-      "subtopics": [],
       "excerptCount": 97,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
@@ -227113,7 +227025,6 @@
       "partOfSubtopics": [
         "Environment"
       ],
-      "subtopics": [],
       "excerptCount": 39,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -227257,7 +227168,6 @@
       "partOfSubtopics": [
         "Politics and society"
       ],
-      "subtopics": [],
       "eventCount": 2,
       "sessionCount": 1,
       "excerptCount": 75,
@@ -227525,7 +227435,6 @@
       "partOfSubtopics": [
         "Commerce/economics"
       ],
-      "subtopics": [],
       "excerptCount": 50,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
@@ -227674,7 +227583,6 @@
       "partOfSubtopics": [
         "Technology"
       ],
-      "subtopics": [],
       "excerptCount": 17,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
@@ -229901,7 +229809,7 @@
       "year": "1972",
       "commentary": false,
       "filename": "The Life of the Buddha.pdf",
-      "remoteUrl": "",
+      "remoteUrl": "https://download.pariyatti.org/free/_moIbLs95/The%20Life%20of%20the%20Buddha.pdf",
       "otherUrl": "https://pariyatti.org/products/1375",
       "author": [
         "Nyanamoli"
@@ -229929,7 +229837,7 @@
       "year": "1952",
       "commentary": false,
       "filename": "Buddhist Dictionary_free.pdf",
-      "remoteUrl": "",
+      "remoteUrl": "https://download.pariyatti.org/free/1476/Buddhist%20Dictionary_free.pdf",
       "otherUrl": "https://pariyatti.org/products/1476",
       "author": [
         "Nyanatiloka"
@@ -241408,7 +241316,7 @@
       "startDate": "22/11/2013",
       "teachers": "AP;AKd;ANy;DS",
       "sessions": 8,
-      "excerpts": 219,
+      "excerpts": 220,
       "answersListenedTo": 88,
       "tagsApplied": 732,
       "invalidTags": 0,
@@ -246441,8 +246349,8 @@
         "Compassion"
       ],
       "htmlPath": "clusters/right-intention.html",
-      "excerptCount": 270,
-      "fTagCount": 4
+      "excerptCount": 405,
+      "fTagCount": 5
     },
     "Right Speech": {
       "tag": "Right Speech",
@@ -247707,7 +247615,7 @@
         "Communal harmony"
       ],
       "htmlPath": "clusters/fourfold-assembly.html",
-      "excerptCount": 174,
+      "excerptCount": 209,
       "fTagCount": 6
     },
     "Ascetic practices": {
@@ -250142,8 +250050,8 @@
         "Right Mindfulness",
         "Right Concentration"
       ],
-      "excerptCount": 1096,
-      "fTagCount": 44
+      "excerptCount": 1199,
+      "fTagCount": 45
     },
     "meditation": {
       "code": "meditation",
@@ -250315,7 +250223,7 @@
         "Ascetic practices",
         "Women's monastic forms"
       ],
-      "excerptCount": 990,
+      "excerptCount": 1011,
       "fTagCount": 45
     },
     "monasteries": {

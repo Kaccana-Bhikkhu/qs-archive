@@ -253,7 +253,8 @@ blockquote {
 	}
 }
 
-span.excerpt-number {
+a.excerpt-number {
+	color: black;
 	text-decoration: underline;
 	font-weight: bold;
 }

@@ -179,7 +179,9 @@ export function configureLinks(frame,url) {
 			return;
 		}
 
-		if (href.startsWith("#")) {
+		// Scroll to bookmarks within this page without reloading
+		if (href.startsWith("#") || href.startsWith(url + "#")) {
+			href = href.replace(/^[^#]*/,"");
 			let noBookmark = decodeURIComponent(locationNoQuery.href).split("#").slice(0,2).join("#");
 			el.href = noBookmark+href;
 			el.addEventListener("click", (event) => {

@@ -514,7 +514,7 @@ def ExcerptNumberCode(excerpt:dict|None = None, event:str = "", session:int|None
     return outputStr
 
 def ParseItemCode(itemCode:str) -> tuple[str,int|None,int|None]:
-    "Parse an item code into (eventCode,session,fileNumber). If parsing fails, return ("",None,None)."
+    """Parse an item code into (eventCode,session,fileNumber). If parsing fails, return ("",None,None)."""
 
     m = re.match(r"([^_]*)(?:_S([0-9]+))?(?:_F([0-9]+))?",itemCode)
     session = None

@@ -1171,7 +1171,7 @@ class Formatter:
         a('\n  ')
         if self.excerptNumbers:
             if excerpt['excerptNumber']:
-                with a.span(Class="excerpt-number"):
+                with a.a(Class="excerpt-number",href=Database.EventLink(excerpt["event"],excerpt["sessionNumber"],excerpt["fileNumber"])):
                     a(f"{excerpt['excerptNumber']}.")
         if self.showFTagOrder and set(excerpt["fTags"]) & set(self.showFTagOrder):
             a(" {" + str(Database.FTagAndOrder(excerpt,self.showFTagOrder)[3]) + "}")
