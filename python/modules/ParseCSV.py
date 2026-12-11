@@ -1502,8 +1502,9 @@ def LoadEventFile(database,eventName,directory):
         excerpts.append(x)
         prevExcerpt = x
 
-    fragments = ProcessFragments(prevExcerpt) # Process the fragments of the last excerpt
-    excerpts.extend(fragments)
+    if prevExcerpt:
+        fragments = ProcessFragments(prevExcerpt) # Process the fragments of the last excerpt
+        excerpts.extend(fragments)
 
     if blankExcerpts:
         Alert.notice("Blank lines in",eventDesc,"appear after excerpts",Utils.RemoveDuplicates(blankExcerpts))

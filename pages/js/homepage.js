@@ -6,7 +6,7 @@ import './autoComplete.js';
 import {SearchQuery,gSearchers,loadSearchDatabase,encodeSearchQuery,addFilter,queryFromParams} from './search.js';
 import {bool} from './toggle-view.js';
 
-const DEBUG = true;
+const DEBUG = false;
 const PEEK_FUTURE = false;
 
 let gHomepageDatabase = null; // Featured excerpt html to display on the homepage, loaded from assets/FeaturedDatabase1_.json
