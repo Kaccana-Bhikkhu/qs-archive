@@ -5,6 +5,8 @@ from __future__ import annotations
 import os, time
 from typing import Iterator, Iterable, Tuple, Callable
 from airium import Airium
+from bs4 import BeautifulSoup
+from Html2 import Icon
 import Mp3DirectCut
 import Database, ReviewDatabase
 import Utils, Alert, Filter, ParseCSV, Document, Render, SetupFeatured, BuildReferences
@@ -43,7 +45,6 @@ def WriteIndentedTagDisplayList(fileName):
             indent = "    " * (item["level"] - 1)
             indexStr = item["indexNumber"] + ". " if item["indexNumber"] else ""
             
-            
             tagFromText = item['text'].split(' [')[0].split(' {')[0] # Extract the text before either ' [' or ' {'
             if tagFromText != item['tag']:
                 reference = " -> " + item['tag']
@@ -54,15 +55,52 @@ def WriteIndentedTagDisplayList(fileName):
 
 def WritePage(page: Html.PageDesc,writer: FileRegister.HashWriter) -> None:
     """Write an html file for page using the global template"""
+    
+    # 1. Replace SEARCH_WITHIN_LINK (if found) with a link to the advanced search page
+
+    pageChipQuery = ""
+    def SearchWithinLink(match: re.Match[str]) -> str:
+        "Add extra details to this page's search within link."
+        nonlocal pageChipQuery
+        icon = page.section.get("titleIcon","")
+        soup = BeautifulSoup(match[0],"html.parser")
+            # Use BeautifulSoup to parse properties which may include quotation marks
+        chip = Filter.QueryChip(name = soup.a.get("data-name"),query = soup.a.get("data-query"),icon=icon)
+        pageChipQuery = str(chip)
+        query = Filter.SearchQuery(filters = [chip])
+        return match[0].replace("SEARCH_WITHIN_LINK",query.SearchPageLink(),count = 1) + " " + Html.Icon(icon)
+
+    def RecursiveReplace(pagedesc: Html.PageDesc) -> bool:
+        "Recursively search pagedesc for a search within link."
+        sectionNumber = 0
+        while pagedesc.HasSection(sectionNumber):
+            section = pagedesc.section[sectionNumber]
+            if type(section) == str:
+                pagedesc.section[sectionNumber],replaced = re.subn(r'<a class="search-within keep-nav-menu-open"[^>]*>',
+                                                    SearchWithinLink,pagedesc.section[sectionNumber],count = 1)
+                if replaced:
+                    return True
+            elif isinstance(section,Html.PageDesc):
+                if RecursiveReplace(section):
+                    return True
+            sectionNumber += 1
+        return False
+    
+    if page.HasSection("searchWithin"):
+        if not RecursiveReplace(page):
+            Alert.caution(page.info.file,"registered a search within link, but we can't find it.")
+
+    # 2. Substitute the appropriate title icon
     page.gOptions = gOptions
     if page.HasSection("titleIcon"):
-        page.section["titleIcon"] = HtmlIcon(page.section["titleIcon"]) + " "
+        page.section["titleIcon"] = Icon(page.section["titleIcon"]) + " "   
 
     template = Utils.PosixJoin(gOptions.pagesDir,gOptions.globalTemplate)
     if page.info.file.endswith("_print.html"):
         template = Utils.AppendToFilename(template,"_print")
     pageHtml = page.RenderWithTemplate(template)
-    writer.WriteTextFile(page.info.file,pageHtml)
+    metadata = {"searchChip":pageChipQuery} if pageChipQuery else {}
+    writer.WriteTextFile(page.info.file,pageHtml,metadata=metadata)
 
 
 def DirectoriesToDeleteFrom() -> set[str]:
@@ -115,20 +153,6 @@ def TitledList(title:str, items:list[str], plural:str = "s", joinStr:str = ", ",
     #listStr = joinStr.join(items)
     
     return title + titleEnd + listStr + endStr
-
-def HtmlIcon(iconName:str,iconClass:str = "",directoryDepth:int = 1) -> str:
-    "Return html code for an icon"
-    if not iconName:
-        return ""
-    if "<" in iconName: # Return raw html unchanged
-        return iconName
-    elif iconName.lower().split(".")[-1] in ("png","svg","jpg","jpeg"):
-        return f'''<img src="{'../'*directoryDepth}images/icons/{iconName}"{f' class="{iconClass}"' if iconClass else ""}>'''
-    else:
-        attributes = {"data-lucide":iconName}
-        if iconClass:
-            attributes["class"] = iconClass
-        return Html.Tag("i",attributes)("")
 
 def HtmlTagLink(tag:str, fullTag: bool = False,text:str = "",link = True,showStar = False) -> str:
     """Turn a tag name into a hyperlink to that tag.
@@ -212,6 +236,22 @@ def HtmlSubtopicTagList(subtopic:dict,summarize:int = 0,group:bool = False,showS
         bits.append(f"and {len(subtopic['subtags']) + 1 - len(bits)} subtags")
 
     return ", ".join(bits)
+
+def SearchWithin(title: str,filterOrQuery: Filter.Filter|str) -> str:
+    """Returns html for a search within link. Some aspects of the link depend on properties of the page not immediately
+    accessible, so we return a placeholder that WritePage will later replace.
+    page: the page we are in the process of generating
+    title: what we are searching within;
+    filterOrQuery: the filter that produced the page we are searching or an equivalent query."""
+
+    query = filterOrQuery.Query() if isinstance(filterOrQuery,Filter.Filter) else filterOrQuery
+    link = Html.Tag("a",{"class":"search-within keep-nav-menu-open","href":"SEARCH_WITHIN_LINK","data-name":title,"data-query":query})
+    return f'<i class="fa fa-search"></i> Search within&ensp;{link(title)}'
+
+def RegisterSearchWithin(page: Html.PageDesc) -> Html.PageDesc:
+    """Add a section to page indicating that it contains a search within link."""
+    page.AppendContent("True",section="searchWithin")
+    return page
 
 def ListLinkedTags(title:str, tags:Iterable[str],*args,**kwargs) -> str:
     "Write a list of hyperlinked tags"
@@ -417,7 +457,7 @@ def DrilldownPageFile(tagNumberOrName: int|str,jumpToEntry:bool = False) -> str:
 
 def DrilldownIconLink(tag: str,iconWidth = 20):
     drillDownPage = "../drilldown/" + DrilldownPageFile(gDatabase["tag"][tag]["listIndex"],jumpToEntry=True)
-    return Html.Tag("a",dict(href=drillDownPage,title="Show in tag hierarchy"))(HtmlIcon("text-bullet-list-tree.svg",iconClass="small-icon"))
+    return Html.Tag("a",dict(href=drillDownPage,title="Show in tag hierarchy"))(Icon("text-bullet-list-tree.svg",iconClass="small-icon"))
 
 def DrilldownTags(pageInfo: Html.PageInfo) -> Iterator[Html.PageAugmentorType]:
     """Write a series of html files to create a hierarchial drill-down list of tags."""
@@ -551,7 +591,7 @@ def NumericalTagList(pageDir: str) -> Html.PageDescriptorMenuItem:
 
     page = Html.PageDesc(info)
     page.AppendContent(pageContent)
-    page.AppendContent(HtmlIcon("tags"),section="titleIcon")
+    page.AppendContent("tags",section="titleIcon")
     page.AppendContent("Numerical tags",section="citationTitle")
     page.keywords = ["Tags","Numerical tags"]
     yield page 
@@ -669,7 +709,7 @@ def MostCommonTagList(pageDir: str) -> Html.PageDescriptorMenuItem:
     page.AppendContent(Html.Tag("span",{"class":"floating-menu hide-thin-screen-1 noscript-show"})(printableLinks))
 
     page.AppendContent(str(a))
-    page.AppendContent(HtmlIcon("tags"),section="titleIcon")
+    page.AppendContent("tags",section="titleIcon")
     page.AppendContent("Most common tags",section="citationTitle")
     page.keywords = ["Tags","Most common tags"]
     yield page
@@ -928,7 +968,7 @@ def AlphabeticalTagList(pageDir: str) -> Html.PageDescriptorMenuItem:
 
     basePage = Html.PageDesc()
     basePage.keywords = ["Tags","Alphabetical"]
-    basePage.AppendContent(HtmlIcon("tags"),section="titleIcon")
+    basePage.AppendContent("tags",section="titleIcon")
     for page in basePage.AddMenuAndYieldPages(subMenu,**EXTRA_MENU_STYLE):
         titleWithoutLength = " ".join(page.info.title.split(" ")[:-1])
         page.keywords.append(titleWithoutLength)
@@ -1010,11 +1050,19 @@ def TeacherLink(teacher:str) -> str:
     
 def EventDateStr(event: dict) -> str:
     "Return a string describing when the event occured"
-    
-    dateStr = Utils.ReformatDate(event["startDate"])
+
     if event["endDate"] and event["endDate"] != event["startDate"]:
-        dateStr += " to " + Utils.ReformatDate(event["endDate"])
-    return dateStr
+        startDate = Utils.ParseDate(event["startDate"])
+        endDate = Utils.ParseDate(event["endDate"])
+        if startDate.year == endDate.year:
+            if startDate.month == endDate.month:
+                return f"{startDate.strftime('%B')} {startDate.day} – {endDate.day}, {endDate.year}"
+            else:
+                return f"{startDate.strftime('%B')} {startDate.day} – {endDate.strftime('%B')} {endDate.day}, {endDate.year}"
+        else:
+            return f'{Utils.ReformatDate(event["startDate"])} – {Utils.ReformatDate(event["endDate"])}'
+    else:
+        return Utils.ReformatDate(event["startDate"])
 
 def EventSeriesAndDateStr(event: dict) -> str:
     "Return a string describing the event series and date"
@@ -1123,7 +1171,7 @@ class Formatter:
         a('\n  ')
         if self.excerptNumbers:
             if excerpt['excerptNumber']:
-                with a.span(Class="excerpt-number"):
+                with a.a(Class="excerpt-number",href=Database.EventLink(excerpt["event"],excerpt["sessionNumber"],excerpt["fileNumber"])):
                     a(f"{excerpt['excerptNumber']}.")
         if self.showFTagOrder and set(excerpt["fTags"]) & set(self.showFTagOrder):
             a(" {" + str(Database.FTagAndOrder(excerpt,self.showFTagOrder)[3]) + "}")
@@ -1514,11 +1562,22 @@ def AllExcerpts(pageDir: str) -> Html.PageDescriptorMenuItem:
     formatter.headingShowTags = False
     formatter.headingShowTeacher = False
 
-    def SimpleDuration(page: Html.PageDesc,excerpts: list[dict]):
+    def RemoveAll(text: str) -> str:
+        text = text.replace("All ","")
+        return Utils.CapitalizeFirst(text)
+
+    def AppendSearchWithin(page: Html.PageDesc,filter:Filter.Filter) -> None:
+        "Append a search within link to page."
+        page.AppendContent(SearchWithin(RemoveAll(page.info.title),filter))
+        page.AppendContent("<br>")
+        RegisterSearchWithin(page)
+
+    def FeaturedHeader(page: Html.PageDesc,excerpts: list[dict]) -> None:
         "Append the number of excerpts and duration to page."
         durationStr = ExcerptDurationStr(excerpts,countEvents=False,countSessions=False,sessionExcerptDuration=False)
         page.AppendContent(Html.Tag("p")(durationStr))
-
+        AppendSearchWithin(page,Filter.FTag(Filter.All))
+        
     def FilteredItem(filter:Filter.Filter,name:str) -> Html.PageDescriptorMenuItem:
         newTitle = "All " + name.lower()
         singular = Utils.Singular(name).lower()
@@ -1528,9 +1587,13 @@ def AllExcerpts(pageDir: str) -> Html.PageDescriptorMenuItem:
     def MostCommonTags(page: Html.PageDesc,excerpts: list[dict],filter:Filter.Filter = Filter.PassAll, kind: str = "") -> None:
         "Append a list of the most common tags to the beginning of each section"
         ShowDuration(page,excerpts)
+        if filter is not Filter.PassAll:
+            AppendSearchWithin(page,filter)
         if len(excerpts) < gOptions.minSubsearchExcerpts * 3:
             return
         if kind not in {"","Questions","Stories","Quotes","Readings","Texts","References"}:
+            if len(excerpts) <= gOptions.excerptsPerPage:
+                page.AppendContent("<br>")
             return
         
         tagCount = Counter()
@@ -1574,7 +1637,7 @@ def AllExcerpts(pageDir: str) -> Html.PageDescriptorMenuItem:
         FilteredExcerptsMenuItem(excerpts,Filter.PassAll,formatter,pageInfo,"All excerpts",pageAugmentor=MostCommonTags),
         FilteredExcerptsMenuItem(excerpts,Filter.FTag(Filter.All),formatter,
                                  Html.PageInfo("Featured",Utils.PosixJoin(pageDir,"AllExcerpts.html"),"All featured excerpts"),
-                                 "Featured","featured",pageAugmentor=SimpleDuration),
+                                 "Featured","featured",pageAugmentor=FeaturedHeader),
         FilteredItem(Filter.Category("Questions"),"Questions"),
         FilteredItem(Filter.Category("Stories"),"Stories"),
         FilteredItem(Filter.Category("Quotes"),"Quotes"),
@@ -1586,11 +1649,14 @@ def AllExcerpts(pageDir: str) -> Html.PageDescriptorMenuItem:
     filterMenu = [f for f in filterMenu if f] # Remove blank menu items
 
     basePage = Html.PageDesc(pageInfo)
-    basePage.AppendContent(HtmlIcon("All.png"),section="titleIcon")
+    basePage.AppendContent("All.png",section="titleIcon")
     pageIterator = basePage.AddMenuAndYieldPages(filterMenu,**LONG_SUBMENU_STYLE)
     if gOptions.skipSubsearchPages:
         pageIterator = Utils.SingleItemIterator(pageIterator,0)
-    yield from pageIterator
+    for page in pageIterator:
+        if page.info.title == "Featured":
+            page.section["titleIcon"] = "fa-star"
+        yield page
 
 def ListDetailedEvents(events: Iterable[dict],showTags = True) -> str:
     """Generate html containing a detailed list of all events."""
@@ -1770,8 +1836,11 @@ def LinkToPeoplePages(page: Html.PageDesc) -> Html.PageDesc:
         link = BuildReferences.ReferenceLink("author",teacher)
         if link and directory != "books":
             outputLinks.append(Html.Tag("a",{"href":link})(f'→ Books by {gDatabase["teacher"][teacher]["attributionName"]}'))
-        
-        tag = Database.TagLookup(page.info.title)
+
+        teacherName = gDatabase["teacher"][teacher]["fullName"]
+        tag = Database.TagLookup(teacherName)
+        if not tag and teacherName.startswith("Bhikkhu"):
+            tag = Database.TagLookup(teacherName.replace("Bhikkhu","Venerable"))
         if tag and directory not in ("tags","clusters"):
             outputLinks.append(HtmlTagLink(tag,text = f'→ Tag [{tag}]'))
 
@@ -1790,12 +1859,20 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
     def FilteredTagMenuItem(excerpts: Iterable[dict],filter: Filter.Filter,menuTitle: str,fileExt:str = "") -> Html.PageDescriptorMenuItem:
         if not fileExt:
             fileExt = Utils.Singular(menuTitle).lower()
-        
-        return FilteredExcerptsMenuItem(excerpts=excerpts,filter=filter,formatter=formatter,mainPageInfo=basePage.info,menuTitle=menuTitle,fileExt=fileExt,pageAugmentor=AddSearchCategory(menuTitle))
 
-    def HoistFTags(pageGenerator: Html.PageDescriptorMenuItem,excerpts: Iterable[dict],tags: list[str],skipSections:int = 0):
-        """Insert featured excerpts at the top of the first page.
-        skipSections allows inserting the featured excerpts between blocks of text."""
+        def AddSearchWithin(page: Html.PageDesc,excerpts: list[dict]) -> None:
+            "Add a search within link to a filtered tag page."
+
+            page.AppendContent(SearchWithin(f"{page.info.title} – {menuTitle}",filter))
+            if len(excerpts) <= gOptions.excerptsPerPage:
+                page.AppendContent("<br><br>")
+            RegisterSearchWithin(page)
+            AddSearchCategory(menuTitle)(page,excerpts)
+
+        return FilteredExcerptsMenuItem(excerpts=excerpts,filter=filter,formatter=formatter,mainPageInfo=basePage.info,menuTitle=menuTitle,fileExt=fileExt,pageAugmentor=AddSearchWithin)
+
+    def HoistFTags(pageGenerator: Html.PageDescriptorMenuItem,excerpts: Iterable[dict],tags: list[str]):
+        """Insert featured excerpts before the main excerpts on the first page."""
         
         menuItemAndPages = iter(pageGenerator)
         firstPage = next(menuItemAndPages,None)
@@ -1828,18 +1905,28 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
             headerHtml.append(featuredFormatter.HtmlExcerptList(featuredExcerpts))
             headerHtml.append("</div>\n<hr>\n")
 
-            firstTextSection = 0 # The first section could be a menu, in which case we skip it
-            while type(firstPage.section[firstTextSection]) != str:
-                firstTextSection += 1
-            firstTextSection += skipSections
+            excerptSection = 0 # Search for the first section containing excerpts
+            try:
+                while type(firstPage.section[excerptSection]) != str or '<div class="title"' not in firstPage.section[excerptSection]:
+                    excerptSection += 1
+            except KeyError:
+                Alert.error("HoistFTags: No header found on page",tags)
+                excerptSection = 0
 
-            if firstTextSection in firstPage.section:
-                firstPage.section[firstTextSection] = "\n".join(headerHtml + [firstPage.section[firstTextSection]])
+            if excerptSection in firstPage.section and type(firstPage.section[excerptSection]) == str:
+                firstPage.section[excerptSection] = "\n".join(headerHtml + [firstPage.section[excerptSection]])
             else:
                 firstPage.AppendContent("\n".join(headerHtml))
                                                             
         yield firstPage
         yield from menuItemAndPages
+
+    def BaseSearchWithin(page: Html.PageDesc,excerpts: list[dict]) -> None:
+        "Append a search within link to page."
+        page.AppendContent(SearchWithin(basePage.info.title,Filter.Tag(tags)))
+        if len(excerpts) <= gOptions.excerptsPerPage:
+            page.AppendContent("<br><br>")
+        RegisterSearchWithin(page)
 
     formatter = Formatter()
     formatter.excerptBoldTags = Filter.FrozenSet(tags)
@@ -1851,16 +1938,12 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
         tags = [tags]
 
     if len(tagExcerpts) >= gOptions.minSubsearchExcerpts:
-        questions = Filter.Category("Questions")(tagExcerpts)
-        qTags,aTags = Filter.QTag(tags).Partition(questions)
-        mostRelevant = Filter.MostRelevant(tags)(tagExcerpts)
-
         filterMenu = [
             FilteredEventsMenuItem(Filter.Tag(tags),basePage.info,"events"),
-            HoistFTags(FilteredExcerptsMenuItem(tagExcerpts,Filter.PassAll,formatter,basePage.info,"All excerpts"),tagExcerpts,tags),
-            HoistFTags(FilteredTagMenuItem(mostRelevant,Filter.PassAll,"Most relevant","relevant"),mostRelevant,tags),
-            FilteredTagMenuItem(qTags,Filter.PassAll,"Questions about","qtag"),
-            FilteredTagMenuItem(aTags,Filter.PassAll,"Answers involving","atag"),
+            HoistFTags(FilteredExcerptsMenuItem(tagExcerpts,Filter.PassAll,formatter,basePage.info,"All excerpts",pageAugmentor=BaseSearchWithin),tagExcerpts,tags),
+            HoistFTags(FilteredTagMenuItem(tagExcerpts,Filter.MostRelevant(tags),"Most relevant","relevant"),tagExcerpts,tags),
+            FilteredTagMenuItem(tagExcerpts,Filter.And(Filter.Category("Questions"),Filter.QTag(tags)),"Questions about","qtag"),
+            FilteredTagMenuItem(tagExcerpts,Filter.And(Filter.Category("Questions"),Filter.Tag(tags),Filter.QTag(tags).Not()),"Answers involving","atag"),
             FilteredTagMenuItem(tagExcerpts,Filter.SingleItemMatch(Filter.Tag(tags),Filter.Category("Stories")),"Stories"),
             FilteredTagMenuItem(tagExcerpts,Filter.SingleItemMatch(Filter.Tag(tags),Filter.Category("Quotes")),"Quotes"),
             FilteredTagMenuItem(tagExcerpts,Filter.SingleItemMatch(Filter.Tag(tags),Filter.Category("Readings")),"Readings"),
@@ -1878,7 +1961,8 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
             return
     
     basePage.AppendContent("",newSection=True)
-    yield from map(LinkToPeoplePages,HoistFTags(MultiPageExcerptList(basePage,tagExcerpts,formatter),tagExcerpts,tags,skipSections=1))
+    BaseSearchWithin(basePage,tagExcerpts)
+    yield from map(LinkToPeoplePages,HoistFTags(MultiPageExcerptList(basePage,tagExcerpts,formatter),tagExcerpts,tags))
 
 def TagBreadCrumbs(tagInfo: dict) -> tuple[str,list[str]]:
     "Return a hyperlinked string of the form: 'grandparent / parent / tag'"
@@ -1979,7 +2063,7 @@ def TagPages(tagPageDir: str) -> Iterator[Html.PageAugmentorType]:
         tagPlusPali = TagDescription(tagInfo,fullTag=True,flags=TagDescriptionFlag.NO_COUNT,link = False)
         pageInfo = Html.PageInfo(tag,Utils.PosixJoin(tagPageDir,tagInfo["htmlFile"]),tagPlusPali)
         basePage = Html.PageDesc(pageInfo)
-        basePage.AppendContent(HtmlIcon("tag"),section="titleIcon")
+        basePage.AppendContent("tag",section="titleIcon")
         basePage.AppendContent(str(a))
         basePage.keywords = ["Tag",tagWithoutHtml]
         if tagInfo["fullPali"]:
@@ -2024,18 +2108,31 @@ def TeacherPages(teacherPageDir: str) -> Html.PageDescriptorMenuItem:
         basePage.AppendContent(f"Teacher: {tInfo['fullName']}",section="citationTitle")
         basePage.keywords = ["Teacher",tInfo["fullName"]]
 
-        def FilteredTeacherMenuItem(excerpts: Iterable[dict],filter: Filter.Filter,menuTitle: str,fileExt:str = "") -> Html.PageDescriptorMenuItem:
-            if not fileExt:
+        def FilteredTeacherMenuItem(excerpts: list[dict],filter: Filter.Filter,menuTitle: str,fileExt:str = "") -> Html.PageDescriptorMenuItem:
+            subsearchExt = " – " + menuTitle
+            if menuTitle == "All excerpts":
+                fileExt = ""
+                subsearchExt = ""
+            elif not fileExt:
                 fileExt = Utils.Singular(menuTitle).lower()
-            
-            return FilteredExcerptsMenuItem(excerpts=excerpts,filter=filter,formatter=formatter,mainPageInfo=pageInfo,menuTitle=menuTitle,fileExt=fileExt,pageAugmentor=AddSearchCategory(menuTitle))
+                
+            def AddSearchWithin(page: Html.PageDesc,excerpts: list[dict]) -> None:
+                "Add a search within link to a filtered teacher page."
+    
+                page.AppendContent(SearchWithin(f"{page.info.title}{subsearchExt}",filter))
+                if len(excerpts) <= gOptions.excerptsPerPage:
+                    page.AppendContent("<br><br>")
+                RegisterSearchWithin(page)
+                if fileExt:
+                    AddSearchCategory(menuTitle)(page,excerpts)
+
+            return FilteredExcerptsMenuItem(excerpts=excerpts,filter=filter,formatter=formatter,mainPageInfo=pageInfo,menuTitle=menuTitle,fileExt=fileExt,pageAugmentor=AddSearchWithin)
 
 
         if len(relevantExcerpts) >= gOptions.minSubsearchExcerpts:
-
             filterMenu = [
-                FilteredExcerptsMenuItem(relevantExcerpts,Filter.PassAll,formatter,pageInfo,"All excerpts"),
-                FilteredTeacherMenuItem(relevantExcerpts,Filter.FTag(Filter.All),"Featured"),
+                FilteredTeacherMenuItem(relevantExcerpts,Filter.Teacher(t),"All excerpts"),
+                FilteredTeacherMenuItem(relevantExcerpts,Filter.And(Filter.Teacher(t),Filter.FTag(Filter.All)),"Featured"),
                 FilteredTeacherMenuItem(relevantExcerpts,Filter.SingleItemMatch(Filter.Teacher(t),Filter.Category("Questions")),"Questions"),
                 FilteredTeacherMenuItem(relevantExcerpts,Filter.SingleItemMatch(Filter.Teacher(t),Filter.Category("Stories")),"Stories"),
                 FilteredTeacherMenuItem(relevantExcerpts,Filter.SingleItemMatch(Filter.Teacher(t),Filter.Kind("Quote")),"Direct quotes","d-quote"),
@@ -2053,6 +2150,10 @@ def TeacherPages(teacherPageDir: str) -> Html.PageDescriptorMenuItem:
                 pageIterator = Utils.SingleItemIterator(pageIterator,0)
             yield from map(LinkToPeoplePages,pageIterator)
         else:
+            basePage.AppendContent(SearchWithin(f"{basePage.info.title}",Filter.Teacher(t)))
+            if len(relevantExcerpts) <= gOptions.excerptsPerPage:
+                basePage.AppendContent("<br><br>")
+            RegisterSearchWithin(basePage)
             yield from map(LinkToPeoplePages,MultiPageExcerptList(basePage,relevantExcerpts,formatter))
 
 def TeacherDescription(teacher: dict,nameStr: str = "") -> str:
@@ -2145,10 +2246,10 @@ def TeacherMenu(indexDir: str) -> Html.PageDescriptorMenuItem:
     ]
 
     basePage = Html.PageDesc()
-    basePage.AppendContent(HtmlIcon("user"),section="titleIcon")
+    basePage.AppendContent("user",section="titleIcon")
     for page in basePage.AddMenuAndYieldPages(teacherMenu,**SUBMENU_STYLE):
         if "Teachers" in page.info.file: # Index files use the plural icon
-            page.section["titleIcon"] = HtmlIcon("users")
+            page.section["titleIcon"] = "users"
         if page.info.titleInBody.startswith("Teachers – "):
             _,subSection = page.info.titleInBody.split(" – ")
             page.AppendContent(f"Teachers: {subSection}",section="citationTitle")
@@ -2171,15 +2272,8 @@ def SearchMenu(searchDir: str) -> Html.PageDescriptorMenuItem:
     gSitemap.RegisterPageQuery(pageInfo.file,"featured=&relevant=")
     searchMenu = [(pageInfo.AddQuery("_keep_query"), searchPage)]
 
-    if gOptions.advancedSearch:
-        advancedPageName = "Advanced-search.html"
-        searchTemplate = Utils.PosixJoin(gOptions.pagesDir,"templates",advancedPageName)
-        searchHtml = Utils.ReadFile(searchTemplate)
-        advancedPageInfo = Html.PageInfo("Advanced search",Utils.PosixJoin(searchDir,advancedPageName),titleIB="Advanced search")
-        advancedSearchPage = Html.PageDesc(advancedPageInfo)
-        advancedSearchPage.AppendContent(searchHtml)
-        gSitemap.RegisterPageQuery(advancedPageInfo.file,"featured=&relevant=")
-        searchMenu.append((advancedPageInfo.AddQuery("_keep_query"), advancedSearchPage))
+    for page in Document.RenderDocumentationFiles("search",searchDir):
+        searchMenu.append((page.info.AddQuery("_keep_query"),page))
 
     featuredPageName = "Featured.html"
     featuredExcerptPageInfo = Html.PageInfo("Daily featured excerpts",Utils.PosixJoin(searchDir,featuredPageName),titleIB="Featured excerpts")
@@ -2252,13 +2346,14 @@ def EventPages(eventPageDir: str) -> Iterator[Html.PageAugmentorType]:
     """Generate html for each event in the database"""
     if gOptions.buildOnlyIndexes:
         return
+    Html.Icon("fa-star") # Make sure this icon is cached
 
     for eventCode,eventInfo in gDatabase["event"].items():
         sessions = [s for s in gDatabase["sessions"] if s["event"] == eventCode]
         excerpts = [x for x in gDatabase["excerpts"] if x["event"] == eventCode]
-        featuredExcerpts = Filter.FTag(Filter.All)(excerpts)
-        a = Airium()
+        featuredExcerpts = list(Database.RemoveFragments(Filter.FTag(Filter.All)(excerpts),multipleFragments=False))
         
+        a = Airium()
         with Html.SecondColumnPhoto(a,Utils.PosixJoin("events",eventCode),"landscape"):
             with a.strong():
                 a(ListLinkedTeachers(eventInfo["teachers"],lastJoinStr = " and ",capitalize = True))
@@ -2277,9 +2372,9 @@ def EventPages(eventPageDir: str) -> Iterator[Html.PageAugmentorType]:
 
             if featuredExcerpts:
                 query = Filter.SearchQuery(filters = [
-                    Filter.QueryChip(f"Event {Utils.RemoveHtmlTags(eventInfo['title'])}",f"@{eventCode}"),
-                    Filter.QueryChip("Featured","+")
-                ],featuredFirst=False,relevantFirst=False)
+                    Filter.QueryChip(f"{Utils.RemoveHtmlTags(eventInfo['title'])}",f"@{eventCode}",icon="calendar"),
+                    Filter.QueryChip("Featured","+",icon="fa-star")
+                ])
                 with a.a(href=query.SearchPageLink()):
                     a(f"Show featured excerpt{'s' if len(featuredExcerpts) > 1 else ''}")
                 a(f"({len(featuredExcerpts)})")
@@ -2294,7 +2389,11 @@ def EventPages(eventPageDir: str) -> Iterator[Html.PageAugmentorType]:
                 with a.a(href = eventInfo["website"],target="_blank",Class="external-link"):
                     a(urllib.parse.urlsplit(eventInfo["website"]).netloc)
                 a.br()
-                
+                a.br()
+
+            a(SearchWithin(Utils.RemoveHtmlTags(eventInfo["title"]),Filter.Event(eventCode)))
+            a.br()
+
             tocHtml = TableOfContents(eventInfo,sessions)
             shortToc = not tocHtml or tocHtml.startswith("Sessions: ")
             if tocHtml and shortToc:
@@ -2321,6 +2420,7 @@ def EventPages(eventPageDir: str) -> Iterator[Html.PageAugmentorType]:
         titleWithoutTags = Utils.RemoveHtmlTags(eventInfo["title"])
         page = Html.PageDesc(Html.PageInfo(titleWithoutTags,Utils.PosixJoin(eventPageDir,eventCode+'.html'),titleInBody))
         page.AppendContent(str(a))
+        RegisterSearchWithin(page)
         page.keywords = ["Event",titleWithoutTags]
         page.AppendContent(f"Event: {titleWithoutTags}",section="citationTitle")
         yield page
@@ -2354,7 +2454,7 @@ def DocumentationMenu(directory: str,makeMenu = True,
         return Document.RenderDocumentationFiles(directory,"about",html = True)
 
     aboutMenu = []
-    for page in QuietRender():
+    for page in Document.RenderDocumentationFiles(directory,"about",html = True):
         if makeMenu:
             if not aboutMenu:
                 if specialFirstItem:
@@ -2430,9 +2530,16 @@ def KeyTopicExcerptLists(indexDir: str, topicDir: str):
                 lines = []
                 if clusterInfo["subtags"]:
                     lines.append("Cluster includes: " + HtmlSubtopicTagList(clusterInfo,summarize=5))
-                relatedEvents = list(Filter.Tag([clusterInfo["tag"]] + list(clusterInfo["subtags"]))(gDatabase["event"].values()))
-                if relatedEvents:
-                    lines.append("Related events: " + ", ".join(Database.ItemCitation(e) for e in relatedEvents))
+                relatedEventsAndSections = list(Filter.Tag([clusterInfo["tag"]] + list(clusterInfo["subtags"]))(Database.MergedEventsAndSections()))
+                if relatedEventsAndSections:
+                    relatedSectionCount = len([e for e in relatedEventsAndSections if e.get("firstSession")])
+                    relatedEventCount = len(relatedEventsAndSections) - relatedSectionCount
+                    plural = "s" if len(relatedEventsAndSections) > 1 else ""
+                    contentParts = [f"event{plural}"] if relatedEventCount else []
+                    if relatedSectionCount:
+                        contentParts.append(f"event section{plural}")
+                    lines.append(f"Related {' and '.join(contentParts)}: " 
+                                 + ", ".join(Database.ItemCitation(e) for e in relatedEventsAndSections))
 
                 if lines:
                     lines.append("")
@@ -2449,7 +2556,7 @@ def KeyTopicExcerptLists(indexDir: str, topicDir: str):
                 excerptHtml += "\n<hr>"
 
             isCluster = bool(clusterInfo["subtags"])
-            heading = HtmlIcon("Cluster.png") if isCluster else HtmlIcon("tag")
+            heading = Icon("Cluster.png") if isCluster else Icon("tag")
             heading += " "
             text = clusterInfo["displayAs"] if isCluster else tag
             heading += HtmlSubtopicLink(tag,text=text).replace(".html","-relevant.html")
@@ -2556,7 +2663,7 @@ def CompactKeyTopics(indexDir: str,topicDir: str) -> Html.PageDescriptorMenuItem
                     a.a(Class='path-overlay',href=Utils.PosixJoin("../",topicDir,topic["listFile"]))
 
                     with a.h3():
-                        a(HtmlIcon(Utils.PosixJoin("topics",
+                        a(Icon(Utils.PosixJoin("topics",
                                 topic["code"] + ".png")))
                         a(topic["topic"])
                 
@@ -2575,7 +2682,7 @@ def CompactKeyTopics(indexDir: str,topicDir: str) -> Html.PageDescriptorMenuItem
 
     page = Html.PageDesc(menuItem._replace(title="Key topics"))
     page.AppendContent(str(a))
-    page.AppendContent(HtmlIcon("Key.png"),section="titleIcon")
+    page.AppendContent("Key.png",section="titleIcon")
 
     page.keywords = ["Key topics"]
     page.AppendContent(f"Key topics",section="citationTitle")
@@ -2601,7 +2708,7 @@ def DetailedKeyTopics(indexDir: str,topicDir: str,printPage = False,progressMemo
                 if not printPage:
                     with a.a().i(Class = "fa fa-minus-square toggle-view",id=topicCode):
                         pass
-                    a("&nbsp;" + HtmlIcon(Utils.PosixJoin("topics",topicCode + ".png")))
+                    a("&nbsp;" + Icon(Utils.PosixJoin("topics",topicCode + ".png")))
                 with a.span(style="text-decoration: underline;" if printPage else ""):
                     a(HtmlKeyTopicLink(topicCode,count=True))
             with a.div(id=topicCode + ".b"):
@@ -2655,7 +2762,7 @@ def DetailedKeyTopics(indexDir: str,topicDir: str,printPage = False,progressMemo
         AddTopicButtons(page)
 
     page.AppendContent(str(a))
-    page.AppendContent(HtmlIcon("Key.png"),section="titleIcon")
+    page.AppendContent("Key.png",section="titleIcon")
 
     page.keywords = ["Key topics"]
     page.AppendContent(f"Key topics in detail",section="citationTitle")
@@ -2754,7 +2861,7 @@ def TagHierarchyMenu(indexDir:str, drilldownDir: str) -> Html.PageDescriptorMenu
         basePage.AppendContent('</div>')
 
         basePage.AppendContent(f"Numbers in parentheses: (Excerpts tagged/excerpts tagged with this tag or its subtags).<br><br>")
-        basePage.AppendContent(HtmlIcon("tags"),section="titleIcon")
+        basePage.AppendContent("tags",section="titleIcon")
 
         rootPage = Html.PageDesc(contractAllItem)
         rootPage.AppendContent(EvaluateDrilldownTemplate())
@@ -2834,7 +2941,7 @@ def DispatchIterator():
                     with a.a(Class='path-card', href=Utils.PosixJoin("../",link["link"])):
                         with a.h3():
                             if link["icon"]:
-                                a(HtmlIcon(link["icon"]))
+                                a(Icon(link["icon"]))
                             a(link["title"])
                         a.p(_t=link["description"])
         
@@ -3020,7 +3127,6 @@ def AddArguments(parser):
     parser.add_argument('--globalTemplate',type=str,default='templates/Global.html',help='Template for all pages relative to pagesDir; Default: templates/Global.html')
     parser.add_argument('--homepageDefaultExcerpt',type=str,default="WR2018-2_S03_F01",help="Item code of exerpt to embed in homepage.html.")
 
-    parser.add_argument('--advancedSearch',**Utils.STORE_TRUE,help="Include an advanced search page.")
     parser.add_argument('--buildOnly',type=str,default='',help='Build only specified sections. Set of topics,tags,clusters,drilldown,events,teachers,search,allexcerpts.')
     parser.add_argument('--buildOnlyIndexes',**Utils.STORE_TRUE,help="Build only index pages")
     parser.add_argument('--buildOnlyFirstPage',**Utils.STORE_TRUE,help="Build only the first page of multi-page lists")

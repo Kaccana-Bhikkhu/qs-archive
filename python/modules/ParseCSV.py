@@ -48,8 +48,8 @@ class ExcerptFlag(StrEnum):
     MANUAL_FRAGMENTS = "m"  # Don't automatically extract fragments from this excerpt.
     RELATIVE_AUDIO = "r"    # Interpret Cut Audio and Fragment times relative to excerpt start time.
     ZERO_MARGIN = "z"       # Annotations have zero leftmost margins - useful for videos
-    NO_TAGS = "n"           # ReviewDatabase won't flag this excerpt for having no tags
-                            # Also skip checking smart quotes
+    NO_CHECK = "n"          # ReviewDatabase won't flag this excerpt for having no tags
+                            # Also skip checking smart quotes and response indentation
     UNNAMED_SPEAKER = "q"   # Anonymous indirect speech; not flagged by ReviewDatabase
     DEMOTE = "d"            # Lower search priority for inferior excerpts 
     END_COLON = ":"         # Add a colon to the end of this excerpt or annotation
@@ -637,7 +637,7 @@ def CollectKeyTopics(database:dict[str]) -> None:
             }
             keyTopic[subtopic["topicCode"]] = currentKeyTopic
         
-        if "subtopics" not in database["tag"][subtopic["tag"]]:
+        if "partOfSubtopics" not in database["tag"][subtopic["tag"]]:
             database["tag"][subtopic["tag"]]["partOfSubtopics"] = [] # Add to this empty list later on
 
         if subtopic["flags"] in SUBTAG_FLAGS:
@@ -649,8 +649,6 @@ def CollectKeyTopics(database:dict[str]) -> None:
             subtopic["subtags"] = {}
             subtopic["topicCode"] = currentKeyTopic["code"]
 
-            if "subtopics" not in database["tag"][subtopic["tag"]]:
-                database["tag"][subtopic["tag"]]["subtopics"] = []
             database["tag"][subtopic["tag"]]["partOfSubtopics"].append(subtopic["tag"])
 
             if not subtopic["displayAs"]:
@@ -1504,8 +1502,9 @@ def LoadEventFile(database,eventName,directory):
         excerpts.append(x)
         prevExcerpt = x
 
-    fragments = ProcessFragments(prevExcerpt) # Process the fragments of the last excerpt
-    excerpts.extend(fragments)
+    if prevExcerpt:
+        fragments = ProcessFragments(prevExcerpt) # Process the fragments of the last excerpt
+        excerpts.extend(fragments)
 
     if blankExcerpts:
         Alert.notice("Blank lines in",eventDesc,"appear after excerpts",Utils.RemoveDuplicates(blankExcerpts))

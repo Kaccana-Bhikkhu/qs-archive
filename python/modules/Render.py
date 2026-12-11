@@ -16,6 +16,7 @@ import Suttaplex
 import Html2 as Html
 import urllib.parse
 import BuildReferences
+import SetupAutoComplete
 
 def FStringToPyratemp(fString: str) -> str:
     """Convert a template in our psuedo-f string notation to a pyratemp template"""
@@ -77,6 +78,9 @@ def ApplyToBodyText(transform: Callable[...,Tuple[str,int]|str]) -> int:
     for s in gDatabase["subtopic"].values():
         if "clusterNote" in s:
             s["clusterNote"] = ApplyTransform(s["clusterNote"],s)
+
+    for t in gDatabase["text"].values():
+        t["textNote"] = ApplyTransform(t["textNote"],t)
 
     return changeCount
 
@@ -147,7 +151,7 @@ def PrepareTexts() -> None:
 
     gDatabase["textGroup"] = {}
     for textGroup in list(next(iter(gDatabase["text"].values()))):
-        if textGroup in ("uid","name","citeFullName","wholeTextLink"):
+        if textGroup in ("uid","name","citeFullName","wholeTextLink","textNote"):
             continue
         
         newGroup = []
@@ -649,6 +653,22 @@ def BookLinkWrapper(url: str,book: str,altLink: bool = True) -> Html.Wrapper:
         linkData["data-alt-href"] = textPageLink
     return Html.Tag("a",linkData)
 
+def ProcessLocalReference(url:str) -> str:
+    """Remove the redundant ../pages portion of local references to html pages;
+    add #noframe to the end of local references to non-html pages to break out of frame.js."""
+    parsed = urllib.parse.urlparse(url)
+    if parsed.netloc:
+        return url
+    else:
+        pagesPath = Utils.PosixNorm(Utils.PosixJoin("../",gOptions.pagesDir))
+        if pagesPath in url:
+            return Utils.PosixNorm(url.replace(pagesPath,""))
+        else:
+            if parsed.path.endswith(".html"):
+                return url
+            else:
+                return url + "#noframe"
+    
 def LinkKnownReferences(ApplyToFunction:Callable = ApplyToBodyText) -> None:
     """Search for references of the form [abbreviation]() OR abbreviation page|p. N, add author and link information.
     ApplyToFunction allows us to apply these same operations to other collections of text (e.g. documentation)"""
@@ -673,22 +693,6 @@ def LinkKnownReferences(ApplyToFunction:Callable = ApplyToBodyText) -> None:
                 Alert.warning(reference,"does not specify pdfPageOffset.")
         return pageOffset
 
-    def ProcessLocalReferences(url:str) -> str:
-        """Remove the redundant ../pages portion of local references to html pages;
-        add #noframe to the end of local references to non-html pages to break out of frame.js."""
-        parsed = urllib.parse.urlparse(url)
-        if parsed.netloc:
-            return url
-        else:
-            pagesPath = Utils.PosixNorm(Utils.PosixJoin("../",gOptions.pagesDir))
-            if pagesPath in url:
-                return Utils.PosixNorm(url.replace(pagesPath,""))
-            else:
-                if parsed.path.endswith(".html"):
-                    return url
-                else:
-                    return url + "#noframe"
-
     def ReferenceForm2(bodyStr: str,item: dict[str] = None) -> tuple[str,int]:
         """Search for references of the form: [title]() or [title](page N)"""
 
@@ -706,7 +710,7 @@ def LinkKnownReferences(ApplyToFunction:Callable = ApplyToBodyText) -> None:
                 if page:
                     url +=  f"#page={page + PdfPageOffset(reference,giveWarning=False)}"
 
-                url = ProcessLocalReferences(url)
+                url = ProcessLocalReference(url)
                 returnValue = BookLinkWrapper(url,reference["abbreviation"])(reference['title'])
             else: # If no text link is available (e.g. a commercial book), link to the page in the books directory
                 bookPage = BuildReferences.ReferenceLink("book",reference["abbreviation"].lower())
@@ -749,7 +753,7 @@ def LinkKnownReferences(ApplyToFunction:Callable = ApplyToBodyText) -> None:
                 url = BuildReferences.ReferenceLink("book",reference["abbreviation"].lower())
             AddBookReference(item,reference,page)
 
-            url = ProcessLocalReferences(url)
+            url = ProcessLocalReference(url)
             return BookLinkWrapper(url,reference["abbreviation"])(hyperlinkText)
 
         return re.subn(refForm3,ReferenceForm3Substitution,bodyStr,flags = re.IGNORECASE)
@@ -770,7 +774,7 @@ def LinkKnownReferences(ApplyToFunction:Callable = ApplyToBodyText) -> None:
             if url:
                 if page:
                     url +=  f"#page={page + PdfPageOffset(reference)}"
-                    url = ProcessLocalReferences(url)
+                    url = ProcessLocalReference(url)
                 bits[2] = BookLinkWrapper(url,reference["abbreviation"])(bits[2])
             else: # If the pdf file is missing, link to the page in the books directory
                 url = BuildReferences.ReferenceLink("book",reference["abbreviation"].lower())
@@ -805,7 +809,7 @@ def LinkSubpages(ApplyToFunction:Callable = ApplyToBodyText,pathToPages:str = ".
 
     tagTypes = {"tag","drilldown"}
     excerptTypes = {"event","excerpt","session"}
-    pageTypes = Utils.RegexMatchAny(tagTypes.union(excerptTypes,{"teacher","about","image","photo","player","topic","cluster","search"}))
+    pageTypes = Utils.RegexMatchAny(tagTypes.union(excerptTypes,{"teacher","about","image","photo","player","topic","cluster","search","filter","filterx"}))
     linkRegex = r"\[([^][]*)\]\(" + pageTypes + r":([\"'`]?)(.*?)\3\)"
 
     def SubpageSubstitution(matchObject: re.Match) -> str:
@@ -909,6 +913,28 @@ def LinkSubpages(ApplyToFunction:Callable = ApplyToBodyText,pathToPages:str = ".
         elif pageType == "search":
             linkTo = Filter.SearchQuery(fullLink).SearchPageLink().replace("../","")
             hashTag = ""
+        elif pageType.startswith("filter"):
+            chips = []
+            chipTexts = fullLink.split("||")
+            for chipText in chipTexts: # Multiple chips are separated by '||'
+                if chipText.endswith(".html"):
+                    try:
+                        chipText = SetupAutoComplete.SearchChips()[chipText]
+                    except KeyError:
+                        Alert.error("File",chipText,"is not associated with a search chip.")
+                if len(chipText.split("_")) >= 4:
+                    chips.append(Filter.QueryChip.FromEncodedUrl(chipText))
+                else:
+                    Alert.error(chipText,"is not a properly-formatted search chip (icon_name_flags_query).")
+
+            if len(chips) == len(chipTexts):
+                linkTo = Filter.SearchQuery(filters=chips).SearchPageLink().replace("../","")
+                linkTo = Utils.PosixJoin(pathToPages,linkTo)
+                if not pageType.endswith("x"):
+                    text = Html.Icon(chips[0].icon,iconClass = "small-icon") + text
+                return Html.Tag("a",{"href":linkTo})(text)
+            else:
+                Alert.error(repr(chipTexts),"contains one or more improperly constructed search chips.")
 
         if linkTo:
             path = Utils.PosixJoin(pathToPages if linkToPage else pathToHome,linkTo)
@@ -965,7 +991,10 @@ def LinkReferences() -> None:
         image - Link to images in pagesDir/images
         photo - Link to photos in pagesDir/images/photos
         topic - Link to the subtopic page corresponding to this tag
-        topicList - Link to the topic list page specified by this topic code"""
+        cluster - Link to the cluster page specified by this tag
+        search - Link to the search page with this query
+        filter - Link to the search page with the specified filter(s); filters are separated by ||.
+                Filters are specified either by a filename (tags/human.html) or an URL query chip (tag_Human__[Human])."""
 
     LinkSubpages()
     LinkKnownReferences()
@@ -974,21 +1003,6 @@ def LinkReferences() -> None:
     markdownChanges = ApplyToBodyText(MarkdownFormat)
     Alert.extra(f"{markdownChanges} items changed by markdown")
     ApplyToBodyText(RemoveHTMLPassthroughComments)
-
-def AccumulateReferences() -> None:
-    """Combine text references in annotations with their parent excerpt;
-    remove text references from fragments."""
-
-    for refKind in ("texts","books"):
-        for excerpt in gDatabase["excerpts"]:
-            accumulatedTexts = []
-            for item in Filter.AllItems(excerpt):
-                accumulatedTexts += item.get(refKind) or []
-                item.pop(refKind,None)
-            
-            if accumulatedTexts and ParseCSV.ExcerptFlag.FRAGMENT not in excerpt["flags"]:
-                excerpt[refKind] = accumulatedTexts
-
 
 def SmartQuotes(text: str) -> tuple[str,int]:
     newText = Utils.SmartQuotes(text)
@@ -1020,7 +1034,6 @@ def main() -> None:
     RenderExcerpts()
 
     LinkReferences()
-    AccumulateReferences()
 
     for key in ["tagRedacted","tagRemoved","summary","keyCaseTranslation"]:
         del gDatabase[key]

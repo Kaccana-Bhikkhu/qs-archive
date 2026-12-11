@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import os
 import re
+import json
 from enum import Enum
 import Utils, Alert, Link
 from typing import NamedTuple, Iterable
@@ -15,6 +16,7 @@ import itertools
 import BuildReferences
 import Render
 from fnmatch import fnmatchcase
+from functools import lru_cache
 
 class UrlStatus(Enum):
     FAIL = 0
@@ -91,10 +93,21 @@ def CheckFileCase(posixPath: str):
             print("disk:",r)
             return
 
+@lru_cache
+def RedirectedFiles() -> set[str]:
+    "Return the set of redirected files."
+
+    return {Utils.PosixAbs(Utils.PosixJoin(gOptions.pagesDir,filename)) for filename in gDatabase["redirect"]}
+
 def CheckUrl(linkTo:str,linkFrom: list[str],bookmarksToPage: list[str]) -> UrlInfo:
     """Check a URL if we haven't already done so."""
     if linkTo in gCheckedUrl:
         gCheckedUrl[linkTo].linkingPages += linkFrom
+        return gCheckedUrl[linkTo]
+
+    if not Utils.RemoteURL(linkTo) and Utils.PosixAbs(linkTo) in RedirectedFiles(): # Fail links to redirected pages
+        Alert.warning(linkTo,"has been redirected. Linked from",linkFrom)
+        gCheckedUrl[linkTo] = UrlInfo(status=UrlStatus.FAIL,linkingPages=linkFrom)
         return gCheckedUrl[linkTo]
     
     if BrowerOnlyUrl(linkTo):
@@ -182,6 +195,7 @@ class LinkType(StrEnum):
     BOOKS = "books"
     TEXTS = "texts"
     EVENTS = "events"
+    AUTOCOMPLETE = "autocomplete"
 
 def AddArguments(parser) -> None:
     "Add command-line arguments used by this module"
@@ -207,19 +221,25 @@ gOptions = None
 gDatabase:dict[str] = {} # These globals are overwritten by QSArchive.py, but we define them to keep Pylance happy
 
 def main() -> None:
-    allUrls:dict[str,list[str]] = {}
+    allUrls:dict[str,list[str]] = defaultdict(list)
+
+    def AddUrls(urls: dict[str,list[str]]) -> None:
+        "Add these urls to the urls we need to check."
+        for linkTo,linkedFrom in urls.items():
+            allUrls[linkTo].append(linkedFrom)
+
     if (LinkType.ABOUT in gOptions.linkCheck):
         Alert.info("Scanning about pages...")
         aboutUrls = [filename for filename in os.listdir(Utils.PosixJoin(gOptions.pagesDir,"about")) if filename.lower().endswith(".html")]
         aboutUrls = [Utils.PosixJoin(gOptions.pagesDir,"homepage.html")] + \
             [Utils.PosixJoin(gOptions.pagesDir,"about",filename) for filename in aboutUrls]
-        allUrls.update(LinksInPages(aboutUrls))
+        AddUrls(LinksInPages(aboutUrls))
 
     if (LinkType.DISPATCH in gOptions.linkCheck):
         Alert.info("Scanning dispatch pages...")
         dispatchUrls = [filename for filename in os.listdir(Utils.PosixJoin(gOptions.pagesDir,"dispatch")) if filename.lower().endswith(".html")]
         dispatchUrls = [Utils.PosixJoin(gOptions.pagesDir,"dispatch",filename) for filename in dispatchUrls]
-        allUrls.update(LinksInPages(dispatchUrls))
+        AddUrls(LinksInPages(dispatchUrls))
 
     if (LinkType.BOOKS in gOptions.linkCheck):
         Alert.info("Scanning extra book links...")
@@ -228,11 +248,11 @@ def main() -> None:
             if book["otherUrl"]:
                 bookUrls[book["otherUrl"]].append(book["abbreviation"])
         Alert.info("Found",len(bookUrls),"urls to check.")
-        allUrls.update(bookUrls)
+        AddUrls(bookUrls)
 
     if (LinkType.EVENTS in gOptions.linkCheck):
         Alert.info("Scanning event pages...")
-        allUrls.update(LinksInPages(GetEventLinks()))
+        AddUrls(LinksInPages(GetEventLinks()))
     
     if (LinkType.TEXTS in gOptions.linkCheck):
         textUrls:dict[str,list[str]] = {}
@@ -258,7 +278,7 @@ def main() -> None:
             if not links:
                 Alert.info(text,"has no SuttaCentral link.")
         Alert.info("Found",len(textUrls),"urls to check.")
-        allUrls.update(textUrls)
+        AddUrls(textUrls)
 
         textUrls.clear()
         Alert.info("Scanning suttacentral.express links from text pages...")
@@ -273,7 +293,16 @@ def main() -> None:
                 if match:
                     textUrls[match[1]] = [filepath]
         Alert.info("Found",len(textUrls),"urls to check.")
-        allUrls.update(textUrls)
+        AddUrls(textUrls)
+
+    if LinkType.AUTOCOMPLETE in gOptions.linkCheck:
+        Alert.info("Scanning autocomplete entries...")
+        with open(gOptions.autoCompleteDatabase, 'r', encoding='utf-8') as file:
+            autoCompleteDB = json.load(file)
+        autoCompleteDB = [entry for entry in autoCompleteDB if entry.get("link")]
+        AddUrls({Utils.PosixJoin(gOptions.pagesDir,entry["link"]):["AutoComplete: " + entry["short"]] for entry in autoCompleteDB})
+        Alert.info("Found",len(autoCompleteDB),"URLs to check.")
+
     
     Alert.info()
     Alert.info("Checking",len(allUrls),"total urls...")

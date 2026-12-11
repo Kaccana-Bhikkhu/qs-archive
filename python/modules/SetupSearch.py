@@ -6,13 +6,15 @@ from __future__ import annotations
 import os, json, re
 import Database, BuildReferences, Suttaplex
 import Utils, Alert, ParseCSV, Build, Filter, Mp3DirectCut
+import BuildReferences
 import Html2 as Html
 from typing import Iterable, Iterator, Callable
 import itertools
 from collections import Counter
 from datetime import timedelta
 from bisect import bisect_right
-from SetupFeatured import FeaturedExcerptFilter
+import SetupFeatured
+
 
 def Enclose(items: Iterable[str],encloseChars: str = "()") -> str:
     """Enclose the strings in items in the specified characters:
@@ -39,14 +41,14 @@ def RawBlobify(item: str) -> str:
     output = re.sub(r"!?\[([^]]*)\]\([^)]*\)",r"\1",output) # Extract text from Markdown hyperlinks
     output = output.replace("++","") # Remove ++ bold format markers
     output = re.sub(r"[|]"," ",output) # convert these characters to a space
-    output = re.sub(r"[][#()@_*^]","",output) # remove these characters
+    output = re.sub(r"[][#()@_*^=]","",output) # remove these characters
     output = re.sub(r"\s+"," ",output.strip()) # normalize whitespace
     return output
 
 gInputChars:set[str] = set()
 gOutputChars:set[str] = set()
 gNonSearchableTeacherRegex = None
-def Blobify(items: Iterable[str],alphanumericOnly = False) -> Iterator[str]:
+def Blobify(items: Iterable[str],slugify = False) -> Iterator[str]:
     """Convert strings to lowercase, remove diacritics, special characters, 
     remove html tags, ++ markers, and Markdown hyperlinks, and normalize whitespace.
     Also remove teacher names who haven't given search consent."""
@@ -74,8 +76,8 @@ def Blobify(items: Iterable[str],alphanumericOnly = False) -> Iterator[str]:
         gInputChars.update(item)
         blob = re.sub(gNonSearchableTeacherRegex,"",RawBlobify(item)) # Remove nonconsenting teachers
         blob = re.sub(r"\s+"," ",blob.strip()) # Normalize or remove whitespace
-        if alphanumericOnly:
-            blob = re.sub(r"\W","",blob.strip()) # Remove all non-alphanumeric characters
+        if slugify:
+            blob = Utils.slugify(blob) # Remove all non-alphanumeric characters
         gOutputChars.update(blob)
         if blob:
             yield blob
@@ -88,6 +90,18 @@ def AllNames(teachers:Iterable[str]) -> Iterator[str]:
         if teacherDB[t]["attributionName"] != teacherDB[t]["fullName"]:
             yield teacherDB[t]["attributionName"]
 
+def ReferenceBlobs(item: dict) -> list[str]:
+    "Returns a list of str containing the reference blobs for this item."
+
+    bits = []
+    for key,refClass in (("texts",BuildReferences.TextReference),
+                              ("books",BuildReferences.BookReference)):
+        if key not in item:
+            continue
+        refs = [refClass.FromString(ref) for ref in item[key]]
+        bits.append(Enclose((r.Blob() for r in refs),refs[0].BlobJoinChar()))
+    return bits
+             
 DURATION_BOUNDARIES = tuple(timedelta(minutes = n) for n in (1,2,5,10))
 DURATION_NAMES = ("veryshort","short","medium","long","verylong")
 
@@ -117,9 +131,10 @@ def ExcerptBlobs(excerpt: dict) -> list[str]:
             "//",
             Enclose(Blobify(aTags),"[]"),
             "|",
-            Enclose(Blobify(kindList,alphanumericOnly=True),"#"),
-            Enclose(Blobify([gDatabase["kind"][item["kind"]]["category"]],alphanumericOnly=True),"&")
+            Enclose(Blobify(kindList,slugify=True),"#"),
+            Enclose(Blobify([gDatabase["kind"][item["kind"]]["category"]],slugify=True),"&")
         ]
+        bits.extend(ReferenceBlobs(item))   
         if item is excerpt:
             bits.append(Enclose(Blobify(Database.ExcerptNumberCode(excerpt).split("_")),"@"))
         
@@ -135,7 +150,7 @@ def OptimizedExcerpts() -> list[dict]:
     formatter = Build.Formatter()
     formatter.SetHeaderlessFormat()
     formatter.excerptNumbers = True
-    featuredFilter = FeaturedExcerptFilter()
+    featuredFilter = SetupFeatured.HomepageExcerptFilter()
     for fragmentGroup in Database.GroupFragments(gDatabase["excerpts"]):
         x = fragmentGroup[0]
         xDict = {"session": Database.ItemCode(event=x["event"],session=x["sessionNumber"]),
@@ -180,7 +195,7 @@ def KeyTopicBlobs() -> Iterator[dict]:
                 Enclose(Blobify([topic["topic"]]),"^"),
                 Enclose(Blobify([topic["pali"]]),"<>")
                 ])],
-            "html": Build.HtmlIcon("Key.png") + " " + Build.HtmlKeyTopicLink(topic["code"],count=True)
+            "html": Html.Icon("Key.png") + " " + Build.HtmlKeyTopicLink(topic["code"],count=True)
         }
 
 def SubtopicBlob(subtopic:str) -> str:
@@ -210,12 +225,12 @@ def SubtopicBlobs() -> Iterator[dict]:
                 blob += Enclose([RawBlobify(s["displayAs"])],"^")
             yield {
                 "blobs": [blob],
-                "html": Build.HtmlIcon("tag") + " " + Build.TagDescription(gDatabase["tag"][s["tag"]],listAs=s["displayAs"])
+                "html": Html.Icon("tag") + " " + Build.TagDescription(gDatabase["tag"][s["tag"]],listAs=s["displayAs"])
             }
             continue
 
         htmlParts = [
-            Build.HtmlIcon("Cluster.png"),
+            Html.Icon("Cluster.png"),
             Build.HtmlSubtopicLink(subtopic),
             f"({s['excerptCount']})"
         ]
@@ -249,7 +264,7 @@ def TagBlob(tagName:str) -> str:
 def TagBlobEntry(tagName:str) -> dict:
     return {
         "blobs": [TagBlob(tagName)],
-        "html": Build.HtmlIcon("tag") + " " + Build.TagDescription(gDatabase["tag"][tagName],fullTag=True)
+        "html": Html.Icon("tag") + " " + Build.TagDescription(gDatabase["tag"][tagName],fullTag=True)
     }
 
 def TagBlobs() -> Iterator[dict]:
@@ -274,7 +289,7 @@ def TeacherBlobs() -> Iterator[dict]:
     for name,teacher in alphabetizedTeachers:
         yield {
             "blobs": [Enclose(Blobify(AllNames([teacher["teacher"]])),"{}")],
-            "html": Build.HtmlIcon("user") + " " + re.sub("(^<p>|</p>$)","",Build.TeacherDescription(teacher,name)).strip()
+            "html": Html.Icon("user") + " " + re.sub("(^<p>|</p>$)","",Build.TeacherDescription(teacher,name)).strip()
                 # Remove the paragraph markers added by TeacherDescription
         }
 
@@ -291,10 +306,11 @@ def EventBlob(event: dict[str],eventSection: dict[str],listedTeachers: list[str]
         Enclose(Blobify(AllNames(listedTeachers)),"{}"),
         Enclose(Blobify((eventSection or event)["tags"]),"[]"),
         "|",
-        Enclose(Blobify(event["series"],alphanumericOnly=True),"#"),
-        Enclose(Blobify([event["venue"]],alphanumericOnly=True),"&"),
+        Enclose(Blobify(event["series"],slugify=True),"#"),
+        Enclose(Blobify([event["venue"]],slugify=True),"&"),
         Enclose(Blobify((eventSection or event)["code"].split("_")),"@")
     ]
+    bits[-1:-1] = ReferenceBlobs(event) # Insert just before the last entry
     return "".join(bits)
 
 def EventBlobs() -> Iterator[dict]:
@@ -322,9 +338,9 @@ def EventBlobs() -> Iterator[dict]:
         if eventSection:
             dateRange = f"Sessions {firstSession} – {eventSection['lastSession']}"
             titleLink = Html.Tag("a",{"href":Database.EventLink(eventCode,firstSession)})(f"{dateRange}: {eventSection['title']}")
-            lines = [f"{Build.HtmlIcon("calendar")} {event['title']}, {titleLink} {tagString}"]
+            lines = [f"{Html.Icon("calendar")} {event['title']}, {titleLink} {tagString}"]
         else:
-            lines = [f"{Build.HtmlIcon("calendar")} {Database.ItemCitation(event)}{': ' + event['subtitle'] if event['subtitle'] else ''} {tagString}"]
+            lines = [f"{Html.Icon("calendar")} {Database.ItemCitation(event)}{': ' + event['subtitle'] if event['subtitle'] else ''} {tagString}"]
         lines.append(Build.ItemList(([gDatabase["teacher"][t]["attributionName"] for t in listedTeachers]),lastJoinStr = " and "))
 
         yield {
@@ -356,7 +372,7 @@ def SessionBlobs() -> Iterator[dict]:
         title = Html.Tag("a",{"href":Database.EventLink(session["event"],session["sessionNumber"])})(title)
 
         lines = [
-            Build.HtmlIcon("Cushion-black.png") + f" {title}{teacherList} {tagString}",
+            Html.Icon("Cushion-black.png") + f" {title}{teacherList} {tagString}",
         ]
 
         yield {
@@ -399,8 +415,8 @@ def TextBlobs() -> Iterator[dict]:
         suffix += f" ({linkInfo['count']})"
         htmlLink = Html.Tag("a",{"href":"../" + linkInfo["link"]})(linkedPart) + suffix
         yield {
-            "blobs": [Enclose(Blobify(textSearches),"^")],
-            "html": Build.HtmlIcon("DhammaWheel.png") + " " + htmlLink
+            "blobs": [Enclose(Blobify(textSearches),"^") + Enclose(Blobify((reference.SearchQuery(),)),"$")],
+            "html": Html.Icon("DhammaWheel.png") + " " + htmlLink
         }
 
 def BookBlobs() -> Iterator[dict]:
@@ -429,8 +445,9 @@ def BookBlobs() -> Iterator[dict]:
         htmlLink = Html.Tag("a",{"href":"../" + linkInfo["link"]})(linkedPart) + suffix
         yield {
             "blobs": [Enclose(Blobify(textSearches),"^") + 
-                      Enclose(Blobify(AllNames(book["author"])),"{}")],
-            "html": Build.HtmlIcon("book-open") + " " + htmlLink
+                      Enclose(Blobify(AllNames(book["author"])),"{}") +
+                      Enclose(Blobify((reference.Blob(),)),"%")],
+            "html": Html.Icon("book-open") + " " + htmlLink
         }
 
 def AuthorBlobs() -> Iterator[dict]:
@@ -450,7 +467,7 @@ def AuthorBlobs() -> Iterator[dict]:
         htmlLink = Html.Tag("a",{"href":BuildReferences.ReferenceLink("author",author)})(name)
         yield {
             "blobs": [Enclose(Blobify(AllNames([author])),"{}")],
-            "html": Build.HtmlIcon("user") + " " + htmlLink + f" ({bookCount[author]})"
+            "html": Html.Icon("user") + " " + htmlLink + f" ({bookCount[author]})"
         }
 
 def AddSearch(searchList: dict[str,dict],code: str,name: str,blobsAndHtml: Iterator[dict]) -> None:
@@ -492,10 +509,12 @@ def AddArguments(parser) -> None:
 
 def ParseArguments() -> None:
     pass
-    
 
 def Initialize() -> None:
-    pass
+    Html.gIconCacheFile = Utils.PosixJoin(gOptions.pagesDir,"assets","IconCache.json")
+
+def CleanUp() -> None:
+    Html.WriteIconCache()
 
 gOptions = None
 gDatabase:dict[str] = {} # These globals are overwritten by QSArchive.py, but we define them to keep Pylance happy
@@ -516,6 +535,8 @@ def main() -> None:
     AddSearch(optimizedDB["searches"],"x","excerpt",OptimizedExcerpts())
     optimizedDB["searches"]["x"]["sessionHeader"] = SessionHeader()
     optimizedDB["searches"]["x"]["commonWordBlob"] = CommonWordBlob()
+
+    optimizedDB["icons"] = Html.IconCache()
 
     if gOptions.debug:        
         Alert.debug("Removed these chars:","".join(sorted(gInputChars - gOutputChars)))

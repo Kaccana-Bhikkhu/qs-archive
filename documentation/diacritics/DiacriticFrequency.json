@@ -1,6 +1,6 @@
 {
   "12": {
-    "12": 102,
+    "12": 115,
     "½": 1
   },
   "abbhuta": {
@@ -28,7 +28,7 @@
     "adhiṭṭhāna": 2
   },
   "adhitthanas": {
-    "adhiṭṭhānas": 2
+    "adhiṭṭhānas": 3
   },
   "adinava": {
     "ādīnava": 2
@@ -41,9 +41,6 @@
   },
   "adittapariyaya": {
     "ādittapariyāya": 5
-  },
-  "aditthanas": {
-    "āditthanas": 1
   },
   "adukkhamasukha": {
     "adukkhamasukhā": 2
@@ -95,7 +92,7 @@
     "ambapāli": 1
   },
   "an": {
-    "an": 813,
+    "an": 858,
     "añ": 6
   },
   "anagami": {
@@ -128,7 +125,7 @@
     "ānāpānasaṃyutta": 1
   },
   "anapanasati": {
-    "ānāpānasati": 69
+    "ānāpānasati": 71
   },
   "anathapindika": {
     "anāthapiṇḍika": 2
@@ -149,11 +146,11 @@
     "aṅguttara": 1
   },
   "anicca": {
-    "anicca": 14,
+    "anicca": 15,
     "aniccā": 2
   },
   "anidassanam": {
-    "anidassanaṃ": 1
+    "anidassanaṃ": 2
   },
   "anjali": {
     "añjali": 4
@@ -172,6 +169,9 @@
   },
   "anuradha": {
     "anurādha": 1
+  },
+  "anuruddhasamyutta": {
+    "anuruddhasaṃyutta": 1
   },
   "apannaka": {
     "apaṇṇaka": 7
@@ -218,8 +218,11 @@
   "asankhata": {
     "asaṅkhata": 2
   },
+  "asankhatasamyutta": {
+    "asaṅkhatasaṃyutta": 1
+  },
   "asava": {
-    "āsava": 4
+    "āsava": 5
   },
   "asavas": {
     "āsavas": 3
@@ -248,6 +251,9 @@
   },
   "attangika": {
     "aṭṭaṅgika": 2
+  },
+  "attavada": {
+    "attavāda": 2
   },
   "attavadupadana": {
     "attavādupādāna": 4
@@ -286,7 +292,7 @@
     "bhavadiṭṭhi": 2
   },
   "bhavana": {
-    "bhāvanā": 13
+    "bhāvanā": 15
   },
   "bhavanga": {
     "bhavaṅga": 1
@@ -317,13 +323,18 @@
     "bimbisāra": 4
   },
   "bodhipakkhiya": {
-    "bodhipakkhiyā": 1
+    "bodhipakkhiyā": 1,
+    "bodhipakkhiya": 1
   },
   "bodhipakkhiyadhamma": {
     "bodhipakkhiyādhammā": 2
   },
+  "bojjangasamyutta": {
+    "bojjaṅgasaṃyutta": 20
+  },
   "bojjhanga": {
-    "bojjhaṅgā": 2
+    "bojjhaṅgā": 2,
+    "bojjhaṅga": 1
   },
   "bojjhangasamyutta": {
     "bojjhaṅgasaṃyutta": 4
@@ -352,7 +363,7 @@
     "brahmavihāras": 12
   },
   "buddhadasa": {
-    "buddhadāsa": 42
+    "buddhadāsa": 45
   },
   "buddham": {
     "buddhaṃ": 1
@@ -447,12 +458,18 @@
   "culatanhasankhaya": {
     "cūḷataṇhāsaṅkhaya": 1
   },
+  "culavagga": {
+    "cūḷavagga": 1
+  },
   "culavedalla": {
     "cūḷavedalla": 8
   },
+  "dakkhinavibhanga": {
+    "dakkhiṇāvibhaṅga": 1
+  },
   "dana": {
-    "dāna": 4,
-    "dana": 1
+    "dāna": 7,
+    "dana": 2
   },
   "devata": {
     "devatā": 1
@@ -465,7 +482,7 @@
   },
   "dhamma": {
     "dhammā": 17,
-    "dhamma": 420
+    "dhamma": 430
   },
   "dhammabhinando": {
     "dhammābhinando": 1
@@ -511,7 +528,7 @@
     "din": 3
   },
   "ditthi": {
-    "diṭṭhi": 8,
+    "diṭṭhi": 10,
     "diṭṭhī": 2
   },
   "dogen": {
@@ -521,7 +538,7 @@
     "doṇa": 1
   },
   "dukkha": {
-    "dukkha": 101,
+    "dukkha": 103,
     "dukkhā": 1
   },
   "dukkham": {
@@ -570,7 +587,7 @@
     "gilāna": 2
   },
   "girimananda": {
-    "girimānanda": 17
+    "girimānanda": 19
   },
   "gita": {
     "gīta": 2,
@@ -641,10 +658,10 @@
     "jāti": 2
   },
   "jhana": {
-    "jhāna": 93
+    "jhāna": 100
   },
   "jhanas": {
-    "jhānas": 15
+    "jhānas": 17
   },
   "jhanic": {
     "jhānic": 3
@@ -665,13 +682,13 @@
     "jīvitaṃ": 1
   },
   "jotipalo": {
-    "jotipālo": 28
+    "jotipālo": 30
   },
   "kabalinkara": {
     "kabaliṅkāra": 1
   },
   "kaccana": {
-    "kaccāna": 24
+    "kaccāna": 25
   },
   "kaccanagotta": {
     "kaccānagotta": 1
@@ -727,13 +744,16 @@
     "karuna": 2
   },
   "karunadhammo": {
-    "karuṇadhammo": 101
+    "karuṇadhammo": 105
   },
   "karuniko": {
     "karuṇiko": 4
   },
   "kasina": {
-    "kasiṇa": 9
+    "kasiṇa": 10
+  },
+  "kasinas": {
+    "kasiṇas": 1
   },
   "katannu": {
     "kataññu": 4
@@ -773,7 +793,7 @@
     "khantipālo": 3
   },
   "khippapanno": {
-    "khippapañño": 5
+    "khippapañño": 7
   },
   "kiriya": {
     "kiriyā": 1
@@ -802,6 +822,9 @@
   "kundalakesi": {
     "kuṇḍalakesī": 1
   },
+  "kundaliya": {
+    "kuṇḍaliya": 1
+  },
   "kusala": {
     "kusalā": 2,
     "kusala": 1
@@ -825,8 +848,8 @@
     "lokadhammā": 2
   },
   "m": {
-    "m": 208,
-    "ṃ": 1
+    "m": 212,
+    "ṃ": 2
   },
   "ma": {
     "ma": 3,
@@ -845,7 +868,7 @@
     "māgha": 3
   },
   "maha": {
-    "mahā": 100
+    "mahā": 101
   },
   "mahadukkhakkhandha": {
     "mahādukkhakkhandha": 1
@@ -868,8 +891,11 @@
   "mahamalunkya": {
     "mahāmālunkya": 1
   },
+  "mahamoggallana": {
+    "mahāmoggallāna": 1
+  },
   "mahanama": {
-    "mahānāma": 5
+    "mahānāma": 6
   },
   "mahanidana": {
     "mahānidāna": 1
@@ -893,19 +919,19 @@
     "mahāsaccaka": 1
   },
   "mahasatipatthana": {
-    "mahāsatipaṭṭhāna": 1
+    "mahāsatipaṭṭhāna": 2
   },
   "mahasayana": {
     "mahāsayanā": 2
   },
   "mahavagga": {
-    "mahāvagga": 38
+    "mahāvagga": 40
   },
   "mahavedalla": {
     "mahāvedalla": 2
   },
   "mahayana": {
-    "mahāyāna": 9
+    "mahāyāna": 10
   },
   "majjhima": {
     "majjhimā": 2,
@@ -918,13 +944,13 @@
     "māluṅkyaputta": 1
   },
   "mana": {
-    "māna": 4
+    "māna": 5
   },
   "manasikara": {
-    "manasikāra": 12
+    "manasikāra": 13
   },
   "mangala": {
-    "maṅgala": 12
+    "maṅgala": 13
   },
   "mangalam": {
     "maṅgalaṃ": 2
@@ -1010,7 +1036,7 @@
     "nakulamātā": 1
   },
   "nakulapita": {
-    "nakulapitā": 2
+    "nakulapitā": 3
   },
   "nalam": {
     "nālaṃ": 2
@@ -1029,7 +1055,7 @@
     "ñāṇadhammo": 10
   },
   "nanamoli": {
-    "ñāṇamoli": 42
+    "ñāṇamoli": 44
   },
   "nanananda": {
     "ñāṇananda": 10
@@ -1041,13 +1067,13 @@
     "ñāṇasirī": 3
   },
   "nanatiloka": {
-    "ñāṇatiloka": 12
+    "ñāṇatiloka": 13
   },
   "nanatusita": {
     "ñāṇatusita": 4
   },
   "naniko": {
-    "ñāṇiko": 66
+    "ñāṇiko": 68
   },
   "natha": {
     "nātha": 1
@@ -1059,13 +1085,16 @@
     "nestlé": 1
   },
   "nibbana": {
-    "nibbāna": 97
+    "nibbāna": 100
   },
   "nibbanam": {
     "nibbānaṃ": 2
   },
   "nibbida": {
     "nibbidā": 2
+  },
+  "nidana": {
+    "nidāna": 1
   },
   "nikaya": {
     "nikāya": 8
@@ -1100,8 +1129,11 @@
   "pacittiya": {
     "pācittiya": 8
   },
+  "padhana": {
+    "padhāna": 1
+  },
   "pali": {
-    "pāli": 115
+    "pāli": 117
   },
   "pamada": {
     "pamāda": 2
@@ -1131,10 +1163,10 @@
     "paṇītaṃ": 1
   },
   "panna": {
-    "paññā": 11
+    "paññā": 12
   },
   "pannananda": {
-    "paññānanda": 7
+    "paññānanda": 8
   },
   "pannapatipo": {
     "paññapatipo": 3
@@ -1143,13 +1175,13 @@
     "paññāpessatīti": 1
   },
   "pannavaddho": {
-    "paññāvaḍḍho": 37
+    "paññāvaḍḍho": 39
   },
   "pannayati": {
     "paññāyati": 1
   },
   "papanca": {
-    "papañca": 10
+    "papañca": 11
   },
   "papancadhammas": {
     "papañcadhammas": 1
@@ -1161,11 +1193,11 @@
     "paramaṃ": 1
   },
   "paramasa": {
-    "parāmāsa": 2
+    "parāmāsa": 3
   },
   "parami": {
-    "pāramī": 5,
-    "pārami": 2
+    "pāramī": 7,
+    "pārami": 8
   },
   "paramis": {
     "pāramīs": 4
@@ -1302,7 +1334,7 @@
     "sabbaṃ": 1
   },
   "sabbasava": {
-    "sabbāsava": 3
+    "sabbāsava": 4
   },
   "saccam": {
     "saccaṃ": 1
@@ -1323,7 +1355,7 @@
     "sakkapañha": 1
   },
   "sakkaya": {
-    "sakkāya": 5
+    "sakkāya": 7
   },
   "sakkayaditthi": {
     "sakkāyadiṭṭhi": 7
@@ -1339,7 +1371,7 @@
     "saḷāyatanasaṃyutta": 28
   },
   "samadhi": {
-    "samādhi": 83
+    "samādhi": 88
   },
   "samadhibhavana": {
     "samādhibhāvanā": 1
@@ -1356,6 +1388,9 @@
   "samana": {
     "samaṇa": 14,
     "sāmaṇa": 1
+  },
+  "samanamandika": {
+    "samaṇamaṇḍika": 1
   },
   "samanas": {
     "samaṇas": 2
@@ -1376,13 +1411,13 @@
     "sāmisa": 1
   },
   "samma": {
-    "sammā": 20
+    "sammā": 23
   },
   "sammaditthi": {
     "sammādiṭṭhi": 2
   },
   "sampajanna": {
-    "sampajañña": 19
+    "sampajañña": 20
   },
   "samphappalapa": {
     "samphappalāpa": 2
@@ -1401,7 +1436,7 @@
     "saṃyojanā": 2
   },
   "samyutta": {
-    "saṃyutta": 1
+    "saṃyutta": 2
   },
   "sanga": {
     "saṅga": 1
@@ -1413,7 +1448,7 @@
     "saṅgārava": 1
   },
   "sangha": {
-    "saṅgha": 124
+    "saṅgha": 126
   },
   "sanghadisesa": {
     "saṅghādisesa": 5
@@ -1437,7 +1472,7 @@
     "sangīti": 1
   },
   "sankappa": {
-    "saṅkappa": 2
+    "saṅkappa": 5
   },
   "sankara": {
     "saṅkāra": 1
@@ -1477,7 +1512,7 @@
     "sārāṇīyā": 3
   },
   "sariputta": {
-    "sāriputta": 32
+    "sāriputta": 33
   },
   "sarira": {
     "sarīra": 2
@@ -1486,17 +1521,20 @@
     "sāsana": 3
   },
   "satipanna": {
-    "satipañña": 2
+    "satipañña": 3
   },
   "satipatthana": {
-    "satipaṭṭhāna": 40,
+    "satipaṭṭhāna": 42,
     "satipatthana": 1
   },
+  "satipatthanas": {
+    "satipaṭṭhānas": 1
+  },
   "satipatthanasamyutta": {
-    "satipaṭṭhānasaṃyutta": 2
+    "satipaṭṭhānasaṃyutta": 4
   },
   "satipatthanasutta": {
-    "satipaṭṭhānasutta": 2
+    "satipaṭṭhānasutta": 4
   },
   "savatthi": {
     "sāvatthī": 1
@@ -1528,6 +1566,9 @@
   "sila": {
     "sīla": 27
   },
+  "silabatta": {
+    "sīlabatta": 1
+  },
   "silabbata": {
     "sīlabbata": 2
   },
@@ -1551,7 +1592,7 @@
     "siṅgālasutta": 2
   },
   "siripanno": {
-    "siripañño": 5
+    "siripañño": 4
   },
   "sivaka": {
     "sīvaka": 2
@@ -1564,7 +1605,7 @@
     "sopāka": 1
   },
   "sotapanna": {
-    "sotāpanna": 26
+    "sotāpanna": 32
   },
   "sotapattimagga": {
     "sotāpattimagga": 4
@@ -1607,10 +1648,13 @@
     "sundarā": 14
   },
   "sunnata": {
-    "suññatā": 5
+    "suññatā": 6
   },
   "supina": {
     "supinā": 2
+  },
+  "suppavasa": {
+    "suppavāsā": 1
   },
   "surameraya": {
     "surāmeraya": 2
@@ -1630,7 +1674,7 @@
     "taṃ": 1
   },
   "tanha": {
-    "taṇhā": 16
+    "taṇhā": 17
   },
   "tathagata": {
     "tathāgata": 6
@@ -1654,7 +1698,7 @@
     "ṭhānissarā": 16
   },
   "thanissaro": {
-    "ṭhānissaro": 81
+    "ṭhānissaro": 87
   },
   "theravada": {
     "theravāda": 28
@@ -1707,7 +1751,7 @@
     "udāna": 1
   },
   "udayi": {
-    "udāyī": 1
+    "udāyī": 4
   },
   "ukkacela": {
     "ukkacelā": 1
@@ -1732,13 +1776,13 @@
   },
   "upasika": {
     "upāsikā": 26,
-    "upāsika": 48
+    "upāsika": 49
   },
   "upasiva": {
     "upasīva": 2
   },
   "upavana": {
-    "upavāṇa": 1
+    "upavāṇa": 2
   },
   "upekkha": {
     "upekkhā": 8
@@ -1792,6 +1836,9 @@
   "vedana": {
     "vedanā": 26
   },
+  "vedanasamyutta": {
+    "vedanāsaṃyutta": 1
+  },
   "veramani": {
     "veramaṇī": 2
   },
@@ -1805,7 +1852,7 @@
     "vibhavataṇhā": 3
   },
   "vicara": {
-    "vicāra": 11
+    "vicāra": 12
   },
   "vidudabha": {
     "viḍūḍabha": 1
@@ -1826,19 +1873,19 @@
     "vīmaṃsaka": 1
   },
   "vinnana": {
-    "viññāṇa": 15
+    "viññāṇa": 16
   },
   "vinnanadhatu": {
     "viññaṇadhatu": 1
   },
   "vinnanam": {
-    "viññāṇaṃ": 3
+    "viññāṇaṃ": 4
   },
   "vipaka": {
     "vipāka": 1
   },
   "vipassana": {
-    "vipassanā": 32,
+    "vipassanā": 33,
     "vipassana": 3
   },
   "vipassananana": {
@@ -1857,10 +1904,10 @@
     "virāga": 2
   },
   "viriyavada": {
-    "vīriyavāda": 2
+    "vīriyavāda": 4
   },
   "visakha": {
-    "visākhā": 3,
+    "visākhā": 4,
     "visākha": 2
   },
   "visamyutta": {

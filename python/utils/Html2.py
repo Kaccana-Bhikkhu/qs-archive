@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from typing import NamedTuple, TypeVar, Union, Type, Literal
+from functools import lru_cache
 import pyratemp
 from airium import Airium
 import itertools
@@ -10,6 +11,7 @@ from pathlib import Path
 from collections.abc import Iterator, Generator, Iterable, Callable
 from typing import List
 import copy
+import json
 import Utils
 import re
 from contextlib import contextmanager
@@ -56,6 +58,16 @@ class Wrapper(NamedTuple):
 
     __call__ = Wrap
 
+def Quote(text: str) -> str:
+    "Use single or double quotes depending on the content of text"
+    if '"' in text:
+        if "'" in text:
+            raise ValueError("Cannot quote strings containing both kinds of quotes")
+        return f"'{text}'"
+    else:
+        return f'"{text}"'
+
+
 def Tag(*tagData: str|dict) -> Wrapper:
     "Return a wrapper corresponding to a series of html tags."
     if not tagData:
@@ -64,7 +76,7 @@ def Tag(*tagData: str|dict) -> Wrapper:
     if len(tagData) == 1 or type(tagData[1]) == str:
         return Wrapper(f"<{tag}>",f"</{tag}>")(Tag(*tagData[1:]))
     else:
-        attributes = " ".join(f'{attr}="{value}"' for attr,value in tagData[1].items())
+        attributes = " ".join(f'{attr}={Quote(value)}' for attr,value in tagData[1].items())
         return Wrapper(f"<{tag} {attributes}>",f"</{tag}>")(Tag(*tagData[2:]))
 
 
@@ -253,6 +265,13 @@ For each page associated with the menu it then yields one of the following:
     PageDesc: The description of the page after the menu, which will be merged with the base page and menu.
 """
 
+@lru_cache(maxsize=None)
+def CachedTemplate(templateFile: str) -> pyratemp.Template:
+    with open(templateFile,encoding='utf-8') as file:
+        temp = file.read()
+
+    return pyratemp.Template(temp)
+
 class PageDesc(Renderable):
     """A PageDesc object is used to gradually build a complete description of the content of a page.
     When complete, the object will be passed to a pyratemp template to generate a page and write it to disk."""
@@ -374,10 +393,7 @@ class PageDesc(Renderable):
 
     def RenderWithTemplate(self,templateFile: str) -> str:
         """Render the page by passing it to a pyratemp template."""
-        with open(templateFile,encoding='utf-8') as file:
-            temp = file.read()
-
-        pageHtml = pyratemp.Template(temp)(page = self,RemoveHtml = Utils.RemoveHtmlTags)
+        pageHtml = CachedTemplate(templateFile)(page = self,RemoveHtml = Utils.RemoveHtmlTags)
         
         directoryDepth = len(Path(self.info.file).parents) - 1
         # All relative file paths in the template, menus, and sections are written as if the page is at directory depth 1.
@@ -664,4 +680,64 @@ def BoldfaceMatches(html: str,searchRegex: str) -> str:
             return re.sub(searchRegex,r"<b>\g<0></b>",text,flags=re.IGNORECASE)
 
     return re.sub(r"<b>[^>]*</b>|<[^>]*>|[^<>]*",BoldText,html)
+
+# A global, disk-backed icon cache
+gIconCache:dict[str,str] = {}
+gIconCacheFile = ""
+
+def IconCache(fromDiskOnly:bool = False) -> dict[str,str]:
+    """Return the current icon cache merged with the icon cache on disk."""
+    global gIconCache
+    try:
+        jsonData = Utils.ReadFile(gIconCacheFile)
+        diskCache = json.loads(jsonData)
+    except Exception as err:
+        print(err,"when reading",gIconCacheFile,". Ignoring any icons cached to disk.")
+        diskCache = {}
+    
+    if fromDiskOnly:
+        return diskCache
+    else:
+        gIconCache = diskCache | gIconCache
+        return gIconCache
+    
+
+def WriteIconCache(overwrite:bool = False) -> None:
+    """Write the icon cache to disk."""
+    if not gIconCacheFile:
+        return
+
+    global gIconCache
+    if not overwrite:
+        oldCache = IconCache(fromDiskOnly=True)
+        updatedCache = oldCache | gIconCache
+        if updatedCache == oldCache:
+            print("No change to the icon cache. It still has",len(oldCache),"icons.")
+            return
+        else:
+            gIconCache = updatedCache
+            print("Icon cache changed. Old:",len(oldCache),"icons. New:",len(gIconCache),"icons.")
+            with open(gIconCacheFile, 'w', encoding='utf-8') as file:
+                json.dump(gIconCache, file, ensure_ascii=False, indent=2)
+
+
+def Icon(iconName:str,iconClass:str = "",directoryDepth:int = 1) -> str:
+    """Return html code for an icon. Add function results to gIconCache.
+    These icon names can then take the place of html code in (potentially unsafe) URLs"""
+    if not iconName:
+        return ""
+    if "<" in iconName: # Return raw html unchanged, but do not cache the results
+        return iconName
+    elif iconName.lower().split(".")[-1] in ("png","svg","jpg","jpeg"):
+        gIconCache[iconName] =  f'''<img src="images/icons/{iconName}">''' # Do not cache the icon class
+        return f'''<img src="{'../'*directoryDepth}images/icons/{iconName}"{f' class="{iconClass}"' if iconClass else ""}>'''
+    elif iconName.startswith("fa-"):
+        gIconCache[iconName] = f'<i class="fa {iconName}"></i>'
+        return gIconCache[iconName]
+    else:
+        attributes = {"data-lucide":iconName}
+        gIconCache[iconName] = Tag("i",attributes)("")
+        if iconClass:
+            attributes["class"] = iconClass
+        return Tag("i",attributes)("")
     

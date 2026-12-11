@@ -7,10 +7,14 @@ from collections import ChainMap
 from dataclasses import dataclass
 from typing import Any, Tuple, NamedTuple
 from datetime import timedelta
+from enum import Enum
+from functools import lru_cache
 import copy
 import re, itertools
 import urllib.parse
-import Utils, ParseCSV, Mp3DirectCut
+import Utils, ParseCSV, Mp3DirectCut, Database
+import SetupSearch
+import BuildReferences
 
 gDatabase:dict[str] = {} # This will be overwritten by the main program
 
@@ -57,6 +61,23 @@ def AllSingularItems(excerpt: dict) -> Iterator[dict]:
     else:
         yield excerpt
 
+class QueryType(Enum):
+    READABLE = 1
+    OPTIMIZED = 2
+    REGEXP = 3
+    OPTIMIZED_REGEXP = 4
+
+def CombinedQuery(queries: list[str],operator: str = "|",negate: bool = False):
+    "Combine search queries using operator."
+    negOp = "!" if negate else ""
+    if len(queries) == 1:
+        return negOp + queries[0]
+    else:
+        return f"{negOp}{operator}({' '.join(queries)})"
+
+def IsRegexp(q: QueryType) -> bool:
+    return q.value >= QueryType.REGEXP.value
+    
 class Filter:
     """A filter for excerpts and other dicts.
     Subclasses provide the necessary details."""
@@ -117,8 +138,10 @@ class Filter:
         else:
             return excerpt
 
-
-"Returns whether the dict matches our filter function."
+    def Query(self,kind: QueryType = QueryType.READABLE) -> str:
+        """Return a search query equivalent to this filter.
+        kind indicates what form the query will take."""
+        raise NotImplementedError(f"Filter.Query is not defined for {type(self)}")
 
 PassAll = Filter()
 PassNone = Filter().Not()
@@ -138,6 +161,14 @@ class Tag(Filter):
         
         return self.negate
 
+    def Query(self,kind: QueryType = QueryType.READABLE) -> str:
+        if IsRegexp(kind):
+            mergedTags = "|".join(sorted(SetupSearch.RawBlobify(t) for t in self.passTags))
+            return r"\[(" + mergedTags + r")\]"
+        else:
+            tagStrs = list(map(lambda t:f"[{t}]",sorted(self.passTags)))
+            return CombinedQuery(tagStrs,negate=self.negate)    
+
 class FTag(Tag):
     "A filter that passes excerpts containing particular featured tags."
 
@@ -147,6 +178,12 @@ class FTag(Tag):
                 return not self.negate
         
         return self.negate
+
+    def Query(self,kind: QueryType = QueryType.READABLE) -> str:
+        if self.passTags is All:
+            return "+"
+        else:
+            return super().Query().replace("]","]+")
 
 class HomepageOnlyTag(Tag):
     "A filter that passes excerpts that should be displayed on the homepage despite not being featured."
@@ -188,6 +225,11 @@ class QTag(Tag):
 
         return self.negate
     
+    def Query(self, kind: QueryType = QueryType.READABLE) -> str:
+        tagStrs = list(map(lambda t:f"[{t}]//",sorted(self.passTags)))
+        return CombinedQuery(tagStrs,negate=self.negate)    
+    
+    
 class MaxFTagOrder(Filter):
     """A class that passes featured excerpts having fTagOrder less than a specified value."""
 
@@ -203,6 +245,12 @@ class MaxFTagOrder(Filter):
             return self.negate
         else:
             return not self.negate
+
+@lru_cache(maxsize=None)
+def IndirectSpeechQuery(queryType: QueryType = QueryType.READABLE) -> str:
+    "Return a query that matches indirect speech kinds."
+    indirectSpeech = Kind(k for k in gDatabase["kind"] if gDatabase["kind"][k]["indirectSpeech"])
+    return indirectSpeech.Query(queryType)
 class Teacher(Filter):
     "A filter that passes items containing particular teacher(s)."
 
@@ -219,7 +267,7 @@ class Teacher(Filter):
             for t in i.get("teachers",()):
                 if t in self.passTeachers:
                     if "kind" in i:
-                        if gDatabase["kind"][i["kind"]]["indirectSpeech"] or self.quotesOthers:
+                        if self.quotesOthers or not gDatabase["kind"][i["kind"]]["indirectSpeech"]:
                             return not self.negate
                     else:
                         return not self.negate
@@ -229,6 +277,26 @@ class Teacher(Filter):
                     return not self.negate
                 
         return self.negate
+
+    def Query(self, kind: QueryType = QueryType.READABLE) -> str:
+        if len(self.passTeachers) > 1:
+            raise NotImplementedError("Filter.Teacher.Query() currently supports only one teacher.")
+        teacher = gDatabase["teacher"][next(iter(self.passTeachers))]["attributionName"]
+        
+        directPart = "{" + teacher + "}"
+        if not self.quotesOthers:
+            directPart = CombinedQuery([directPart,"!" + IndirectSpeechQuery(kind)],operator="~")
+        parts = [directPart]
+
+        if self.quotedBy:
+            firstTagRegexp = r"`\}/?/?\[" + teacher + r"\]`"
+                # The first tag follows the last teacher, so search for '}'.
+                # Annotations have the form {Last Teacher}//[First tag], so permit matching '//'
+            indirectPart = CombinedQuery([firstTagRegexp,IndirectSpeechQuery(kind)],operator="~")
+            parts.append(indirectPart)
+
+        return CombinedQuery(parts,negate=self.negate)    
+    
 
 class FirstTeacher(Filter):
     "A filter that passes items matching a particular first teacher."
@@ -259,6 +327,11 @@ class Kind(Filter):
         
         return self.negate
 
+    def Query(self, kind: QueryType = QueryType.READABLE) -> str:
+        tagStrs = list(map(lambda c:f"#{c}#",sorted(k.replace(" ","") for k in self.passKinds)))
+        return CombinedQuery(tagStrs,negate=self.negate)
+    
+
 class Category(Filter):
     "A filter that passes excerpts of a particular category."
 
@@ -273,6 +346,9 @@ class Category(Filter):
         
         return self.negate
 
+    def Query(self, kind: QueryType = QueryType.READABLE) -> str:
+        tagStrs = list(map(lambda c:f"&{c}&",sorted(self.passCategories)))
+        return CombinedQuery(tagStrs,negate=self.negate)    
 
 class Event(Filter):
     "A filter that passes items within a particular event."
@@ -288,6 +364,10 @@ class Event(Filter):
         else:
             return self.negate
 
+    def Query(self, kind: QueryType = QueryType.READABLE) -> str:
+        tagStrs = list(map(lambda c:f"@{c}",sorted(self.passEvents)))
+        return CombinedQuery(tagStrs,negate=self.negate)    
+        
 class Flags(Filter):
     """A filter that passes items which contain any of a specified list of flags.
     Does not match flags in annotations."""
@@ -301,6 +381,12 @@ class Flags(Filter):
             return not self.negate
     
         return self.negate
+
+    def Query(self, kind: QueryType = QueryType.READABLE) -> str:
+        if self.passFlags == "d":
+            tagStrs = ["#-"]
+            return CombinedQuery(tagStrs,negate=self.negate)    
+    
 
 class HomepageFlags(Filter):
     "A Filter that passes excerpts that should be diplayed on the homepage based on their fTagOrderFlags."
@@ -332,6 +418,63 @@ class Duration(Filter):
         else:
             return self.negate
 
+class TextFilter(Filter):
+    """Filter items which contain matching text references."""
+
+    def __init__(self,text: BuildReferences.TextReference):
+        super().__init__()
+        self.text = text
+
+    def Match(self, item: dict) -> bool:
+        for i in Filter.AllItems(item):
+            for t in i.get("texts",()):
+                if all(self.text[index] == t[index] for index in range(self.text.TextLevel() + 1)):
+                    return not self.negate
+        
+        return self.negate
+
+    def Query(self,kind: QueryType = QueryType.READABLE) -> str:
+        return self.text.SearchQuery()
+
+
+
+class BookFilter(Filter):
+    """Filter items which contain matching text references."""
+
+    def __init__(self,book: BuildReferences.BookReference,isCommentary:bool = None):
+        """Filter either books, authors, or commentary/modern.
+        If book.title, then filter references to only this book,
+        otherwise filter references that have the same author as book.
+        if isCommentary is not None, pass only items which match the given commentatarial status.
+        """
+        super().__init__()
+        self.book = book
+        self.isCommentary = isCommentary
+
+    def Match(self, item: dict) -> bool:
+        raise NotImplemented("Code not written.")
+        for i in Filter.AllItems(item):
+            for t in i.get("books",()):
+                if all(self.book[index] == t[index] for index in range(self.book.TextLevel() + 1)):
+                       return not self.negate
+        
+        return self.negate
+
+    def Query(self,kind: QueryType = QueryType.READABLE) -> str:
+        if self.book.abbreviation:
+            return self.book.SearchQuery()
+        else:
+            books = [b for b in gDatabase["reference"].values() if self.book.author in b["author"]]
+            bookRefs = [BuildReferences.BookReference(self.book.author,b["abbreviation"].lower()) for b in books]
+            if self.isCommentary is not None:
+                bookRefs = [b for b in bookRefs if b.IsCommentary() == self.isCommentary]
+            bookStrs = [b.SearchQuery() for b in bookRefs]
+            if len(bookStrs) > 1:
+                return f"|({' '.join(bookStrs)})"
+            else:
+                return bookStrs[0]
+
+
 class FilterGroup(Filter):
     """A group of filters to operate on items using boolean operations.
     The default group passes items which match all filters e.g And."""
@@ -339,6 +482,7 @@ class FilterGroup(Filter):
     def __init__(self,*subFilters:Filter):
         super().__init__()
         self.subFilters = subFilters
+        self.operator = "&"
     
     def Match(self, item: dict) -> bool:
         for filter in self.subFilters:
@@ -346,6 +490,11 @@ class FilterGroup(Filter):
                 return self.negate
         
         return not self.negate
+
+    def Query(self, kind: QueryType = QueryType.READABLE) -> str:
+        tagStrs = [s.Query(kind) for s in self.subFilters]
+        return CombinedQuery(tagStrs,operator=self.operator,negate=self.negate)    
+    
     
 class And(FilterGroup):
     "Pass items which match all specified filters."
@@ -353,7 +502,11 @@ class And(FilterGroup):
 
 class Or(FilterGroup):
     "Pass items which match any of the specified filters."
-    
+
+    def __init__(self,*subFilters:Filter):
+        super().__init__(*subFilters)
+        self.operator = "|"
+
     def Match(self, item: dict) -> bool:
         for filter in self.subFilters:
             if filter.Match(item):
@@ -363,7 +516,11 @@ class Or(FilterGroup):
 
 class SingleItemMatch(FilterGroup):
     "Pass excerpts for which the excerpt itself or a single annotation  matches all these conditions."
-    
+
+    def __init__(self,*subFilters:Filter):
+        super().__init__(*subFilters)
+        self.operator = "~"
+
     def Match(self, item: dict) -> bool:
         for i in AllSingularItems(item):
             matchesAllFilters = True
@@ -416,8 +573,27 @@ def AllTeachers(item: dict) -> set:
 
     return allTeachers
 
+
+class RegexpFilter(Filter):
+    """A filter which passes items which have a 'blob' key matching a given regexp."""
+
+    def __init__(self,regexp:str) -> None:
+        super().__init__()
+        self.regexp = regexp
+    
+    def Match(self, item: dict) -> bool:
+        Database.LoadBlobs()
+        for i in AllItems(item):
+            if re.search(self.regexp,i.get("blob","")):
+                return not self.negate
+        
+        return self.negate
+
+    def Query(self,kind: QueryType = QueryType.READABLE) -> str:
+        return f"`{self.regexp}`" 
+
 class QueryChip(NamedTuple):
-    """Information about a single query filter chip on Advanced-search.html"""
+    """Information about a single query filter chip"""
     name: str               # The name of the filter chip
     query: str              # The query itself
     icon: str = ""          # The icon name passed to Build.HtmlIcon
@@ -425,6 +601,11 @@ class QueryChip(NamedTuple):
 
     def __str__(self):
         return "_".join((self.icon,self.name,self.flags,self.query))
+
+    @staticmethod
+    def FromEncodedUrl(urlQuery: str) -> QueryChip:
+        icon,name,flags,query = urlQuery.split("_",maxsplit=4)
+        return QueryChip(name,query,icon,flags)
 
 def EncodeSearchQuery(query: str) -> str:
     """Encode special URL characters (?=#&:) as other characters to make URL decoding more robust."""
@@ -435,12 +616,12 @@ def EncodeSearchQuery(query: str) -> str:
 
 @dataclass
 class SearchQuery():
-    """Information about a search query. Returned by Filter.QueryGroup()."""
+    """Information about a search query. Passed to ."""
     query:str = ""
     searchType:str = "x"
-    strictSearch:bool = False
-    featuredFirst:bool = True
-    relevantFirst:bool = True
+    strictSearch:bool|None = None
+    featuredFirst:bool|None = None
+    relevantFirst:bool|None = None
     filters:list[QueryChip] = ()
     filtersStrict:bool = False
 
@@ -451,21 +632,19 @@ class SearchQuery():
             self.filters = list(self.filters)
 
         queryDict = {"search":self.searchType, "q": self.query}
-        if self.featuredFirst:
-            queryDict["featured"] = ""
-        if self.relevantFirst:
-            queryDict["relevant"] = ""
 
-        advancedSearch = False
-        if Utils.gOptions.advancedSearch:
-            for n,query in enumerate(self.filters,start = 1):
-                queryDict[f"filter{n}"] = EncodeSearchQuery(str(query))
-                advancedSearch = True
-        else:
-            filterQueries = [f.query for f in self.filters]
-            queryDict["q"] = " ".join(itertools.chain((queryDict["q"],),filterQueries))
+        def AddParam(name: str,value: bool|None):
+            if value is not None:
+                queryDict[name] = "1" if value else "0"
+        
+        AddParam("featured",self.featuredFirst)
+        AddParam("relevant",self.relevantFirst)
+        AddParam("strict",self.strictSearch)
+
+        for n,query in enumerate(self.filters,start = 1):
+            queryDict[f"filter{n}"] = EncodeSearchQuery(str(query))
     
         queryDict["q"] = EncodeSearchQuery(queryDict["q"].strip())
         htmlQuery = urllib.parse.urlencode(queryDict,doseq=True,quote_via=urllib.parse.quote)
-        return f"../search/{'Advanced' if advancedSearch else 'Text'}-search.html?{htmlQuery}"
+        return f"../search/Text-search.html?{htmlQuery}"
         

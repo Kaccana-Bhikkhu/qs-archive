@@ -55,12 +55,17 @@ function toggleClickListener(event) {
     setVisible(this,"toggle",true);
 }
 
+export function bool(value) {
+    // Turn a number string into a boolean value
+    return Boolean(Number(value));
+}
+
 function checkboxClickListener(event) {
     let params = frameSearch();
     if (this.checked)
-        params.set(this.id,"")
+        params.set(this.id,"1")
     else
-        params.delete(this.id);
+        params.set(this.id,"0");
     params.delete("xPage"); // Go back to the first search page - only relevant on search pages
 
     let currentQuery = readSearchBar();
@@ -91,7 +96,7 @@ export function loadToggleView(frame) {
 
     let checkboxes = frame.getElementsByClassName("query-checkbox");
     for (let c of checkboxes) {
-        c.checked = params.has(c.id);
+        c.checked = Boolean(Number(params.get(c.id)));
         c.addEventListener("click",checkboxClickListener)
     }
 }

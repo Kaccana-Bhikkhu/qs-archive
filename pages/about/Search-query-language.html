@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="About: Search query language – The Ajahn Pasanno Archive">
+<meta name="keywords" content="About, Ajahn Pasanno, Question, Story, Archive, Search query language">
+<meta name="author" content="Abhayagiri Buddhist Monastery">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search query language</title>
+
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,700&display=swap">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="manifest" href="assets/site.webmanifest">
+
+<style id="noscript-style-block">
+    .noscript-show {
+        display: block !important;
+    }
+    .noscript-hide {
+        display: none !important;
+    }
+    .hide-self {
+        display: none !important;
+    }
+</style>
+</head>
+<body>
+  <script>
+    const agent = window.navigator.userAgent;
+    const botUsers = ['googlebot','bingbot','linkedinbot','duckduckbot','mediapartners-google','lighthouse','insights'];
+    let isBotUserAgent = false;
+    for (bot of botUsers){
+      if (agent.toLowerCase().indexOf(bot.toLowerCase()) !== -1){
+        isBotUserAgent = true;
+        break;
+      }
+    }
+
+    url = new URL(location.href)
+    if (url.protocol != "file:" && !isBotUserAgent) {
+      location.replace("../index.html#about/Search-query-language.html" + url.search + url.hash);
+    }
+  </script>
+
+<div class="sublink script-hide noscript-show">
+  <a href="../homepage.html">Home</a>
+  <a href="../indexes/KeyTopics.html">Key Topics</a>
+  <a href="../drilldown/root.html">Tags</a>
+  <a href="../indexes/EventsBySeries.html">Events</a>
+  <a href="../about/Introduction.html">About</a>
+  <a href="../sitemap.html">Site map</a>
+</div>
+    <div class="sublink hide-thin-screen-3 noscript-show"> <a href="../about/Introduction.html#_keep_scroll">Introduction</a>
+      <a href="../about/Event-series.html#_keep_scroll">Event series</a>
+      <a href="../about/Overview.html#_keep_scroll">Overview</a>
+      <a href="../about/Tags.html#_keep_scroll">Tags</a>
+      <a href="../about/Status.html#_keep_scroll">Status</a>
+      <a href="../about/Want-to-help.html#_keep_scroll">Want to help?</a>
+      <a href="../about/Credits.html#_keep_scroll">Credits</a>
+      <a href="../about/Contact.html#_keep_scroll">Contact</a>
+      <a href="../about/Search-query-language.html#_keep_scroll" class="active">Technical</a> </div>
+<div class="sublink-popup hide-wide-screen-3 noscript-hide"><select>
+  <option value="about/Introduction.html">
+    Introduction
+  </option>
+  <option value="about/Event-series.html">
+    Event series
+  </option>
+  <option value="about/Overview.html">
+    Overview
+  </option>
+  <option value="about/Tags.html">
+    Tags
+  </option>
+  <option value="about/Status.html">
+    Status
+  </option>
+  <option value="about/Want-to-help.html">
+    Want to help?
+  </option>
+  <option value="about/Credits.html">
+    Credits
+  </option>
+  <option value="about/Contact.html">
+    Contact
+  </option>
+  <option value="about/Search-query-language.html" selected="selected">
+    Technical
+  </option>
+</select></div>
+    <div class="sublink hide-thin-screen-3 noscript-show"> <a href="../about/Search-query-language.html#_keep_scroll" class="active">Search query language</a>
+      <a href="../about/License.html#_keep_scroll">License</a>
+      <a href="../about/Version-list.html#_keep_scroll">Version list</a> </div>
+<div class="sublink-popup hide-wide-screen-3 noscript-hide"><select>
+  <option value="about/Search-query-language.html" selected="selected">
+    Search query language
+  </option>
+  <option value="about/License.html">
+    License
+  </option>
+  <option value="about/Version-list.html">
+    Version list
+  </option>
+</select></div>
+
+    <div class="title" id="page-title"><i data-lucide="text"></i> Search query language
+    </div>
+
+  <div class="main">
+   <img src="../images/photos/Abhayagiri library.jpg" alt="Abhayagiri library" class="cover" title="Abhayagiri library" align="bottom" width="200" border="0"/> 
+
+<p>Please read the <a href="../search/Search-instructions.html">basic search instructions</a> before continuing. This guide begins with simple examples which can often be implemented more easily using <a href="../search/Search-instructions.html#search-filters">search filters</a> and goes on to more complicated examples.</p>
+<p>A good way to get started with the query language is to press the &lsquo;&lt;&gt;&rsquo; button on the search page to see the search query corresponding to a given filter.</p>
+<h2 id="searching-for-tags">Searching for tags</h2>
+<p>Use brackets to search for excerpts tagged with specific tags:</p>
+<p>Search for a single tag: <code>[Happiness]</code></p>
+<p>Search for all tags beginning with characters: <code>[History*]</code></p>
+<p>Search for all tags ending with characters: <code>[*Pasanno]</code></p>
+<p>Search for all tags containing characters: <code>[*Thai*]</code></p>
+<h2 id="searching-for-teachers">Searching for teachers</h2>
+<p>Use braces to search for excerpts offered by specific teachers:</p>
+<p>Search for a single teacher: <code>{Ajahn Dtun}</code></p>
+<p>Search for all teachers beginning with characters: <code>{Mae Chee*}</code></p>
+<p>Search for all teachers ending with characters: <code>{*Pasanno}</code></p>
+<h2 id="searching-for-featured-excerpts">Searching for featured excerpts</h2>
+<p>To limit the search to featured excerpts, add <code>+</code> after the search terms, e. g. <code>Thai +</code>.</p>
+<h2 id="searching-by-kind">Searching by kind</h2>
+<p>To search for excerpts containing a specific kind of teaching, use a hash mark before or after the type of teaching:</p>
+<p>Search for excepts containing a direct quote and the characters &lsquo;Thai&rsquo;: <code>#Quote Thai</code> </p>
+<p>Search for excepts containing an indirect quote and the characters &lsquo;Thai&rsquo;: <code>#IndirectQuote Thai</code></p>
+<h2 id="searching-by-category">Searching by category</h2>
+<p>Excerpt kinds are grouped into categories as follows:</p>
+<p><strong><code>Questions</code></strong>: <code>Question</code>, <code>Response</code>, <code>Follow-Up</code>
+<br>
+<strong><code>Stories</code></strong>: <code>Story</code>, <code>Story-from</code>, <code>Recollection</code>
+<br>
+<strong><code>Teachings</code></strong>: <code>Teaching</code>, <code>Teaching-from</code>, <code>Reflection</code>, <code>Reflection-from</code>, <code>Simile</code>, <code>Simile-from</code>, <code>Dhamma-Talk</code>
+<br>
+<strong><code>Quotes</code></strong>: <code>Quote</code>, <code>Indirect-Quote</code>
+<br>
+<strong><code>Meditations</code></strong>: <code>Meditation-Instruction</code>, <code>Meditation-Instruction-from</code>, <code>Guided-Meditation</code>, <code>Chanting</code>
+<br>
+<strong><code>Readings</code></strong>: <code>Reading</code>, <code>Reading-group</code>
+<br>
+<strong><code>References</code></strong>: <code>Reference</code>, <code>Sutta</code>, <code>Vinaya</code>, <code>Commentary</code>
+<br>
+<strong><code>Other</code></strong>: <code>Comment</code>, <code>Discussion</code>, <code>Note</code>, <code>Summary</code>, <code>Other</code>
+<br>
+<strong><code>Attribution</code></strong>: <code>Read-By</code>, <code>Translated-By</code></p>
+<p>Use an ampersand (&amp;) before the category name to search for excerpts in that category.</p>
+<p>Search for any quote containing the characters &lsquo;Thai&rsquo;: <code>&amp;Quotes Thai</code></p>
+<h2 id="searching-by-event">Searching by event</h2>
+<p>To search for excerpts from a specific event use the @ symbol before the event code. Event codes are of the form <code>Metta2008</code> or <code>UD2015-3</code> and contain a four-digit year. One can find event codes in the hyperlinks on the <a href="../indexes/EventsBySeries.html">Events page</a>. Since all events in a series begin with the same characters, one can search for excerpts from a particular series:</p>
+<p>Search for Thanksgiving Retreats: <code>@TG</code></p>
+<p>Search for Winter Retreats: <code>@WR</code></p>
+<p>Search for Spirit Rock Daylongs: <code>@SRD</code></p>
+<p>Search for Upāsika Days: <code>@UD</code></p>
+<p>Search for events from the year 2015: <code>@*2015</code></p>
+<h2 id="boolean-search-operations">Boolean search operations</h2>
+<p>Boolean search operations can be used by grouping terms in operator-prefix notation: <code>X(term1 term2 term3 ...)</code>, where the operator <code>X</code> is one of the following:</p>
+<p><strong><code>|</code></strong> Or: Only one term must match. <br>
+<strong><code>&amp;</code></strong> And: All terms must match. <br>
+<strong><code>~</code></strong> Like And, but all terms must match in the same search blob (see <a href="#advanced-searching">Advanced searching</a> below).</p>
+<p>Thus <code>|([Mindfulness] [Right Mindfulness])</code> finds excerpts matching either of these tags and <code>~(#Comment# {Ajahn Pasanno})</code> finds comments made by Ajahn Pasanno but not excerpts in which Ajahn Pasanno responds to a comment made by someone else.</p>
+<p>Search terms or groups preceeded by <code>!</code> are negated, e.g. <code>!Thai</code> finds all excerpts not containing the characters <code>Thai</code>, and <code>!|({Ajahn Pasanno} {Ajahn Amaro} {Ajahn Karunadhammo})</code> finds excerpts to which none of these teachers contributed.</p>
+<h2 id="advanced-searching">Advanced searching</h2>
+<p>To go beyond the recipies above, it is necessary to understand the search engine in  detail. The search engine converts excerpts and annotations into a series of blobs in which special characters are used to indicate tags, teachers, kinds, and events. For example, this excerpt:</p>
+<p><img alt="Example Excerpt" src="../images/ExampleExcerpt.png" /></p>
+<p>is converted into these five blobs:</p>
+<ol>
+<li><code>^could you please explain about the death process? ... how quickly does rebirth occur?^{ajahn pasanno}[death]+[rebirth]//[recollection/death][delusion][self-identity view][recollection][impermanence][not-self][theravada][history/early buddhism][sutta][vajrayana][clinging][culture/thailand][chanting][goodwill][relinquishment][ceremony/ritual][kamma]|#question#verylong#&amp;questions&amp;@metta2008@s01@e03@</code></li>
+<li><code>^chanting book p.55: five recollections; chanting book p.12: the body is impermanent. ...^{}//[craving][rebirth]|#reference#&amp;references&amp;%amaravati-chanting-book%amaravati-chanting-book%</code></li>
+<li><code>^fire blown by the wind sn-44.9: kutuhalasala sutta^{ajahn pasanno}//[similes]|#simile#&amp;teachings&amp;$sn44.9$</code></li>
+<li><code>^a former monk asks ajahn chah about working with dying people to give them the opportunity for wholesome rebirth.^{ajahn pasanno}//[ajahn chah][death]+[teachers][rebirth][fierce/direct teaching]|#story#&amp;stories&amp;</code></li>
+<li><code>^i practice dying. the dalai lama^{ajahn pasanno}//[dalai lama][recollection/death]|#indirect-quote#&amp;quotes&amp;</code></li>
+</ol>
+<p>The format of each blob can be informally represented as: <code>^text^{teachers}[qTags]//[aTags]|#kind#duration#&amp;category&amp;references@eventCode@sNN@xNN@</code>.</p>
+<p><code>references</code> is a string that combines referenced suttas and books. Suttas are surrouned by <code>$</code> characters, e.g. <code>$sn44.9$</code>. Books are surrounded by <code>%</code> characters and dashes replace spaces, e.g. <code>%amaravati-chanting-book%</code>. If no suttas or books are referenced, <code>references</code> is blank.</p>
+<p><code>sNN</code> is the zero-padded session number, so Session 1 is <code>s01</code>; <code>xNN</code> is the zero-padded excerpt number. <code>[qTags]</code> and <code>@eventCode@sNN@</code> do not appear in annotations. Text-only searches match text on the left of the <code>|</code> separator symbol. To match <code>kind</code>, <code>duration</code>, <code>category</code>, and <code>eventCode</code>, the query must include the symbols <code>#</code>, <code>&amp;</code>, or <code>@</code>.</p>
+<p>Tags for which this excerpt is featured are marked <code>+</code>, e.g. <code>[death]+</code>.</p>
+<p>Excerpts which are elligible to be featured on the homepage include <code>#homepage#</code> immediately after the separator symbol.</p>
+<p>Duration is one of the following: <code>veryshort</code>, <code>short</code>, <code>medium</code>, <code>long</code>, <code>verylong</code>.</p>
+<p>Search queries are broken into individual strings separated by spaces. If all search strings can be found within an excerpts&rsquo; blobs, then the excerpt is considered to be found.</p>
+<p>The search engine implements the following wildcard characters:</p>
+<p><code>_</code> matches any single character except those with special meaning in the blobs: <code>^|#&amp;@[]{}&lt;&gt;()</code></p>
+<p><code>*</code> matches any number of characters except those with special meaning</p>
+<p><code>=</code> matches a word boundary</p>
+<p>Spaces divide individual search strings except for groups of characters enclosed in double quotes. Characters enclosed in double quotes only match word boundaries, but this can be changed using <code>*</code>. For example, <code>"Thai*"</code> and <code>=Thai</code> are equivalent queries.</p>
+<p>Search terms enclosed in backticks are raw regular expressions, e.g. <code>`@.*200[0-9]`</code> finds all excerpts from events in the decade starting in 2000. <a href="https://regexr.com/" target="_blank">regexr.com</a> is a good reference and playground for building regular expressions.</p>
+<p>With a bit of ingenuity, complex searches can be built up out of simpler components. For example, suppose you want to find all excerpts where someone other than Ajahn Pasanno contributed. This search can be constructed as follows:</p>
+<ol>
+<li>
+<p><code>!{Ajahn Pasanno}</code> finds all excerpts with a blob without Ajahn Pasanno as a teacher.</p>
+</li>
+<li>
+<p>But some of these blobs have no teachers at all. Blobs with no teacher contain <code>{}</code>, so these can be eliminated by adding a term to the search to get <code>!{Ajahn Pasanno} !{}</code>.</p>
+</li>
+<li>
+<p>But we would also like to find excerpts in which both Ajahn Pasanno and another teacher contribute. <code>"{*}{*}"</code> finds excerpts that have blobs with at least two teachers. If one of these is Ajahn Pasanno, the other must be someone else. Thus <code>{Ajahn Pasanno} "{*}{*}"</code> finds all excerpts with two-teacher blobs in which Ajahn Pasanno contributes.</p>
+</li>
+<li>
+<p>Finally, combining these with the or operator yields the desired result: <code>|(&amp;(!{Ajahn Pasanno} !{}) &amp;({Ajahn Pasanno} "{*}{*}"))</code>.</p>
+</li>
+<li>
+<p>You can test this search <a href="../search/Text-search.html?search=x&amp;q=%7C%28%C2%A7%28%21%7BAjahn%20Pasanno%7D%20%21%7B%7D%29%20%20%C2%A7%28%7BAjahn%20Pasanno%7D%20%22%7B%2A%7D%7B%2A%7D%22%29%29">here</a>. Try adding @TG to find the Thanksgiving Retreat exceprts where another teacher contributed.</p>
+</li>
+</ol>
+  </div>
+
+</body>
+</html>

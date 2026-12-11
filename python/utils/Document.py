@@ -20,6 +20,7 @@ def WordCount(text: str) -> int:
     else:
         return len(words) - (not words[0])
 
+@Alert.extra.Supress()
 def RenderDocumentationFiles(aboutDir: str,destDir:str = "",pathToPages:str = "../",pathToBase = "../../",html:bool = True) -> list[Html.PageDesc]:
     """Read and render the documentation files. Return a list of PageDesc objects.
     aboutDir: the name of the directory to read from; files are read from aboutDir + "Sources".

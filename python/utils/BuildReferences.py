@@ -19,6 +19,8 @@ import Render
 import Build
 import Link
 import Alert
+import Filter
+import SetupSearch
 from functools import lru_cache
 
 gOptions = None
@@ -33,6 +35,7 @@ class ReferenceItem(TypedDict):
 class ReferenceLinkDatabase(TypedDict):
     """Stores links to reference pages. All dictionary values are filenames relative to
     pages/, e.g. books/being-dharma.html."""
+    category:dict[str,ReferenceItem]  # Keys 'Sutta', 'Vinaya', 'Commentary', and 'Modern'
     text: dict[str,ReferenceItem]     # Keys of the form 'SN 12.15'
     author: dict[str,ReferenceItem]   # Keys given by teacher code, e.g. 'AP'
     book: dict[str,ReferenceItem]     # Keys match those in gDatabase["reference"],
@@ -155,6 +158,9 @@ class TextReference(NamedTuple):
         numbers = [int(n) for n in (matchObject[2],matchObject[3],matchObject[4]) if n]
         text = "Kd" if matchObject[1] == "Mv" else matchObject[1] # Mv is equivalent to Kd
 
+        if text not in gDatabase["text"]:
+            raise ValueError(f"'{text}' is not an abbreviated text name.")
+
         # For texts referenced by PTS verse, convert verse numbers to sections
         if len(numbers) == 1 and text in TextGroupSet("ptsVerses") and text in TextGroupSet("doubleRef") and matchObject[5] != "section" and not preferVagga:
             pageUid = Render.SCIndex(text.lower(),numbers[0]).uid
@@ -235,6 +241,23 @@ class TextReference(NamedTuple):
     def __str__(self) -> str:
         return f"{self.text} {'.'.join(map(str,self.Numbers()))}".strip()
     
+    def SearchQuery(self) -> str:
+        "Return text to render into a search query for this reference."
+        if self.n0:
+            return f'"${self.TextName().replace(" ","")}"' # Quote so that 'SN2' doesn't also match 'SN22'
+        else:
+            if self.text == "SN":
+                return "&($SN !$Snp)" # Explicitly exclude Snp which would otherwise match
+            else:
+                return f'${self.TextName().replace(" ","")}'
+
+    def Blob(self) -> str:
+        "Return a search blob representing this reference."
+        return f'{self.TextName().lower().replace(" ","")}' 
+
+    def BlobJoinChar(self) -> str:
+        return "$"
+
     def BaseUid(self) -> str:
         if self.text == "Kd":
             return "pli-tv-kd"
@@ -284,15 +307,15 @@ class TextReference(NamedTuple):
         scLink = self.SuttaCentralLink(translator=translator)
         if scLink:
             returnValue.append(Html.Tag("a",{"href":scLink,"title":"Read on SuttaCentral","target":"_blank"})
-                        (Build.HtmlIcon("SuttaCentral.png","small-icon")))
+                        (Html.Icon("SuttaCentral.png","small-icon")))
             expressLink = SCToExpress(scLink)
             if expressLink != scLink:
                 returnValue.append(Html.Tag("a",{"href":expressLink,"title":"Lightweight suttacentral.express","class":"express","target":"_blank"})
-                                   (Build.HtmlIcon("SuttaCentralExpress.png","small-icon")))
+                                   (Html.Icon("SuttaCentralExpress.png","small-icon")))
         rfLink = self.ReadingFaithfullyLink()
         if rfLink:
             returnValue.append(Html.Tag("a",{"href":rfLink,"title":"Browse more translations online","target":"_blank"})
-                        (Build.HtmlIcon("ReadingFaithfully.png","small-icon")))
+                        (Html.Icon("ReadingFaithfully.png","small-icon")))
         return returnValue
 
 
@@ -302,12 +325,13 @@ class TextReference(NamedTuple):
         fullName = gDatabase["text"][self.text]["name"]
         return f"{fullName} {'.'.join(map(str,numbers))}"
     
-    def FullPageHeader(self,minLevel:int = 0,referenceCount:int = 0) -> str:
+    def FullPageHeader(self,minLevel:int,allRefs: list["LinkedReference"]) -> str:
         """Returns an html string like 'Sutta / MN / MN 10' that goes at the top of reference pages.
         level specifies the text level; SN 2.4 is level 3"""
 
         if not self.text:
             return ""
+        referenceCount = TotalItems(allRefs)
         numbers = self.Numbers(minLength=minLevel - 1)
         pageInfo = [ReferencePageInfo(self,level) for level in range(0,len(numbers) + 2)]
         bits = [info.title for info in pageInfo[0:2]]
@@ -319,6 +343,15 @@ class TextReference(NamedTuple):
         header = " / ".join(bits)
         if referenceCount:
             header += f" ({referenceCount})"
+
+        if not self.n0 and gDatabase["text"][self.text].get("textNote"):
+            header += f"\n{Html.Tag("p")(gDatabase["text"][self.text].get("textNote"))}\n"
+        else:
+            header += "\n<br/\n><br/>\n"
+
+        filter = Filter.TextFilter(self.Truncate(minLevel + 1))
+        header += f"{Build.SearchWithin(bits[-1],filter)}"
+
         return header
     
     def Citation(self) -> str:
@@ -383,6 +416,8 @@ class BookReference(NamedTuple):
         """Create this object from a string of form 'Title|page'."""
         parts = reference.split("|")
         abbreviation = parts[0].lower()
+        if abbreviation not in gDatabase["reference"]:
+            raise ValueError(f"Cannot find book '{abbreviation}'.")
         author = gDatabase["reference"][abbreviation]["author"]
         if author:
             author = author[0]
@@ -433,9 +468,12 @@ class BookReference(NamedTuple):
         else:
             return (9999,year,sortTitle,self.page)
 
-    def IsCommentary(self) -> bool:
+    def IsCommentary(self) -> bool|None:
         """Return True if this reference refers to a commentarial work."""
-        return self.abbreviation and gDatabase["reference"][self.abbreviation]["commentary"]
+        if self.abbreviation:
+            return gDatabase["reference"][self.abbreviation]["commentary"]
+        else:
+            return None
 
     def IsSubreference(self) -> bool:
         """Return true if the reference specifies a page number."""
@@ -476,8 +514,18 @@ class BookReference(NamedTuple):
         markdown = gDatabase["reference"][self.abbreviation]["title"]
         markdown = re.sub(r"\[([^]]*)\]\([^)]*\)",r"\1",markdown) # Extract text from Markdown hyperlinks
         html,_ = Render.MarkdownFormat(markdown,self)
-        return Utils.RemoveHtmlTags(html)
+        html = html.replace("&amp;","and")
+        return Utils.RemoveHtmlTags(html,removeSpecialChars=True)
 
+    def SearchQuery(self) -> str:
+        return f"%{Utils.slugify(self.TextTitle())}%"
+
+    def Blob(self) -> str:
+        return Utils.slugify(self.TextTitle())
+    
+    def BlobJoinChar(self) -> str:
+        return "%"
+    
     def FullName(self,showAuthors = False,showYear = True) -> str:
         """Return the full text name of this reference."""
         if self.author and not self.abbreviation:
@@ -506,11 +554,12 @@ class BookReference(NamedTuple):
         """Returns the key in the ReferenceLinkDatabase."""
         return self.abbreviation or self.author
 
-    def FullPageHeader(self,minLevel:int = 0,referenceCount: int = 0) -> str:
+    def FullPageHeader(self,minLevel:int,allRefs: list["LinkedReference"]) -> str:
         """Return an html string like 'Modern / Ajahn Pasanno / The Island'"""
         firstAuthor = self.FirstAuthor()
         bits = []
         pageInfo = None
+        referenceCount = TotalItems(allRefs)
         for level in range(3):
             if level >= 1 and not firstAuthor[level - 1]:
                 break
@@ -531,6 +580,12 @@ class BookReference(NamedTuple):
             if Database.TeacherConsent(self.author,"photo"):
                 fullName = gDatabase["teacher"][self.author]["fullName"]
                 header = Html.EncloseSecondColumnPhoto(header,Utils.PosixJoin("tags",Utils.slugify(fullName) + ".jpg"))
+
+        isCommentary = set(r.reference.IsCommentary() for r in allRefs)
+        isCommentary = next(iter(isCommentary)) if len(isCommentary) == 1 else None
+        filter = Filter.BookFilter(self.Truncate(minLevel + 1),isCommentary=isCommentary)
+        header += f"\n<br/\n><br/>\n{Build.SearchWithin(bits[-1],filter)}"
+        
         return header
     
     def Citation(self) -> str:
@@ -554,37 +609,44 @@ class BookReference(NamedTuple):
             return [Html.Tag("a",{"href":link,"style":"font-size:65%;"})("more information...")]
 
         if info["filename"]:
-            fileLink = Link.URL(info)
+            fileLink = Link.URL(info,directoryDepth=2)
             suffix = info["filename"].split(".")[-1].lower()
             kind = ""
             if suffix == "pdf":
                 kind = "pdf"
             elif suffix in ("html","htm"):
                 kind = "html"
-            if fileLink and suffix:
+            fileLink = Render.ProcessLocalReference(fileLink)
+            if fileLink and suffix and kind:
                 returnValue.append(Html.Tag("a",{"href":fileLink,"title":f"Read {kind}","target":"_blank"})
-                            (Build.HtmlIcon(f"file-{kind}.png","small-icon")))
+                            (Html.Icon(f"file-{kind}.png","small-icon")))
         otherLink = info["otherUrl"]
         if otherLink:
             returnValue.append(Html.Tag("a",{"href":otherLink,"title":"Browse other formats","target":"_blank"})
-                        (Build.HtmlIcon("file-other.png","small-icon")))
+                        (Html.Icon("file-other.png","small-icon")))
         return returnValue
         
 Reference = TextReference | BookReference
 
-def RegisterReference(reference: Reference,link: str,count: int) -> None:
+def RegisterReference(reference: Reference|str,link: str,count: int) -> None:
     """Register link as a reference page.
-    reference:  The reference to register
+    reference:  The reference to register (or a string reference name)
     link:       The link (possibly including a bookmark) relative to pages/
     count:      The number of excerpts referenced"""
 
     global gNewReferences
     if gNewReferences is None:
-        gNewReferences = ReferenceLinkDatabase(text={},author={},book={})
-    
-    key = reference.Key()
+        gNewReferences = ReferenceLinkDatabase(category={},text={},author={},book={})
+
+    if isinstance(reference,Reference):
+        key = reference.Key()
+        kind = reference.Kind()
+    else:
+        key = reference
+        kind = "category"
+
     if key:
-        gNewReferences[reference.Kind()][key] = ReferenceItem(link=link,count=count)
+        gNewReferences[kind][key] = ReferenceItem(link=link,count=count)
 
 @dataclass
 class LinkedReference():
@@ -599,6 +661,12 @@ def TotalItems(references: Iterable[LinkedReference]) -> int:
 def CountVerseReferences(references: Iterable[LinkedReference],textLevel: int) -> int:
     """Return the number of excerpts in references which specify a specific page or verse."""
     return sum(len(group.items) for group in references if group.reference[textLevel])
+
+def UniqueVerseReferences(references: Iterable[LinkedReference],textLevel: int) -> int:
+    """Return the number of excerpts in references which specify a specific page or verse."""
+    uniqueRefs = {group.reference[textLevel] for group in references}
+    uniqueRefs.discard(0)
+    return len(uniqueRefs)
 
 def GroupByBook(references: Iterable[Reference]) -> Iterable[list[LinkedReference]]:
     """Group references by sutta or book and yield a list of each group."""
@@ -638,9 +706,12 @@ def CollateReferences(referenceKind: str) -> list[LinkedReference]:
             for authorRef in reference.MultipleAuthors():
                 referenceDict[authorRef].append(excerpt)
 
-    for excerpt in gDatabase["excerpts"]:
-        deduplicated = set(excerpt.get(referenceKind,()))
-        references:list[Reference] = [referenceClass.FromString(ref) for ref in deduplicated]
+    for excerpt in Database.RemoveFragments(gDatabase["excerpts"]):
+        referenceStrings = set()
+        for item in Filter.AllItems(excerpt):
+            referenceStrings.update(item.get(referenceKind) or [])
+
+        references:list[Reference] = [referenceClass.FromString(ref) for ref in referenceStrings]
         if not references:
             continue
         references.sort(key=referenceClass.SortKey)
@@ -675,6 +746,30 @@ def WriteReferences(references:list[LinkedReference],filename:str) -> None:
                 print("   ",Database.ItemRepr(item),file=file)
 
 
+def TopLevelHeader(pageInfo: Html.PageInfo,refs: list[LinkedReference]) -> str:
+    """Return html strings for the headers of the top level pages: Sutta, Vinaya, Commentary, and Modern."""
+
+    referenceCount = TotalItems(refs)
+    RegisterReference(pageInfo.title,pageInfo.file,referenceCount)
+    firstLine = pageInfo.title + f" ({referenceCount})"
+
+    firstRef = refs[0].reference
+    if isinstance(firstRef,TextReference):
+        vinayaQuery = '|($Bu $Bi $Kd $Pvr)' # This query matches any Vinaya text
+        if firstRef.text in TextGroupSet("vinaya"):
+            query = vinayaQuery
+        else:
+            query = f'~($ !{vinayaQuery})'
+    else:
+        queries = [BookReference("x",r).SearchQuery() for r in gDatabase["reference"] if gDatabase["reference"][r]["commentary"]]
+        commentaryQuery = f"|({' '.join(queries)})"
+        if firstRef.IsCommentary():
+            query = commentaryQuery
+        else:
+            query = f'~(% !{commentaryQuery})'
+
+    return firstLine + f"\n<br/\n><br/>\n{Build.SearchWithin(pageInfo.title,query)}" + "\n<hr>"
+
 class ReferencePageMaker:
     """A class to create html pages from lists of LinkedReference.
     Can be used in two ways:
@@ -695,7 +790,7 @@ class ReferencePageMaker:
             firstReference = references[0].reference
             self.SetPageInfo(firstReference)
             self.page.AppendContent(self.HeaderHtml())
-            self.page.AppendContent(Build.HtmlIcon("book-open" if isinstance(firstReference,BookReference) else "DhammaWheel.png")
+            self.page.AppendContent("book-open" if isinstance(firstReference,BookReference) else "DhammaWheel.png"
                                     ,section="titleIcon")
             
             truncated = firstReference.Truncate(self.level)
@@ -718,9 +813,9 @@ class ReferencePageMaker:
             level = self.level
         if level > 0:
             reference = self.references[0].reference.Truncate(level)
-            return reference.FullPageHeader(level,TotalItems(self.references)) + "\n<hr>"
+            return reference.FullPageHeader(level,self.references) + "\n<hr>"
         else:
-            return self.page.info.title + f" ({TotalItems(self.references)})\n<hr>"
+            return TopLevelHeader(self.page.info,self.references)
     
     def FooterHtml(self) -> str:
         """Returns html that goes a the bottom of the page in whole page mode."""
@@ -799,7 +894,7 @@ class ExcerptListPage(ReferencePageMaker):
 
         truncated = self.references[0].reference.Truncate(self.level)
         # Don't register references of the form Snp 4.0; the link should go to Snp 4
-        if self.level < 1 or truncated[self.level - 1] != 0:
+        if self.level > 1 and truncated[self.level - 1] != 0:
             RegisterReference(truncated,self.page.info.file,TotalItems(self.references))
 
     def RenderAndYieldSubpages(self) -> Iterator[Html.PageDesc]:
@@ -1190,6 +1285,7 @@ def ReferencePageDispatch(references: list[LinkedReference],level: int) -> Refer
     elif pageType == PageType.EXCERPTS_WITH_HEADINGS:
         pageMaker = PageWithHeadings(SingleLevelHeadings(level),ExcerptListPage(level),references,bookmarkLinks)
         pageMaker.innerReferenceLinks = True
+        pageMaker.pageReferenceLink = True
         return pageMaker
     elif pageType == PageType.EXCERPTS_ONLY:
         if isinstance(firstReference,BookReference):
@@ -1201,10 +1297,11 @@ def ReferencePageDispatch(references: list[LinkedReference],level: int) -> Refer
         else:
             if gOptions.listPotentialTOC:
                 verseReferences = CountVerseReferences(references,level)
+                uniqueReferences = UniqueVerseReferences(references,level)
                 if verseReferences >= 4:
                     kind = "verses" if isinstance(references[0].reference,TextReference) else "pages"
                     Alert.notice(Utils.RemoveHtmlTags(references[0].reference.Truncate(level).FullName()),
-                                "has",CountVerseReferences(references,level),"references to specific",kind,"but no TOC; it references",
+                                "has",CountVerseReferences(references,level),f"references ({uniqueReferences} unique) to specific",kind,"but no TOC; it references",
                                 TotalItems(references),"total excerpts.")
             return ExcerptListPage(level,references)
     Alert.error("Unknown page type",pageType)
@@ -1215,9 +1312,9 @@ def FirstLevelMenu(references: list[LinkedReference]) -> Html.PageDescriptorMenu
     yield ReferencePageInfo(references[0].reference,0)
     pageGenerator = ReferencePageDispatch(references,0)
     if isinstance(references[0].reference,BookReference):
-        yield from map(Build.LinkToPeoplePages,pageGenerator.AllPages())
+        yield from map(Build.RegisterSearchWithin,map(Build.LinkToPeoplePages,pageGenerator.AllPages()))
     else:
-        yield from pageGenerator.AllPages()
+        yield from map(Build.RegisterSearchWithin,pageGenerator.AllPages())
 
 def TextMenu() -> Html.PageDescriptorMenuItem:
     """Return a list containing the sutta and vinaya reference pages."""

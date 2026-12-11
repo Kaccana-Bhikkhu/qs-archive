@@ -1,8 +1,9 @@
-import {configureLinks,frameSearch,setFrameSearch,scrollToInitialPosition, loadDatabase} from './frame.js';
-import { loadToggleView } from './toggle-view.js';
+import {configureLinks,frameSearch,setFrameSearch,scrollToInitialPosition, loadDatabase, framePage} from './frame.js';
+import { loadToggleView,bool } from './toggle-view.js';
+import { showFloatingSearch } from './homepage.js'
 
 const TEXT_DELIMITERS = "][{}<>^";
-const METADATA_DELIMITERS = "#&@";
+const METADATA_DELIMITERS = "#&@$%";
 const METADATA_SEPERATOR = "|"
 const SPECIAL_SEARCH_CHARS = TEXT_DELIMITERS + METADATA_DELIMITERS + "()";
 
@@ -20,7 +21,7 @@ Object.keys(PALI_DIACRITICS).forEach((letter) => {
     PALI_DIACRITIC_MATCH_ALL[letter] = `[${letter}${PALI_DIACRITICS[letter]}]`;
 });
 
-const DEBUG = true;
+const DEBUG = false;
 
 export function regExpEscape(literal_string) {
     return literal_string.replace(/[-[\]{}()*+!<>=:?.\/\\^$|#\s,]/g, '\\$&');
@@ -93,6 +94,10 @@ export async function loadSearchPage() {
         moveFiltersToSearch();
         event.preventDefault();
     });
+    document.getElementById("add-filter-button")?.addEventListener("click",event => {
+        event.preventDefault();
+        showFloatingSearch("",frameSearch()); // Search within the current list of found excerpts
+    });
 
     let params = frameSearch();
     let query = params.has("q") ? decodeURIComponent(params.get("q")) : "";
@@ -137,17 +142,17 @@ function substituteWildcards(regExpString) {
     // Convert the following wildcards to RegExp strings:
     // * Match any or no characters
     // _ Match exactly one character
-    // $ Match word boundaries
+    // = Match word boundaries
 
-    // Strip off leading and trailing * and $. The innermost symbol determines whether to match a word boundary.
-    let bounded = regExpEscape(regExpString.replace(/^[$*]+/,"").replace(/[$*]+$/,""));
-    if (regExpString.match(/^[$*]*/)[0].endsWith("$"))
+    // Strip off leading and trailing * and =. The innermost symbol determines whether to match a word boundary.
+    let bounded = regExpEscape(regExpString.replace(/^[=*]+/,"").replace(/[=*]+$/,""));
+    if (regExpString.match(/^[=*]*/)[0].endsWith("="))
         bounded = "\\b" + bounded;
-    if (regExpString.match(/[$*]*$/)[0].startsWith("$"))
+    if (regExpString.match(/[=*]*$/)[0].startsWith("="))
     bounded += "\\b";
 
     // Replace inner * and _ and $ with appropriate operators.
-    return bounded.replaceAll("\\*",`[^${ESCAPED_HTML_CHARS}]*?`).replaceAll("_",`[^${ESCAPED_HTML_CHARS}]`).replaceAll("\\$","\\b");
+    return bounded.replaceAll("\\*",`[^${ESCAPED_HTML_CHARS}]*?`).replaceAll("_",`[^${ESCAPED_HTML_CHARS}]`).replaceAll("=","\\b");
 }
 
 class SearchBase {
@@ -167,11 +172,17 @@ class SearchBase {
         return result;
     }
 
-    regExpBits() { 
+    regExpBits(inNegatedGroup = false) { 
         // Return a list of regular expressions included in the search.
         // Used to sort the search results.
 
         return [];
+    }
+
+    canWeightByRelevance(inNegatedGroup = false) {
+        // Returns true if this term can/should be weighted by relevance.
+        // inNegatedGroup: this group is contained inside a negated group.
+        return false;
     }
 }
 
@@ -180,11 +191,11 @@ class SearchTerm extends SearchBase {
     matcher; // A RegEx created from searchElement
     matchesMetadata = false; // Does this search term apply to metadata?
     rawRegExp = false; // Was this created from a raw regular expression enclosed in backquotes?
-    boldTextMatcher = ""; // A RegEx string used to highlight this term when displaying results
+    boldTextRegexp = ""; // A RegEx string used to highlight this term when displaying results
 
     constructor(searchElement) {
         // Create a searchTerm from an element found by parseQuery.
-        // Also create boldTextMatcher to display the match in bold.
+        // Also create boldTextRegexp to display the match in bold.
         super();
 
         this.matchesMetadata = HAS_METADATADELIMITERS.test(searchElement);
@@ -211,11 +222,13 @@ class SearchTerm extends SearchBase {
                 aTagMatch = true;
             }
             
-            // Replace quote marks at beginning and end with word boundary markers '$' 
-            let unwrapped = searchElement.replace(/^"+/,'$').replace(/"+$/,'$');
-            // Remove $ boundary markers if the first/last character is not a word character
-            unwrapped = unwrapped.replace(/^\$(?=\W)/,"");
-            unwrapped = unwrapped.replace(/(\W)\$$/,"$1");
+            // The Dec. 2026 release changes the meaning of '$' from word boundary to sutta reference;
+            // '=' becomes the word boundary symbol.
+            // Replace quote marks at beginning and end with word boundary markers '=' 
+            let unwrapped = searchElement.replace(/^"+/,'=').replace(/"+$/,'=');
+            // Remove = boundary markers if the first/last character is not a word character
+            unwrapped = unwrapped.replace(/^\=(?=\W)/,"");
+            unwrapped = unwrapped.replace(/(\W)\=$/,"$1");
             // Replace inner * and $ with appropriate operators.
             escaped = substituteWildcards(unwrapped);
             
@@ -236,13 +249,20 @@ class SearchTerm extends SearchBase {
             throw new Error(`Invalid ${this.rawRegExp ? "regular expression" : "search term"}: ${searchElement}`);
         }
         
-
-        if (this.matchesMetadata)
-            return; // Don't apply boldface to metadata searches or negated character classes
-
-        // Start processing again to create RegExps for bold text
         let boldItem = escaped;
         debugLog("boldItem before:",boldItem);
+        if (this.matchesMetadata) {
+            boldItem = boldItem.replaceAll("\\-","-").replaceAll("\\$","$");
+            if (boldItem.startsWith("$")) // Boldface text names
+                boldItem = boldItem.replaceAll("$","").replace(/^([A-Za-z]+)([1-9])/,"$1 $2");
+                    // Add a space between the text name and the subsequent number
+            else if (boldItem.match(/%[A-Za-z-]+/)) // Boldface book titles
+                boldItem = boldItem.replaceAll("%","").replaceAll("-"," ");
+            else
+                return; // Don't boldface other regexps matching metadata.
+        }
+
+        // Start processing again to create RegExps for bold text
         boldItem = boldItem.replaceAll(MATCH_END_DELIMITERS,"");
 
         for (const letter in PALI_DIACRITIC_MATCH_ALL) {
@@ -252,7 +272,7 @@ class SearchTerm extends SearchBase {
         }
 
         debugLog("boldItem after:",boldItem);
-        this.boldTextMatcher = boldItem;
+        this.boldTextRegexp = boldItem;
     }
 
     matchesBlob(blob) { // Does this search term match a given blob?
@@ -270,8 +290,19 @@ class SearchTerm extends SearchBase {
         return this.negate;
     }
 
-    regExpBits() {
-        return this.negate ? [] : [this.matcher];
+    boldTextMatcher(inNegatedGroup = false) {
+        // Return a regexp string of text that should be displayed as bold in the search results
+        return (this.negate !== inNegatedGroup) ? "" : this.boldTextRegexp;
+    }
+
+    regExpBits(inNegatedGroup = false) {
+        return (this.negate !== inNegatedGroup) ? [] : [this.matcher];
+    }
+
+    canWeightByRelevance(inNegatedGroup = false) {
+        // Queries in non-negated groups that don't match metadata and contain at least one alphanumeric
+        // are elligible for relavence matching.
+        return !this.matchesMetadata && /[A-Za-z0-9]/.test(this.matcher.source) && (this.negate === inNegatedGroup);
     }
 
     toString() {
@@ -296,20 +327,26 @@ class SearchGroup extends SearchBase {
         return this.negate; // Subclasses must implement this for functionality
     }
 
-    get boldTextMatcher() {
+    boldTextMatcher(inNegatedGroup = false) {
         // Join the regular expressions of our terms with "|" to match any of them
-        let boldRegExps = this.terms.map((term) => term.boldTextMatcher).filter((regExp) => regExp);
+        let boldRegExps = this.terms.map((term) => term.boldTextMatcher(this.negate !== inNegatedGroup)).filter((regExp) => regExp);
         return boldRegExps.join("|");
     }
 
-    regExpBits() {
-        if (this.negate)
-            return [];
+    regExpBits(inNegatedGroup = false) {
         let bits = [];
         for (let term of this.terms) {
-            bits = bits.concat(term.regExpBits());
+            bits = bits.concat(term.regExpBits(this.negate !== inNegatedGroup));
         }
         return bits;
+    }
+
+    canWeightByRelevance(inNegatedGroup = false) {
+        for (let term of this.terms) {
+            if (term.canWeightByRelevance(this.negate !== inNegatedGroup)) // !== functions as xor
+                return true;
+        }
+        return false;
     }
 
     toString() {
@@ -456,7 +493,7 @@ export class SearchQuery {
         this.searcher = groupStack[0];
 
         // 3. Construct the regex to match bold text.
-        let textMatchItems = this.searcher.boldTextMatcher;        
+        let textMatchItems = this.searcher.boldTextMatcher();        
         debugLog("textMatchItems",textMatchItems);
         if (textMatchItems)
             this.boldTextRegex = new RegExp(textMatchItems,"gi");
@@ -519,6 +556,9 @@ function clearSearchResults(message) {
         messageFrame.style.display = "block";
     } else
         messageFrame.style.display = "none";
+    try {
+        lucide.createIcons(lucide.icons);
+    } catch (err) { }
 }
 
 function displaySearchResults(message,searchResults) {
@@ -591,10 +631,12 @@ class Searcher {
         this.items = database.searches[this.code].items;
     }
 
-    search(searchQuery) {
+    search(searchQuery,items = null) {
         debugLog(this.name,"search.");
-        this.query = searchQuery
-        this.foundItems = searchQuery.filterItems(this.items);
+        this.query = searchQuery;
+        if (!items)
+            items = this.items;
+        this.foundItems = searchQuery.filterItems(items);
         if (this.subitemFilter) {
             let prevMainCode = "";
             this.foundItems = this.foundItems.filter(item => {
@@ -1032,11 +1074,13 @@ export class ExcerptSearcher extends PagedSearcher {
         }
     }
 
-    search(searchQuery) {
+    search(searchQuery,items = null) {
         // Sort the results after searching
-        super.search(searchQuery);
+        super.search(searchQuery,items);
         let params = frameSearch();
-        if (!(params.has("featured") || params.has("relevant")))
+        let relevant = bool(params.get("relevant"));
+        let featured = bool(params.get("featured"));
+        if (!(featured || relevant))
             return;
 
         let matcher = new RelevanceWeighter(searchQuery)
@@ -1045,7 +1089,7 @@ export class ExcerptSearcher extends PagedSearcher {
             item.searchExplanation = "";
         }
 
-        if (params.has("featured")) {
+        if (featured) {
             let fTagWeights = {
                 "searchedFTag": 900,
                 "otherFTag": 100
@@ -1054,13 +1098,13 @@ export class ExcerptSearcher extends PagedSearcher {
                 if (!item.sortBlob.fTag)
                     continue;
                 let explanationBits = [];
-                let commonWordWeight = params.has("relevant") ? 0 : 0.5;
+                let commonWordWeight = relevant ? 0 : 0.5;
                 item.searchWeight += fTagWeights["searchedFTag"] * matcher.weightedMatch(item.sortBlob.fTag.blob,commonWordWeight);
                 if (matcher.explanation && DEBUG)
                     explanationBits.push(`(${matcher.explanation})*${fTagWeights.searchedFTag}`);
                 // If we are sorting by featured only or a search term matches one of the fTags,
                 // prioritize excerpts which have more fTags.
-                if ((!params.has("relevant") || item.searchWeight)) {
+                if ((!relevant || item.searchWeight)) {
                     item.searchWeight += item.sortBlob.fTag.count * fTagWeights["otherFTag"];
                     if (matcher.explanation && DEBUG)
                         explanationBits.push(`${item.sortBlob.fTag.count}O*${fTagWeights["otherFTag"]}`)
@@ -1069,7 +1113,7 @@ export class ExcerptSearcher extends PagedSearcher {
                     item.searchExplanation = `fTag:[${explanationBits.join(" + ")}]`;
             }
         }
-        if (params.has("relevant")) {
+        if (relevant) {
             let searchWeights = {
                 "qTag": 7.0,
                 "aTag": 2.0,
@@ -1118,7 +1162,9 @@ export class ExcerptSearcher extends PagedSearcher {
         let lastSession = null;
 
         let params = frameSearch();
-        let headerlessFormat = params.has("featured") || params.has("relevant");
+        let relevant = bool(params.get("relevant"));
+        let featured = bool(params.get("featured"));
+        let headerlessFormat = relevant || featured;
 
         if (headerlessFormat)
             bits.push("<hr>")
@@ -1127,7 +1173,7 @@ export class ExcerptSearcher extends PagedSearcher {
 
         let displayItems = this.foundItems.slice(startItem,endItem);
         let insideFeaturedBlock = false;
-        if (params.has("featured") && this.foundItems[startItem].sortBlob.fTag) {
+        if (featured && this.foundItems[startItem].sortBlob.fTag && startItem === 0) {
             let featuredCount = 0;
             while ((featuredCount < displayItems.length) && displayItems[featuredCount].sortBlob.fTag) {
                 featuredCount += 1;
@@ -1256,7 +1302,7 @@ function removeFilter(clickEvent) {
     }
 
     let params = frameSearch();
-    let nextFilter = 2;
+    let nextFilter = filterNumber + 1;
     let filterStr;
     while (filterStr = params.get(`filter${nextFilter}`)) {
         params.set(`filter${nextFilter - 1}`,filterStr);
@@ -1267,6 +1313,16 @@ function removeFilter(clickEvent) {
     history.pushState({},"",location.href); // First push a new history frame
     setFrameSearch(params); // Then replace the history with the search query
     searchFromURL();
+}
+
+export function addFilter(params,newFilterStr) {
+    // Add newFilter to the existing params object, modifying it in place.
+
+    let newFilterNumber = 1;
+    while (params.get(`filter${newFilterNumber}`)) {
+        newFilterNumber += 1;
+    }
+    params.set(`filter${newFilterNumber}`,newFilterStr);
 }
 
 function parseFilters(params) {
@@ -1282,15 +1338,16 @@ function parseFilters(params) {
     return chips;
 }
 
-function loadFilters(params) {
-    // Read filters from params.
-    // Update the filters bar and return the combined filter query.
+function loadFilters(params,update=false) {
+    // Read filters from params and return the combined filter query.
+    // Optionally update the filters bar. 
 
     let queries = parseFilters(params);
-    let chips = queries.map((q,n) => `<span><span id="filter-query${n+1}"></span> <a href="#"><i class="fa fa-times" aria-hidden="true"></i></a></span>`);
     
     let filterBar = document.querySelector("div.search-filters");
-    if (filterBar) {
+    if (filterBar && update) {
+        let iconDB = gSearchDatabase.icons;
+        let chips = queries.map((q,n) => `<span>${iconDB[q.icon]} <span id="filter-query${n+1}"></span> <a href="#"><i class="fa fa-times" aria-hidden="true"></i></a></span>`);
         let filterChipBar = document.querySelector("span.search-filter-list");
         filterChipBar.innerHTML = chips.join(" ");
         queries.forEach((q,n) => {
@@ -1326,6 +1383,19 @@ function moveFiltersToSearch() {
     searchFromURL();
 }
 
+export function queryFromParams(params,updateFilters = false,includeFilters = true) {
+    // Convert URLSearchParams object (usually from frameSearch) into a string query.
+
+    let query = params.has("q") ? decodeSearchQuery(decodeURIComponent(params.get("q"))) : "";
+
+    if (includeFilters) {
+        let filter = loadFilters(params,updateFilters);
+        if (filter)
+            query = `${filter} ${query}`;
+    }
+    return query;
+}
+
 function searchFromURL() {
     // Find excerpts matching the search query from the page URL.
     try {
@@ -1334,24 +1404,28 @@ function searchFromURL() {
             return;
         }
         let params = frameSearch();
-        let query = params.has("q") ? decodeSearchQuery(decodeURIComponent(params.get("q"))) : "";
+        let query = queryFromParams(params,true,true);
+        document.getElementById("show-code-button").disabled = !params.has("filter1");
         let searchKind = params.has("search") ? decodeURIComponent(params.get("search")) : "all";
-
+        
         debugLog("Called searchFromURL. Query:",query);
-        frame.querySelector('#search-text').value = query;
-
-        let filter = loadFilters(params);
-        if (filter)
-            query = `${filter} ${query}`
+        frame.querySelector('#search-text').value = queryFromParams(params,false,false);
 
         if (!query.trim()) {
             clearSearchResults();
             return;
         }
 
-        let searchGroups = new SearchQuery(query,params.has("strict"));
+        let searchGroups = new SearchQuery(query,bool(params.get("strict")));
         debugLog(searchGroups);
-    
+
+        if (!params.get("relevant")) { // Heuristic to decide whether to sort by relevance
+            let searchByRelevance = searchGroups.searcher.canWeightByRelevance() ? "1" : "0";
+            params.set("relevant",searchByRelevance);
+            params.set("featured",searchByRelevance);
+            setFrameSearch(params);
+        }
+
         gSearchers[searchKind].search(searchGroups);
         gSearchers[searchKind].showResults();
     } catch (err) {
@@ -1373,7 +1447,7 @@ export function readSearchBar() {
     // Returns the query string corresponding to what's in the search bar right now.
 
     let searchInput = frame.querySelector('#search-text');
-    let query = searchInput.value;
+    let query = searchInput.value.trim();
     return encodeURIComponent(encodeSearchQuery(query));
 }
 
@@ -1387,6 +1461,7 @@ function searchButtonClick(searchKind) {
     let params = frameSearch();
     params.set("q",query);
     params.set("search",searchKind);
+
     history.pushState({},"",location.href); // First push a new history frame
     setFrameSearch(params); // Then replace the history with the search query
 

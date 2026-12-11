@@ -36,7 +36,7 @@ def VerseNumber(verse: str|tuple) -> int|Decimal:
 def LoadDatabase(filename: str) -> dict:
     """Read the database indicated by filename"""
 
-    with open(filename, 'r', encoding='utf-8') as file: # Otherwise read the database from disk
+    with open(filename, 'r', encoding='utf-8') as file:
         newDB = json.load(file)
     
     for x in newDB["excerpts"]:
@@ -64,14 +64,60 @@ def WriteDatabase(database: dict,filename: str):
 
     database["textSection"] = textSections
 
-def RemoveFragments(excerpts: Iterable[dict[str]]) -> Iterable[dict[str]]:
-    """Yield these excerpts but skip fragments if their source excerpt is present."""
+gBlobsLoaded = False
+def LoadBlobs() -> None:
+    """Add a blobs key to non-fragment excerpts by reading SearchDatabase.json.
+    Call this only after the Render module has completed to avoid writing these to disk."""
+
+    global gBlobsLoaded
+    if gBlobsLoaded:
+        return
+    gBlobsLoaded = True # Try only once even if we fail
+
+    filename = Utils.PosixJoin(gOptions.pagesDir,"assets","SearchDatabase.json")
+    try:
+        with open(filename,'r',encoding='utf-8') as file:
+            searchDB = json.load(file)
+    except (OSError,json.JSONDecodeError) as err:
+        Alert.error(err,"when loading",filename)
+        return
+    
+    for record in searchDB["searches"]["x"]["items"]:
+        excerptID = re.search(r'id="(.*?)"',record["html"])[1]
+        excerpt = FindExcerpt(excerptID)
+
+        if not excerpt:
+            Alert.error("Could not find",excerptID,". Run module SetupSearch to synchronize SearchDatabase.json.")
+
+        try:
+            currentBlob = 0
+            for item in Filter.AllItems(excerpt):
+                if gDatabase["kind"][item["kind"]]["category"] in ("Fragment","Audio"):
+                    continue  # Items of these kinds don't receive blobs
+                item["blob"] = record["blobs"][currentBlob]
+                currentBlob += 1
+        except IndexError:
+            Alert.error("Ran out of blobs when assigning blobs to",excerpt)
+
+        if currentBlob != len(record["blobs"]):
+            Alert.error("Excess blobs remain when assigning blobs to",excerpt)
+
+    for excerpt in RemoveFragments(gDatabase["excerpts"]):
+        if not excerpt.get("blob"):
+            Alert.error(excerpt,"was not assigned a blob. Run module SetupSearch to synchronize SearchDatabase.json.")
+
+
+def RemoveFragments(excerpts: Iterable[dict[str]],multipleFragments:bool = True) -> Iterable[dict[str]]:
+    """Yield these excerpts but skip fragments if their source excerpt is present.
+    If not multipleFragments, yield only the first fragment from an excerpt that has more than one."""
 
     lastNonFragment = ()
     for x in excerpts:
         if ParseCSV.ExcerptFlag.FRAGMENT in x["flags"]:
             if (x["event"],x["sessionNumber"],int(x["excerptNumber"])) != lastNonFragment:
                 yield x
+                if not multipleFragments:
+                    lastNonFragment = (x["event"],x["sessionNumber"],int(x["excerptNumber"]))
         else:
             yield x
             lastNonFragment = (x["event"],x["sessionNumber"],x["excerptNumber"])
@@ -158,7 +204,7 @@ def EventLink(event:str, session: int|None = None, fileNumber:int|None = None) -
 
 def ItemCitation(item: dict,htmlLink = True) -> str:
     """Return html code with the name of the event, session number, and file number.
-    item can be an event, session or excerpt"""
+    item can be an event, event section, session or excerpt"""
 
     def Link(text:str, href: str) -> str:
         "Link to href if requested, otherwise just return text."
@@ -167,8 +213,11 @@ def ItemCitation(item: dict,htmlLink = True) -> str:
         else:
             return text
 
-    event = item.get("event",item.get("code",None))
-    session = item.get("sessionNumber",None)
+    event = item.get("code",item.get("event"))
+    if "_" in event: # code = 'WR2025_S04' means an event section
+        return Link(f"{item['title']}",EventLink(item['event'],item['firstSession']))
+
+    session = item.get("sessionNumber")
 
     eventName = gDatabase["event"][event]["title"]
     if not re.search(r"[0-9]{4}",eventName):
@@ -178,7 +227,7 @@ def ItemCitation(item: dict,htmlLink = True) -> str:
     parts = [Link(eventName,EventLink(event))]
     if session:
         parts.append(Link(f"Session {session}",EventLink(event,session)))
-    excerptNumber = item.get("excerptNumber",None)
+    excerptNumber = item.get("excerptNumber")
     if excerptNumber:
         fileNumber = FragmentSource(item)["fileNumber"]
         parts.append(Link(f"Excerpt {excerptNumber}",EventLink(event,session,fileNumber)))
@@ -282,7 +331,23 @@ def IsSubtag(tag: str,superTag: str) -> bool:
     
     return False
 
+def Subtags(tag:str) -> set[str]:
+    """Returns the set of subtags of tag."""
+    tagDL = gDatabase["tagDisplayList"]
 
+    index = gDatabase["tag"][tag]["listIndex"]
+    baseLevel = tagDL[index]["level"]
+
+    subtags = set()
+    index += 1
+    while (index < len(tagDL) and tagDL[index]["level"] > baseLevel):
+        if tagDL[index]["tag"]:
+            subtags.add(tagDL[index]["tag"])
+        index += 1
+
+    return subtags
+
+    
 def TeacherLookup(teacherRef:str,teacherDictCache:dict = {}) -> str|None:
     "Search for a tag based on any of its various names. Return the base tag name."
 
@@ -449,7 +514,7 @@ def ExcerptNumberCode(excerpt:dict|None = None, event:str = "", session:int|None
     return outputStr
 
 def ParseItemCode(itemCode:str) -> tuple[str,int|None,int|None]:
-    "Parse an item code into (eventCode,session,fileNumber). If parsing fails, return ("",None,None)."
+    """Parse an item code into (eventCode,session,fileNumber). If parsing fails, return ("",None,None)."""
 
     m = re.match(r"([^_]*)(?:_S([0-9]+))?(?:_F([0-9]+))?",itemCode)
     session = None

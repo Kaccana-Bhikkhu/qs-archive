@@ -139,7 +139,7 @@ def CheckEvents() -> None:
             if s["filename"]:
                 try:
                     audioSources[s["filename"]].append(ToTimeDelta(s.get("sessionStart",0)))
-                except err as Mp3CutError:
+                except Mp3CutError as err:
                     Alert.error(err,"when parsing Session start in",s)
         
         for filename,times in audioSources.items():
@@ -327,7 +327,6 @@ def CheckFlags() -> None:
         FLAG.PLURAL: {kind for kind in kindDB if re.search(r"[ {]s[ }]",MergedForms(kind))},
         FLAG.UNQUOTE: {kind for kind in kindDB if "“" in MergedForms(kind)},
         FLAG.RELATIVE_AUDIO: {"Cut audio","Fragment","Main fragment"},
-        FLAG.NO_TAGS: {kind for kind in kindDB if kindDB[kind]["expectsTags"]},
         FLAG.UNNAMED_SPEAKER: {kind for kind in kindDB if kindDB[kind]["indirectSpeech"]}
     }
 
@@ -354,7 +353,7 @@ def CheckTags() -> None:
     """Check that all items expecting tags have them. Raise a caution if there are unsorted tags."""
     for x in gDatabase["excerpts"]:
         for item in Filter.AllItems(x):
-            if gDatabase["kind"][item["kind"]]["expectsTags"] and not item.get("tags") and ParseCSV.ExcerptFlag.NO_TAGS not in item["flags"]:
+            if gDatabase["kind"][item["kind"]]["expectsTags"] and not item.get("tags") and ParseCSV.ExcerptFlag.NO_CHECK not in item["flags"]:
                 Alert.notice(item,"expects tags but doesn't have any.")
 
     unsortedTags = gDatabase["tag"].get("New unsorted tags",None)
@@ -413,7 +412,9 @@ def CheckIndirectSpeech() -> None:
             firstTag = item["tags"][0] if item["tags"] else "<no tags>"
             quotedTeacher = Database.TeacherLookup(firstTag)
             if quotedTeacher:
-                if ParseCSV.ExcerptFlag.UNNAMED_SPEAKER not in item["flags"]:
+                if ParseCSV.ExcerptFlag.UNNAMED_SPEAKER in item["flags"]:
+                   Alert.notice(item,"has flag UNNAMED_SPEAKER ('q'). The first tag should not be a teacher.")
+                else:
                     name = gDatabase["teacher"][quotedTeacher]["attributionName"]
                     if name not in item["text"]:
                         Alert.notice(item,"should credit",repr(name))
@@ -421,6 +422,28 @@ def CheckIndirectSpeech() -> None:
                 if not Database.IsSubtag(firstTag,"Teachers"):
                     Alert.notice("The first tag",repr(firstTag),"is not a person indirect speech",item)
 
+def CheckResponses() -> None:
+    """Response annotations should come immediately after the item they respond to and should be one indentation level higher."""
+    for x in gDatabase["excerpts"]:
+        if "n" in x["flags"]:
+            continue
+        items = list(Filter.AllItems(x))
+        for n,item in enumerate(items):
+            if item["kind"] == "Response":
+                itemLevel = item.get("indentLevel",0)
+                # Search for what item responded to
+                for candidate in reversed(items[0:n]):
+                    if gDatabase["kind"][candidate["kind"]]["category"] in ("Audio","Attribution","References"):
+                        continue
+                    if candidate["kind"] == "Note":
+                        continue
+                    candidateLevel = candidate.get("indentLevel",0)
+                    if candidateLevel == itemLevel - 1: # We have found what item refers to
+                        break
+                    if candidateLevel == itemLevel:
+                        if candidate["kind"] != "Response": # Skip past other responses
+                            Alert.caution(x,"has responses with unexpected indentation. Flag this excerpt 'n' if this is intended.")
+                            break
 
 def CheckFTagOrder() -> None:
     """Print alerts when there is ambiguity sorting featured excerpts."""
@@ -600,6 +623,7 @@ def main() -> None:
     CheckTags()
     CheckRelatedTags()
     CheckIndirectSpeech()
+    CheckResponses()
     CheckFTagOrder()
     LogReviewedFTags()
     NeedsAudioEditing()

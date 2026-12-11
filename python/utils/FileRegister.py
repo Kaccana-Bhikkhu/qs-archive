@@ -25,9 +25,14 @@ class Status(Enum):
 
 Record = TypedDict("Record",{"_status": Status,"_modified": datetime})
 """Stores the information about a file. The elements requred by FileRegister are:
-_status: the file status as described above
+_status: the file status as described above relative to the cache stored on disk;
+    if one registers a file twice with the same record, its status will remain UPDATED 
 _modified: the date/time the file was last modified or registered
 """
+
+def MergeStatus(s1: Status,s2: Status) -> Status:
+    "Return the more significant status."
+    return s1 if s1.value >= s2.value else s2
 
 DATETIME_FORMAT = "%Y-%m-%d %H:%M:%S.%f"
 
@@ -129,7 +134,7 @@ class FileRegister():
             self.record[fileName] = recordData
             self.UpdateModifiedDate(fileName)
         
-        self.record[fileName]["_status"] = returnValue
+        self.record[fileName]["_status"] = MergeStatus(self.record[fileName].get("_status",Status.STALE),returnValue)
         return returnValue
 
     def UpdateModifiedDate(self,fileName) -> None:
@@ -220,6 +225,8 @@ class HashWriter(FileRegister):
     disk only if the md5 hash has changed."""
     defaultMode: Write              # Default writing mode
 
+    KEYS = ("_status","_modified","md5") # The reserved keys used by this class
+
     def __init__(self,basePath: str,cacheFile: str = "HashCache.json",exactDates = False,defaultMode = Write.DESTINATION_CHANGED):
         super().__init__(basePath,cacheFile,exactDates)
         self.defaultMode = defaultMode
@@ -227,7 +234,7 @@ class HashWriter(FileRegister):
     def __enter__(self) -> HashWriter:
         return self
 
-    def _UpdateFile(self,fileName: str,newHash: str,writeFunction: Callable[[],None],mode:Write|None = None) -> Status:
+    def _UpdateFile(self,fileName: str,newHash: str,writeFunction: Callable[[],None],mode:Write|None = None,metadata: dict[str] = {}) -> Status:
         """Abstract function which implements the file update logic.
         Determine whether fileName needs to be updated, given newHash and mode.
         If so, call writeFunction to update the file on disk.
@@ -250,7 +257,7 @@ class HashWriter(FileRegister):
                     self.record[fileName]["_status"] = Status.BLOCKED
                     return Status.BLOCKED
 
-        newRecord = {"md5":newHash}
+        newRecord = metadata | {"md5":newHash}
         status = self.Register(fileName,newRecord)
         if mode == Write.DESTINATION_CHANGED and updatedOnDisk:
             status = Status.UPDATED
@@ -269,7 +276,7 @@ class HashWriter(FileRegister):
         
         return status
 
-    def WriteBinaryFile(self,fileName: str,fileContents: bytes,mode:Write|None = None) -> Status:
+    def WriteBinaryFile(self,fileName: str,fileContents: bytes,mode:Write|None = None,metadata: dict[str] = {}) -> Status:
         """Write binary data to fileName if the stored hash differs from fileContents."""
         
         fullPath = posixpath.join(self.basePath,fileName)
@@ -280,14 +287,14 @@ class HashWriter(FileRegister):
                 file.write(fileContents)
 
         newHash = hashlib.md5(fileContents,usedforsecurity=False).hexdigest()
-        return self._UpdateFile(fileName,newHash,WriteBinary,mode)
+        return self._UpdateFile(fileName,newHash,WriteBinary,mode,metadata)
 
-    def WriteTextFile(self,fileName: str,fileContents: str,mode:Write|None = None) -> Status:
+    def WriteTextFile(self,fileName: str,fileContents: str,mode:Write|None = None,metadata: dict[str] = {}) -> Status:
         """Write text fileContents to fileName in utf-8 encoding if the stored hash differs."""
 
         fileContents += "\n" # Append a newline to mimic printing the string.
         utf8Encoded = fileContents.encode("utf-8")
-        return self.WriteBinaryFile(fileName,utf8Encoded,mode)
+        return self.WriteBinaryFile(fileName,utf8Encoded,mode,metadata)
     
     def DownloadFile(self,fileName: str,url: str,mode:Write|None = None,retries: int = 2) -> Status:
         """Download file contents from url; update the file on disk only if the md5 checksum differs.
@@ -353,3 +360,17 @@ class HashWriter(FileRegister):
 
         return deleteCount
                      
+    def GetMetadata(self,fileName: str) -> dict:
+        """Returns any metadata associated with fileName."""
+        data = copy.copy(self.record[fileName])
+        for key in HashWriter.KEYS:
+            data.pop(key)
+        return data
+
+    def SetMetadata(self,fileName: str,data: dict[str]) -> None:
+        """Overwrites the metadata associated with fileName; pass data = {} to delete all metadata."""
+        if fileName not in self.record:
+            raise KeyError(f"HashWriter: No such record '{fileName}'")
+        newRecord = data | {key:self.record[fileName][key] for key in HashWriter.KEYS}
+        self.Register(fileName,newRecord)
+

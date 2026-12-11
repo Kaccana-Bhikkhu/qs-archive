@@ -11,7 +11,7 @@ const errorPage = "./about/Page-Not-Found.html";
 const PATH_PART = /[^#?]*/;
 const SEARCH_PART = /\?[^#]*/;
 
-const DEBUG = true;
+const DEBUG = false;
 if (DEBUG) 
 	globalThis.debugLog = console.log.bind(window.console)
 else 
@@ -179,7 +179,9 @@ export function configureLinks(frame,url) {
 			return;
 		}
 
-		if (href.startsWith("#")) {
+		// Scroll to bookmarks within this page without reloading
+		if (href.startsWith("#") || href.startsWith(url + "#")) {
+			href = href.replace(/^[^#]*/,"");
 			let noBookmark = decodeURIComponent(locationNoQuery.href).split("#").slice(0,2).join("#");
 			el.href = noBookmark+href;
 			el.addEventListener("click", (event) => {
@@ -190,7 +192,7 @@ export function configureLinks(frame,url) {
 					bookmarkedItem.scrollIntoView();
 				}
 			});
-		} else {
+		} else if (!el.classList.contains("search-within")) { // loadHomepage() configures search-within links
 			let url = href;
 			let newLocation = new URL(locationNoQuery);
 			newLocation.hash = "#" + url;

@@ -1,11 +1,12 @@
 // homepage.js scripts the pages homepage.html and search/Featured.html
 // Both pages rely on ./assets/FeaturedDatabase.json
 
-import {configureLinks, openLocalPage, framePage, loadDatabase, getDatabase} from './frame.js';
+import {configureLinks, openLocalPage, framePage, loadDatabase, frameSearch} from './frame.js';
 import './autoComplete.js';
-import {SearchQuery,gSearchers,loadSearchDatabase,encodeSearchQuery} from './search.js';
+import {SearchQuery,gSearchers,loadSearchDatabase,encodeSearchQuery,addFilter,queryFromParams} from './search.js';
+import {bool} from './toggle-view.js';
 
-const DEBUG = true;
+const DEBUG = false;
 const PEEK_FUTURE = false;
 
 let gHomepageDatabase = null; // Featured excerpt html to display on the homepage, loaded from assets/FeaturedDatabase1_.json
@@ -331,9 +332,14 @@ export async function loadHomepage(loadedFrame) {
     try {
          lucide.createIcons(lucide.icons);
     } catch (err) { }
+
+    document.querySelector("a.search-within")?.addEventListener("click",(event) => {
+        event.preventDefault();
+        searchWithinThisPage();
+    });
 }
 
-function dropdownMenuClick(clickedItem) {
+function dropdownMenuClick(clickedItem,altKey = false) {
     // Toggle the menu item clicked (a div.dropdown element)
     // Close all other menus; clickedItem === null closes all menus.
     gNavBar.querySelectorAll('.dropdown').forEach(function(dropdownMenu) {
@@ -343,25 +349,19 @@ function dropdownMenuClick(clickedItem) {
             dropdownMenu.classList.remove('menu-open');
     });
 
-    // The same for the floating search bar
-    let searchBar = document.querySelector('.floating-search');
+    // The same for the floating search window
+    let searchWindow = document.querySelector('.floating-search');
     if (clickedItem === document.getElementById('nav-search-icon')) {
-        searchBar.classList.toggle('active');
+        searchWindow.classList.toggle('active');
     } else
-        searchBar.classList.remove('active');
-    if (searchBar.classList.contains('active')) {
-        let searchBar = document.getElementById('floating-search-input');
-        searchBar.focus();
-        searchBar.value = gQuery;
-        loadSearchDatabase(); // load the search database in preparation for displaying how many excerpts we've found
-        if (searchBar.value.trim()) // If the search bar contains text, display the auto complete menu
-            setTimeout(function() {
-                gAutoComplete.start();
-                countFoundExcerpts();
-            },200);
+        searchWindow.classList.remove('active');
+    if (searchWindow.classList.contains('active')) {
+        if (altKey)
+            searchWithinThisPage();
+        else
+            showFloatingSearch();
     } else {
-        document.getElementById('floating-search-input').blur();
-        displayExcerptCount(0);
+        closeFloatingSearch();
     }
     
     // and the Abhayagiri nav menu
@@ -408,21 +408,19 @@ function setupNavMenuTriggers() {
     });
 
     // Clicking the search button toggles the floating search bar
-    document.getElementById('nav-search-icon').addEventListener('click', function() {
-        if (!gAutoComplete)
-            setupAutoComplete();
-        dropdownMenuClick(this);
+    document.getElementById('nav-search-icon').addEventListener('click', function(event) {
+        dropdownMenuClick(this,event.altKey);
     });
     // Handle clicking the search button
     document.getElementById('floating-search-go').addEventListener('click', function(event) {
         let inputBox = document.getElementById('floating-search-input');
         inputBox.blur();
-        let searchQuery = encodeURIComponent(encodeSearchQuery(inputBox.value));
+        let searchText = inputBox.value;
         inputBox.value = "";
         gQuery = "";
-        debugLog('Search bar search for',searchQuery);
+        debugLog('Search bar search for',searchText);
         event.preventDefault();
-        openLocalPage("search/Text-search.html",`q=${searchQuery}&search=all&featured&relevant`);
+        runFloatingSearch(searchText)
     });
 
     /* Uncomment this code to begin working on #113: Grid menu matching abhayagiri.org
@@ -437,10 +435,13 @@ function setupNavMenuTriggers() {
         // '/' key opens the search bar if it's not open already.
         // Don't open the search bar if an input box has focus.
         let header = document.querySelector('header');
-        if ((event.key === "/") && !header.querySelector('.floating-search.active')
+        if ((["/","?"].includes(event.key)) && !header.querySelector('.floating-search.active')
                 && document.activeElement.nodeName !== "INPUT") {
             event.preventDefault();
-            document.getElementById("nav-search-icon").click();
+            if (event.key === "/")
+                document.getElementById("nav-search-icon").click();
+            else
+                searchWithinThisPage();
         }
         // Esc key closes all menus if any are open
         if ((event.key === "Escape") && header.querySelector('.active')) {
@@ -458,16 +459,178 @@ function setupNavMenuTriggers() {
     });
 }
 
-let gAutoCompleteDatabase = {};
-let gQuery = "";
-let gAutoComplete = null;
+// Global variables used by the auto complete system
+let gAutoCompleteDatabase = {};     // The database loaded 
+let gQuery = "";                    // The query corresponding to the text currently contained in the floating search bar
+let gSearchWithinQuery = null;      // The params query we are searching within, corresponding either to the current search page query or
+                                    // the query corresponding to the current excerpt page. When non-null, clicking an autocomplete item
+                                    // will open the advanced search page with that item's query as an additional filter.
+                                    // When null, clicking an autocomplete item jumps to the corresponding html page.
+let gSearchWithinExcerpts = null;   // The excerpts found by gSearchWithinQuery (all excerpts if it's null)
+let gDropDownFilters = null;        // A Map describing the filters that (might) display in the auto complete box
+                                    // keys (str): the filter chip values in AutoCompleteDatabase.json
+                                    // values (int): the number of excerpts in gSearchWithinExcerpts this filter matches
+                                    //    null means not calculated yet
+                                    // We hide filters that match no objects
+                                    // null when gSearchQuery is null
+let gAutoComplete = null;           // The autoComplete.js object, initialized below
+const MAX_RESULTS = 15              // The maximum number of results to display
+
+export async function showFloatingSearch(query = null,searchWithin = null,placeholder = "") {
+    // Show the floating search window.
+    // query: Display this as the initial query; if null, keep what the user already typed
+    // searchWithin: see gSearchWithinQuery for the meaning of this parameter
+    // placeholder: replaces the default prompt if provided
+    // The same for the floating search window
+    
+    let searchWindow = document.querySelector('.floating-search');
+    searchWindow.classList.add('active');
+    
+    let searchBar = document.getElementById('floating-search-input');
+    if (query === null)
+        searchBar.value = gQuery;
+    else
+        searchBar.value = query;
+    gSearchWithinQuery = searchWithin;
+
+    let loader = loadSearchDatabase(); // load the search database in preparation for displaying how many excerpts we've found
+    if (!gAutoComplete)
+        setupAutoComplete();
+
+    searchBar.focus();
+    if (searchWithin) {
+        if (searchWithin.get("q").trim() || searchWithin.get("filter1"))
+            searchBar.placeholder = placeholder || "Narrow this search...";
+        else
+            searchBar.placeholder = placeholder || "Choose a search filter...";
+        let searchGroups = new SearchQuery(queryFromParams(searchWithin,false,true),bool(searchWithin.get("strict")));
+
+        await loader; // Make sure we have loaded the search database before proceeding.
+        gSearchers["x"].search(searchGroups);
+        gSearchWithinExcerpts = gSearchers["x"].foundItems;
+        if (gSearchWithinExcerpts.length === gSearchers["x"].items.length)
+            gSearchWithinExcerpts = null; // Special case for a search which finds all excerpts
+        gDropDownFilters = new Map();
+
+        let searchPageInput = document.querySelector("input#search-text");
+        if (searchPageInput) {
+            searchPageInput.value = queryFromParams(searchWithin,false,false) || "";
+        }
+    } else {
+        searchBar.placeholder = placeholder || "Search the teachings...";
+        gSearchWithinExcerpts = null;
+        gDropDownFilters = null;
+    }
+
+    if (searchBar.value.trim() || searchWithin) // If the search bar contains text, display the auto complete menu
+        setTimeout(function() {
+            gAutoComplete.start();
+            countFoundExcerpts();
+        },200);
+}
+
+export function closeFloatingSearch() {
+    // Close the floating search window.
+    let searchWindow = document.querySelector('.floating-search');
+    searchWindow.classList.remove('active');
+    document.getElementById('floating-search-input').blur();
+    displayExcerptCount(0);
+}
+
+function searchWithinThisPage() {
+    // Called when the user types '?' on any page; what we do depends on which page it is.
+
+    let page = framePage();
+    
+    if (page === "search/Text-search.html") {
+        showFloatingSearch(null,frameSearch()); // Search within the current list of found excerpts
+    } else {
+        let searchWithinLink = document.querySelector("a.search-within");
+        if (searchWithinLink) {
+            debugLog(searchWithinLink);
+            let hashRemoved = searchWithinLink.href.replace(/#[^?]*/,""); // frame.js # notation confuses the URL parser.
+            let params = new URL(hashRemoved).searchParams;
+            showFloatingSearch(null,params,"Search within " + searchWithinLink.innerText.trim());
+        } else {
+            showFloatingSearch(null,new URLSearchParams("?q=&search=all"));
+        }
+    }
+
+}
+
+function runFloatingSearch (searchText) {
+    // Called when the user clicks Search in the floating search bar.
+    searchText = searchText.trim();
+    if (gSearchWithinQuery) { // Append searchText to the existing search query
+        let existingQuery = queryFromParams(gSearchWithinQuery,false,false).trim();
+        existingQuery = [existingQuery,searchText].filter(s => s).join(" "); // don't add a space if one string is empty
+        gSearchWithinQuery.set("q",encodeURIComponent(encodeSearchQuery(existingQuery)));
+        openLocalPage("search/Text-search.html",String(gSearchWithinQuery));
+        gSearchWithinQuery = null;
+    } else { // Just open the simple search page
+        let query = encodeURIComponent(encodeSearchQuery(searchText));
+        openLocalPage("search/Text-search.html",`q=${query}&search=all`);
+    }
+}
+
+function excerptsMatchingItem(autoCompleteEntry,cacheOnly = false) {
+    // Returns the number of excerpts that match this chip in the current search within environement.
+    // If cacheOnly, do not run any new calculations
+
+    if (!gSearchWithinExcerpts) // null when we are searching within all excerpts
+        return autoCompleteEntry.excerptCount;
+    let queryText = autoCompleteEntry.chip.split("_",4)[3]; // The last part of the chip is the query text
+    if (gDropDownFilters.get(queryText) === undefined && !cacheOnly) {
+        let searchQuery = new SearchQuery(queryText);
+        gSearchers["x"].search(searchQuery,gSearchWithinExcerpts);
+        gDropDownFilters.set(queryText,gSearchers["x"].foundItems.length); // Cache the found item count
+    }
+    return gDropDownFilters.get(queryText);
+}
+
+function calcExcerptsMatchingItems(entries,timeout) {
+    // Call excerptsMatchingItems on all items in entries. This caches the values of that function for later use.
+    // Throw a "Timeout" exception if more than timeout milliseconds pass during the exceution and we have
+    // already found enough items to populate the list.
+    // Return the number of entries with unique search queries.
+
+    let start = performance.now();
+    let uniqueQueries = new Set();
+    for (let entry of entries) {
+        if (excerptsMatchingItem(entry))
+            uniqueQueries.add(entry.chip.split("_",4)[3]);
+        if ((performance.now() - start) > timeout && uniqueQueries.size >= MAX_RESULTS)
+            throw Error(`Timeout - ${uniqueQueries.size} found.`);
+    }
+    return uniqueQueries.size;
+}
+
+let gItemMatchingCallbackRef = 0; // The reference number used for this callback function
+function calcMatchingItemsCallback(entries) {
+    // Continue calculating matching items asynchronously using a series of callbacks until finished.
+
+    let matchingItems;
+    try {
+        matchingItems = calcExcerptsMatchingItems(entries,300);
+    } catch (err) {
+        if (err.message.startsWith("Timeout")) { // Continue the calculation with another callback if it hasn't completed.
+            gItemMatchingCallbackRef = window.setTimeout(calcMatchingItemsCallback,100,entries);
+            matchingItems = err.message.match(/[0-9]+/)[0];
+            document.getElementById("autocomplete-total-items").innerText = matchingItems + "+";
+            return;
+        } else
+            throw(err);
+    }
+    gItemMatchingCallbackRef = 0;
+    document.getElementById("autocomplete-total-items").innerText = String(matchingItems);
+}
 
 function setupAutoComplete() {
     // Code to configure floating menu autocomplete functionality
     // See https://tarekraafat.github.io/autoComplete.js/#/usage for details
     gAutoComplete = new autoComplete({
         selector: "#floating-search-input",
-        placeHolder: "Search the teachings...",
+        //placeHolder: "Search the teachings...",
         diacritics: true, // Don't be picky about diacritics
         data: {
             src: async () => {
@@ -484,27 +647,63 @@ function setupAutoComplete() {
             filter: (results) => {
                 // Filter entries that link to the same file
                 let links = new Set();
-                return results.filter((item) => {
-                    if (item.key === "number" && item.value.number !== gQuery)
-                        return false; // Number search must match exactly
-                    if (links.has(item.value.link))
-                        return false; // Remove items that link to identical pages
-                    links.add(item.value.link);
-                    return true;
+                let filtered = results.filter((item) => {
+                    return !(item.key === "number" && item.value.number !== gQuery); // Number search must match exactly
                 });
+                if (gSearchWithinQuery) {
+                    if (gItemMatchingCallbackRef) {
+                        window.clearTimeout(gItemMatchingCallbackRef);
+                        gItemMatchingCallbackRef = 0;
+                    }
+                    filtered = filtered.filter((item) => item.value.chip); // Remove page-only items
+                    let items = filtered.map((item) => item.value);
+                    try { // Run a potentially long calculation to cache the matching item counts
+                        calcExcerptsMatchingItems(items,300);
+                    } catch (err) {
+                        if (err.message.startsWith("Timeout")) {
+                            gItemMatchingCallbackRef = window.setTimeout(calcMatchingItemsCallback,100,items);
+                        } else
+                            throw(err);
+                    }
+                    filtered = filtered.filter((item) => {
+                        if (!excerptsMatchingItem(item.value,true))
+                            return false; // Don't display filters which match no excerpts
+                        let query = item.value.chip.split("_",4)[3];
+                        if (links.has(query))
+                            return false; // Remove items with identical queries
+                        links.add(query);
+                        return true;
+                    });
+                } else {
+                    filtered = filtered.filter((item) => {
+                        if (!item.value.link)
+                            return false; // Remove filter-only items
+                        if (links.has(item.value.link))
+                            return false; // Remove items that link to identical pages
+                        links.add(item.value.link);
+                        return true;
+                    });
+                }
+                debugLog(filtered.length,"items in the menu.");
+                return filtered;
             },
         },
         submit: true,
         query: (input) => {
             // Don't search if the input contains blob control characters not used for other purposes
-            if (/[\]\[(){}<>&^#]/.test(input)) {
+            if (/[\]\[(){}<>&^#$%]/.test(input)) {
                 gQuery = "";
                 return "";
             }
 
             input = input.replace(/^\s+/,""); // Strip leading whitespace
             input = input.replace(/\s+/," ") // Convert all whitespace to single spaces
-            input = input.trim() ? input : ""; // Don't search if it's only whitespace
+            if (!input.trim()) {
+                if (gSearchWithinQuery)
+                    input = " " // Show examples immediately if we're applying filters
+                else
+                    input = input.trim() ? input : ""; // Otherwise don't display the autocomplete menu unless there's input
+            }
             gQuery = input;
             return input;
         },
@@ -512,11 +711,16 @@ function setupAutoComplete() {
             highlight: true
         },
         resultsList: {
-            maxResults: 15,
+            maxResults: MAX_RESULTS,
             element: (list,data) => {
-                if (data.results.length < data.matches.length) {
+                let listLength = "";
+                if (data.results.length < data.matches.length || gItemMatchingCallbackRef)
+                    listLength = String(data.matches.length);
+                if (gItemMatchingCallbackRef) // We are in process of calculating the whole list
+                    listLength += "+";
+                if (listLength) {
                     const info = document.createElement("p");
-                    info.innerHTML = `Showing <b>${data.results.length}</b> out of <b>${data.matches.length}</b> results`;
+                    info.innerHTML = `Showing <b>${data.results.length}</b> out of <b id="autocomplete-total-items">${listLength}</b> results`;
                     list.append(info);
                 }
                 try {
@@ -534,7 +738,12 @@ function setupAutoComplete() {
                     inputBox.blur();
                     inputBox.value = "";
                     gQuery = "";
-                    openLocalPage(selection.link)
+                    if (gSearchWithinQuery) {
+                        addFilter(gSearchWithinQuery,encodeURIComponent(encodeSearchQuery(selection.chip)));
+                        openLocalPage("search/Text-search.html",String(gSearchWithinQuery));
+                        gSearchWithinQuery = null;
+                    } else
+                        openLocalPage(selection.link);
                 },
             }
         },
@@ -545,12 +754,23 @@ function setupAutoComplete() {
                 // Modify Results Item Content
                 let matchText = data.key === "number" ? data.value.short : data.match;
                 let icon = data.value.icon;
+                let dimmed = false;
                 if (icon && !icon.match("<"))
                     icon = `<i data-lucide="${icon}"></i>`
                 let suffix = data.value.suffix;
-                if (data.value.excerptCount)
-                    suffix += ` (${data.value.excerptCount})`;
-                item.innerHTML = `${icon} ${matchText} ${suffix}`;
+                if (gSearchWithinQuery) {
+                    let matchingExcerpts = excerptsMatchingItem(data.value);
+                    suffix += ` (${matchingExcerpts})`;
+                    if (gSearchWithinExcerpts && (matchingExcerpts === gSearchWithinExcerpts.length))
+                        dimmed = true;
+                } else {
+                    if (data.value.excerptCount)
+                        suffix += ` (${data.value.excerptCount})`;
+                }
+                let entryHtml = `${icon} ${matchText} ${suffix}`;
+                if (dimmed)
+                    entryHtml = `<span class="dimmed">${entryHtml}</span>`
+                item.innerHTML = entryHtml;
             },
             highlight: true,
         }
@@ -599,9 +819,13 @@ function countFoundExcerpts() {
         displayExcerptCount(0);
         return;
     }
-    let searchGroups = new SearchQuery(query);
-    gSearchers["x"].search(searchGroups);
-    displayExcerptCount(gSearchers["x"].foundItems.length);
+    try {
+        let searchGroups = new SearchQuery(query);
+        gSearchers["x"].search(searchGroups,gSearchWithinExcerpts ? gSearchWithinExcerpts : gSearchers["x"].items);
+        displayExcerptCount(gSearchers["x"].foundItems.length);
+    } catch (err) {
+        displayExcerptCount(0);
+    }
 }
 
 function moveToNewParent(oldParent,newParent) {
