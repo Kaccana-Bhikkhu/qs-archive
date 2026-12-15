@@ -298,8 +298,12 @@ class PageDesc(Renderable):
     def HasSection(self,sectionName: int|str) -> bool:
         return bool(self.section.get(sectionName,False))
 
-    def AppendContent(self,content: str|Renderable,section:int|str|None = None,newSection:bool = False,overwrite:bool = False,joinChar:str|None = None) -> int|str|None:
-        """Append html content to the specified section. Return the name of the section that was added to."""
+    def AppendContent(self,content: str|Renderable,section:int|str|None = None,newSection:bool = None,overwrite:bool = False,joinChar:str|None = None) -> int|str|None:
+        """Append html content to the specified section. Return the name of the section that was added to.
+        newSection: None - create new sections when this has no effect on the final output (slight speed benefit);
+                    True - always create new sections;
+                    False - never create new sections.
+        """
         if newSection:
             self.BeginNewSection()
         if not content:
@@ -318,7 +322,7 @@ class PageDesc(Renderable):
         canMerge = type(existingSection) == str and type(content) == str
         if joinChar is None:
             joinChar = self.specialJoinChar.get(section,self.defaultJoinChar)
-        if canMerge and joinChar != self.defaultJoinChar:
+        if canMerge and (joinChar != self.defaultJoinChar or newSection is False):
             self.section[section] = joinChar.join([existingSection,content])
             return section
         elif type(section) == int:

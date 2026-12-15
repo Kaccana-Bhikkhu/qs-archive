@@ -152,6 +152,15 @@ class Tag(Filter):
     def __init__(self,passTags:str|Iterable[str]) -> None:
         super().__init__()
         self.passTags = FrozenSet(passTags)
+
+    @staticmethod
+    def SubtagFilter(tag: str) -> Tag|None:
+        """If tag has subtags, return a filter that passes tag and its subtags.
+        Return None if tag does not have subtags."""
+
+        subtags = Database.Subtags(tag)
+        subtags.add(tag)
+        return Tag(subtags) if len(subtags) > 1 else None
     
     def Match(self, item: dict) -> bool:
         for i in AllItems(item):

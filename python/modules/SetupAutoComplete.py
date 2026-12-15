@@ -122,11 +122,9 @@ def SubtagQueryEntry(tag: str,tagEntry:Entry) -> Iterable[AutoCompleteEntry]:
     """Return a filter-only entry which matches tag and all subtags.
     tagEntry is the entry generated for the tag so we can copy its form exactly."""
 
-    subtags = Database.Subtags(tag)
-    if not subtags:
+    tagFilter = Filter.Tag.SubtagFilter(tag)
+    if not tagFilter:
         return
-    subtags.add(tag)
-    tagFilter = Filter.Tag(subtags)
     filterFound = list(tagFilter(Database.RemoveFragments(gDatabase["excerpts"])))
     filterCount = len(filterFound)
 
@@ -140,8 +138,9 @@ def SubtagQueryEntry(tag: str,tagEntry:Entry) -> Iterable[AutoCompleteEntry]:
         print("tag - regexp = ",filterFound - regexpFound)
         print("regep - tag = ",regexpFound - filterFound) """
 
-    subtagDesc = f" and its {len(subtags) - 1} subtags" if len(subtags) > 2 else "subtag"
-    if len(subtags) <= 20: # Too many tags and the search engine starts glitching; regexps are faster and seem to always work.
+    subtagCount = len(tagFilter.passTags) - 1
+    subtagDesc = f" and its {subtagCount} subtags" if subtagCount > 1 else " and its subtag"
+    if subtagCount <= 19: # Too many tags and the search engine starts glitching; regexps are faster and seem to always work.
         yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = subtagDesc,query = tagFilter.Query(),icon="tags",excerptCount=filterCount)
     else:
         yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = subtagDesc,regexp=tagFilter.Query(Filter.QueryType.REGEXP),icon="tags")
@@ -328,7 +327,7 @@ def BookEntries() -> Iterable[AutoCompleteEntry]:
 
 @lru_cache(maxsize=None)
 def SearchChips() -> dict[str,str]:
-    """Read the """
+    """Create a dictionary of search chips from the page hash database."""
 
     pageChips = {}
     with HashWriter(gOptions.pagesDir,"assets/HashCache.json",exactDates=True) as pageDatabase:

@@ -714,15 +714,6 @@
     "chip": "tag_Right Effort__[Right Effort]"
   },
   {
-    "short": "Right Effort (sammā-vāyāma)",
-    "chip": "tags_Right Effort (sammā-vāyāma)subtag__[Right Effort]",
-    "long": "",
-    "number": "",
-    "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
-    "excerptCount": 155
-  },
-  {
     "short": "Right Mindfulness (sammā-sati)",
     "link": "clusters/right-mindfulness.html",
     "long": "",
@@ -1752,11 +1743,11 @@
   },
   {
     "short": "Environment",
-    "chip": "tags_Environmentsubtag__|([Environment] [Weather])",
+    "chip": "tags_Environment and its subtag__|([Environment] [Weather])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 49
   },
   {
@@ -2680,11 +2671,11 @@
   },
   {
     "short": "Association with people of integrity (sappurisasaṃseva)",
-    "chip": "tags_Association with people of integrity (sappurisasaṃseva)subtag__|([Association with people of integrity] [Spiritual friendship])",
+    "chip": "tags_Association with people of integrity (sappurisasaṃseva) and its subtag__|([Association with people of integrity] [Spiritual friendship])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 113
   },
   {
@@ -3577,11 +3568,11 @@
   },
   {
     "short": "Ceremony/ritual",
-    "chip": "tags_Ceremony/ritualsubtag__|([Ceremony/ritual] [Pūjā])",
+    "chip": "tags_Ceremony/ritual and its subtag__|([Ceremony/ritual] [Pūjā])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 37
   },
   {
@@ -3715,11 +3706,11 @@
   },
   {
     "short": "Stupas/monuments (thūpaṃ)",
-    "chip": "tags_Stupas/monuments (thūpaṃ)subtag__|([Ajahn Chah Stupa] [Stupas/monuments])",
+    "chip": "tags_Stupas/monuments (thūpaṃ) and its subtag__|([Ajahn Chah Stupa] [Stupas/monuments])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 13
   },
   {
@@ -4029,11 +4020,11 @@
   },
   {
     "short": "Mantra",
-    "chip": "tags_Mantrasubtag__|([Buddho mantra] [Mantra])",
+    "chip": "tags_Mantra and its subtag__|([Buddho mantra] [Mantra])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 37
   },
   {
@@ -4483,11 +4474,11 @@
   },
   {
     "short": "Stories",
-    "chip": "tags_Storiessubtag__|([Jātaka Tales] [Stories])",
+    "chip": "tags_Stories and its subtag__|([Jātaka Tales] [Stories])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 16
   },
   {
@@ -4532,11 +4523,11 @@
   },
   {
     "short": "Dhamma books",
-    "chip": "tags_Dhamma bookssubtag__|([Dhamma books] [Free distribution])",
+    "chip": "tags_Dhamma books and its subtag__|([Dhamma books] [Free distribution])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 62
   },
   {
@@ -7381,11 +7372,11 @@
   },
   {
     "short": "History/Western Buddhism",
-    "chip": "tags_History/Western Buddhismsubtag__|([History/Western Buddhism] [History/Western Buddhist monasticism])",
+    "chip": "tags_History/Western Buddhism and its subtag__|([History/Western Buddhism] [History/Western Buddhist monasticism])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 29
   },
   {
@@ -7803,11 +7794,11 @@
   },
   {
     "short": "Hinduism",
-    "chip": "tags_Hinduismsubtag__|([Advaita Vedanta] [Hinduism])",
+    "chip": "tags_Hinduism and its subtag__|([Advaita Vedanta] [Hinduism])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 22
   },
   {
@@ -8029,11 +8020,11 @@
   },
   {
     "short": "Lodging (senāsana)",
-    "chip": "tags_Lodging (senāsana)subtag__|([Building projects] [Lodging])",
+    "chip": "tags_Lodging (senāsana) and its subtag__|([Building projects] [Lodging])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 76
   },
   {
@@ -8136,11 +8127,11 @@
   },
   {
     "short": "Ordination (upasampadā)",
-    "chip": "tags_Ordination (upasampadā)subtag__|([Ordination] [Temporary ordination])",
+    "chip": "tags_Ordination (upasampadā) and its subtag__|([Ordination] [Temporary ordination])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 69
   },
   {
@@ -8411,11 +8402,11 @@
   },
   {
     "short": "Monastic titles",
-    "chip": "tags_Monastic titlessubtag__|([Chao Khun] [Monastic titles])",
+    "chip": "tags_Monastic titles and its subtag__|([Chao Khun] [Monastic titles])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 16
   },
   {
@@ -8913,11 +8904,11 @@
   },
   {
     "short": "Work",
-    "chip": "tags_Worksubtag__|([Agriculture] [Work])",
+    "chip": "tags_Work and its subtag__|([Agriculture] [Work])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 68
   },
   {
@@ -9140,11 +9131,11 @@
   },
   {
     "short": "Crime",
-    "chip": "tags_Crimesubtag__|([Crime] [Prisons])",
+    "chip": "tags_Crime and its subtag__|([Crime] [Prisons])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 15
   },
   {
@@ -9199,11 +9190,11 @@
   },
   {
     "short": "Commerce/economics",
-    "chip": "tags_Commerce/economicssubtag__|([Commerce/economics] [Poverty])",
+    "chip": "tags_Commerce/economics and its subtag__|([Commerce/economics] [Poverty])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 64
   },
   {
@@ -9228,11 +9219,11 @@
   },
   {
     "short": "Health care",
-    "chip": "tags_Health caresubtag__|([Health care] [Pandemic])",
+    "chip": "tags_Health care and its subtag__|([Health care] [Pandemic])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": "subtag",
+    "suffix": " and its subtag",
     "excerptCount": 80
   },
   {
@@ -11930,7 +11921,7 @@
     "number": "",
     "icon": "<i data-lucide=\"user\"></i>",
     "suffix": "",
-    "excerptCount": 305,
+    "excerptCount": 303,
     "chip": "user_Ajahn Chah Subhaddo__|({Ajahn Chah} ~(`\\}/?/?\\[Ajahn Chah\\]` |(#Indirectquote# #Meditationinstructionfrom# #Reflectionfrom# #Similefrom# #Storyfrom# #Teachingfrom#)))"
   },
   {

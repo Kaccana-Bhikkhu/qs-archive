@@ -65,8 +65,12 @@ def WritePage(page: Html.PageDesc,writer: FileRegister.HashWriter) -> None:
         icon = page.section.get("titleIcon","")
         soup = BeautifulSoup(match[0],"html.parser")
             # Use BeautifulSoup to parse properties which may include quotation marks
-        chip = Filter.QueryChip(name = soup.a.get("data-name"),query = soup.a.get("data-query"),icon=icon)
-        pageChipQuery = str(chip)
+        name = soup.a.get("data-name")
+        if icon == "tag" and "subtag" in name:
+            icon = "tags"
+        chip = Filter.QueryChip(name=name,query = soup.a.get("data-query"),icon=icon)
+        if not pageChipQuery: # The page query comes from the first search within link
+            pageChipQuery = str(chip)
         query = Filter.SearchQuery(filters = [chip])
         return match[0].replace("SEARCH_WITHIN_LINK",query.SearchPageLink(),count = 1) + " " + Html.Icon(icon)
 
@@ -77,7 +81,7 @@ def WritePage(page: Html.PageDesc,writer: FileRegister.HashWriter) -> None:
             section = pagedesc.section[sectionNumber]
             if type(section) == str:
                 pagedesc.section[sectionNumber],replaced = re.subn(r'<a class="search-within keep-nav-menu-open"[^>]*>',
-                                                    SearchWithinLink,pagedesc.section[sectionNumber],count = 1)
+                                                    SearchWithinLink,pagedesc.section[sectionNumber])
                 if replaced:
                     return True
             elif isinstance(section,Html.PageDesc):
@@ -1924,6 +1928,10 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
     def BaseSearchWithin(page: Html.PageDesc,excerpts: list[dict]) -> None:
         "Append a search within link to page."
         page.AppendContent(SearchWithin(basePage.info.title,Filter.Tag(tags)))
+        if len(tags) == 1 and (subtagFilter := Filter.Tag.SubtagFilter(next(iter(tags)))):
+            subtagCount = len(subtagFilter.passTags) - 1
+            subtagDesc = f"and its {subtagCount} subtags" if subtagCount > 1 else "and its subtag"
+            page.AppendContent("<br>\n" + SearchWithin(f"{basePage.info.title} {subtagDesc}",subtagFilter),newSection=False)
         if len(excerpts) <= gOptions.excerptsPerPage:
             page.AppendContent("<br><br>")
         RegisterSearchWithin(page)

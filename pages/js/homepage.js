@@ -333,9 +333,12 @@ export async function loadHomepage(loadedFrame) {
          lucide.createIcons(lucide.icons);
     } catch (err) { }
 
-    document.querySelector("a.search-within")?.addEventListener("click",(event) => {
-        event.preventDefault();
-        searchWithinThisPage();
+    
+    document.querySelectorAll("a.search-within").forEach((el) => {
+        el.addEventListener("click",(event) => {
+            event.preventDefault();
+            searchWithinThisPage(el);
+        });
     });
 }
 
@@ -537,7 +540,7 @@ export function closeFloatingSearch() {
     displayExcerptCount(0);
 }
 
-function searchWithinThisPage() {
+function searchWithinThisPage(clickedElement = null) {
     // Called when the user types '?' on any page; what we do depends on which page it is.
 
     let page = framePage();
@@ -545,7 +548,7 @@ function searchWithinThisPage() {
     if (page === "search/Text-search.html") {
         showFloatingSearch(null,frameSearch()); // Search within the current list of found excerpts
     } else {
-        let searchWithinLink = document.querySelector("a.search-within");
+        let searchWithinLink = clickedElement || document.querySelector("a.search-within");
         if (searchWithinLink) {
             debugLog(searchWithinLink);
             let hashRemoved = searchWithinLink.href.replace(/#[^?]*/,""); // frame.js # notation confuses the URL parser.
@@ -698,13 +701,13 @@ function setupAutoComplete() {
 
             input = input.replace(/^\s+/,""); // Strip leading whitespace
             input = input.replace(/\s+/," ") // Convert all whitespace to single spaces
+            gQuery = input.trim();
             if (!input.trim()) {
                 if (gSearchWithinQuery)
                     input = " " // Show examples immediately if we're applying filters
                 else
                     input = input.trim() ? input : ""; // Otherwise don't display the autocomplete menu unless there's input
             }
-            gQuery = input;
             return input;
         },
         resultItem: {
