@@ -241,7 +241,7 @@ function configurePopupMenus(loadedFrame) {
     }
     for (let menu of loadedFrame.querySelectorAll(".sublink2-popup select")) {
         menu.addEventListener("change",function (event) {
-            openLocalPage(event.target.value);
+            openLocalPage(event.target.value,null,"keep_scroll");
             debugLog("Selection changed to",event.target.value);
         })
     }
