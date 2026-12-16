@@ -45,6 +45,57 @@ def FrozenSet(item:str|Iterable[str]) -> set[str]:
     else:
         return item
 
+def MinimalPrefixMatches(matchStrings: Iterable[str],allStrings: list[str]) -> list[str]:
+    """Return a list of prefix strings p such that all matchStrings but no other elements allStrings begin with an element of p.
+    allStrings must be unique, alphabatized and contain all members of matchStrings.
+    no element of allStrings can be a truncated version of another member.
+    This is used to reduce the length of filter strings."""
+
+    matchStrings = FrozenSet(matchStrings)
+    # 1. Check parameter validity
+    try:
+        if len(remainder := matchStrings - set(allStrings)):
+            raise ValueError(f"MinimalPrefixMatches: All members of matchStrings must appear in allStrings; {remainder} do not.")
+        for first, second in itertools.pairwise(allStrings):
+            if first >= second:
+                raise ValueError(f"MinimalPrefixMatches argument allStrings is not unique and sorted; {repr(first)} >= {repr(second)}.")
+    except ValueError: # Fix these errors by sorting and eliminating duplicates
+        allStrings = sorted(dict.fromkeys(allStrings) | dict.fromkeys(matchStrings))
+        print(allStrings)
+
+    for first, second in itertools.pairwise(allStrings):
+        if second.startswith(first):
+            raise ValueError(f"MinimalPrefixMatches: one member of allStrings cannot start with another; {repr(second)} starts with {repr(first)}.")
+
+    output = []
+    def ProcessSandwich(firstNoMatch: str,matches: list[str],secondNoMatch: str) -> None:
+        # 3. For each match sandwich, output strings with enough characters to distinguish them from the surrounding no match strings.
+
+        prevOutput = None
+        for match in matches:
+            if prevOutput and match.startswith(prevOutput):
+                continue # prevOutput already matches match
+            neededChars = max(Utils.MatchingCharCount(match,firstNoMatch),Utils.MatchingCharCount(match,secondNoMatch)) + 1
+            prevOutput = match[0:neededChars]
+            output.append(prevOutput)
+
+    # 2. "Sandwich" consecutive values in matchStrings between single values not in matchStrings
+    prevNoMatch = ""
+    sandwiched = []
+    for thisString in allStrings:
+        if thisString in matchStrings:
+            sandwiched.append(thisString)
+        elif sandwiched:
+            ProcessSandwich(prevNoMatch,sandwiched,thisString)
+            sandwiched.clear()
+            prevNoMatch = thisString
+        else:
+            prevNoMatch = thisString
+    if sandwiched:
+        ProcessSandwich(prevNoMatch,sandwiched,"")
+
+    return output
+
 def AllItems(excerpt: dict) -> Iterator[dict]:
     """If this is an excerpt, iterate over the excerpt and annotations.
     If not, iterate just this item."""

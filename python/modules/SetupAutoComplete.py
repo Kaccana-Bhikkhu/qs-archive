@@ -58,6 +58,37 @@ def FilterOnlyEntry(short: str,regexp: str = "",long: str = "", query: str = "",
     return dict(short=short,chip=str(chip),long=long,number=number,icon=Icon(icon,directoryDepth=0),suffix=suffix,excerptCount = excerptCount)
 
 
+def EventBlobs(events: Iterable[str]) -> list[str]:
+    return [f"@{e}@" for e in events]
+
+@lru_cache(maxsize=None)
+def AllEventBlobs() -> list[str]:
+    "Return a list of alphabetized event blobs."
+    blobs = sorted(EventBlobs(gDatabase["event"]))
+    return blobs
+
+def EventKeyFilters(key: str, values: Iterable[str],minItems: int = 1)-> Iterable[AutoCompleteEntry]:
+    """Yield a filter for each value of a specific event key."""
+
+    def EqualOrContains(value: str,container: str|list[str]):
+        if isinstance(container,str):
+            return value == container
+        else:
+            return value in container
+
+    for value in values:
+        events = [e for e in gDatabase["event"].values() if EqualOrContains(value,e[key])]
+        if len(events) < minItems:
+            continue
+        blobs = EventBlobs(e["code"] for e in events)
+        print(value,blobs)
+        prefixes = Filter.MinimalPrefixMatches(blobs,AllEventBlobs())
+        print(prefixes)
+        query = Filter.CombinedQuery(prefixes)
+        regexp = Utils.RegexMatchAny(prefixes).lower()
+        yield FilterOnlyEntry(f"Event {key}: {value}",query=query,regexp=regexp,icon="calendar")
+
+
 def FilterOnlyEntries() -> Iterable[AutoCompleteEntry]:
     "Yield entries for searches without corresponding pages."
 
@@ -72,9 +103,14 @@ def FilterOnlyEntries() -> Iterable[AutoCompleteEntry]:
     # Filters for event series
     for series in gDatabase["series"].values():
         if series["abbreviation"] == "varies":
-            continue
-        query = f"@{series['abbreviation']}"
-        yield FilterOnlyEntry(f"Event series: {series['series']}",regexp=query.lower(),query=query,icon="calendar")
+            yield from EventKeyFilters("series",[series["series"]])
+        else:
+            query = f"@{series['abbreviation']}"
+            yield FilterOnlyEntry(f"Event series: {series['series']}",regexp=query.lower(),query=query,icon="calendar")
+    
+    yield from EventKeyFilters("venue",gDatabase["venue"])
+    yield from EventKeyFilters("format",gDatabase["format"])
+    yield from EventKeyFilters("medium",gDatabase["medium"])
 
     # Filters for each decade
     for decade in range(3):
