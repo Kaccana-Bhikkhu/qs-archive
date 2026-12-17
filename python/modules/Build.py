@@ -1931,6 +1931,8 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
         if len(tags) == 1 and (subtagFilter := Filter.Tag.SubtagFilter(next(iter(tags)))):
             subtagCount = len(subtagFilter.passTags) - 1
             subtagDesc = f"and its {subtagCount} subtags" if subtagCount > 1 else "and its subtag"
+            if subtagCount >= 20:
+                subtagFilter = f"`{subtagFilter.Query(Filter.QueryType.REGEXP)}`"
             page.AppendContent("<br>\n" + SearchWithin(f"{basePage.info.title} {subtagDesc}",subtagFilter),newSection=False)
         if len(excerpts) <= gOptions.excerptsPerPage:
             page.AppendContent("<br><br>")

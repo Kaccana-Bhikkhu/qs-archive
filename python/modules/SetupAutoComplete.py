@@ -81,9 +81,7 @@ def EventKeyFilters(key: str, values: Iterable[str],minItems: int = 1)-> Iterabl
         if len(events) < minItems:
             continue
         blobs = EventBlobs(e["code"] for e in events)
-        print(value,blobs)
         prefixes = Filter.MinimalPrefixMatches(blobs,AllEventBlobs())
-        print(prefixes)
         query = Filter.CombinedQuery(prefixes)
         regexp = Utils.RegexMatchAny(prefixes).lower()
         yield FilterOnlyEntry(f"Event {key}: {value}",query=query,regexp=regexp,icon="calendar")
@@ -397,7 +395,6 @@ def main() -> None:
     for entry in newDatabase:
         if entry.get("link") in searchChips and not entry["link"].startswith("indexes/AllExcerpts"):
             entry["chip"] = searchChips[entry["link"]]
-                    
 
     characters = set()
     for entry in newDatabase:

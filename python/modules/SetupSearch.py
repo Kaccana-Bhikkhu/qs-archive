@@ -341,7 +341,7 @@ def EventBlobs() -> Iterator[dict]:
             lines = [f"{Html.Icon("calendar")} {event['title']}, {titleLink} {tagString}"]
         else:
             lines = [f"{Html.Icon("calendar")} {Database.ItemCitation(event)}{': ' + event['subtitle'] if event['subtitle'] else ''} {tagString}"]
-        lines.append(Build.ItemList(([gDatabase["teacher"][t]["attributionName"] for t in listedTeachers]),lastJoinStr = " and "))
+        lines.append(Build.ItemList(([gDatabase["teacher"][t]["attributionName"] for t in listedTeachers]),lastJoinStr = " and ",capitalize=True))
 
         yield {
             "blobs": [EventBlob(event,eventSection,listedTeachers)],

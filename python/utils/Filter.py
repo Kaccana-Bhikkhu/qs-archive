@@ -61,7 +61,6 @@ def MinimalPrefixMatches(matchStrings: Iterable[str],allStrings: list[str]) -> l
                 raise ValueError(f"MinimalPrefixMatches argument allStrings is not unique and sorted; {repr(first)} >= {repr(second)}.")
     except ValueError: # Fix these errors by sorting and eliminating duplicates
         allStrings = sorted(dict.fromkeys(allStrings) | dict.fromkeys(matchStrings))
-        print(allStrings)
 
     for first, second in itertools.pairwise(allStrings):
         if second.startswith(first):
@@ -197,6 +196,12 @@ class Filter:
 PassAll = Filter()
 PassNone = Filter().Not()
 
+
+@lru_cache(maxsize=None)
+def AllTagBlobs(endChar = "") -> list[str]:
+    """Return a sorted list of blobs for all tags."""
+    return sorted(SetupSearch.RawBlobify(t) + endChar for t in gDatabase["tag"])
+
 class Tag(Filter):
     "A filter that passes items containing a particular tag."
 
@@ -222,9 +227,14 @@ class Tag(Filter):
         return self.negate
 
     def Query(self,kind: QueryType = QueryType.READABLE) -> str:
-        if IsRegexp(kind):
+        if kind == QueryType.REGEXP:
             mergedTags = "|".join(sorted(SetupSearch.RawBlobify(t) for t in self.passTags))
             return r"\[(" + mergedTags + r")\]"
+        elif kind == QueryType.OPTIMIZED_REGEXP:
+            tagsWithEnding = [SetupSearch.RawBlobify(t) + "]" for t in self.passTags]
+            mergedTags = "|".join(MinimalPrefixMatches(tagsWithEnding,AllTagBlobs(endChar="]")))
+            mergedTags = mergedTags.replace("]",r"\]")
+            return r"\[(" + mergedTags + ")"
         else:
             tagStrs = list(map(lambda t:f"[{t}]",sorted(self.passTags)))
             return CombinedQuery(tagStrs,negate=self.negate)    
