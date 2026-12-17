@@ -13,6 +13,7 @@ import mutagen
 import mutagen.id3
 from mutagen.easyid3 import EasyID3
 from mutagen.id3 import ID3
+from collections import ChainMap
 
 def register_comment(desc='') -> None:
     """Register the comment tag using both UTF-16 and latin encodings.
@@ -135,14 +136,16 @@ def CompareTags(tagsToWrite:dict, existingTags:EasyID3) -> bool:
             if key in existingTags:
                 existingTags[key] = existingTags[key][0].split("/")
     
-    tagsToWriteCompare = tagsToWrite # Make a copy of tagsToWrite so we write the artists in proper order
+    compareDict = ChainMap({},tagsToWrite) # Updates to compareDict don't change tagsToWrite
     for key in pluralKeys: # Sort plural keys so comparison works properly.
         if key in existingTags:
             existingTags[key] = sorted(existingTags[key])
         if key in tagsToWrite:
-            tagsToWriteCompare[key] = sorted(tagsToWriteCompare[key]) 
+            compareDict[key] = sorted(compareDict[key]) 
 
-    return tagsToWriteCompare != existingTags
+    compareDict["copyright"] = existingTags["copyright"] # Don't update if only the year has changed
+
+    return compareDict != existingTags
 
 def SplitMethodDict(splitMethod:str,joinMethod: str="", bitRate: str="") -> dict[str,str]:
     """Construct a dictionary for the 'splitmethod' ID3 tag."""
@@ -210,6 +213,9 @@ def main() -> None:
             fileTags = mutagen.File(path,easy=True)
             fileTags.add_tags()
             Alert.extra("Added tags to",path)
+        except Exception as err:
+            Alert.error(err,"when opening mp3 file",path,". Continuing to next file.")
+            continue
 
         if "clips" in fileTags: 
             tags["clips"] = fileTags["clips"]
