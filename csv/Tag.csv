@@ -1,5 +1,5 @@
 Modified:,2026,,,,,,,,,,,,,,
-Count,223,960,59,453,192,46,81,,48,101,18,999,413,934,934
+Count,283,968,59,461,192,46,82,,53,103,19,999,413,934,934
 Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translations,Glosses,Subsumed under,Related,Related 2,Indented tags,Pali term,Tag menu,Pali tag menu
 1,,Skillful qualities,,kusalā dhammā,,,Wholesome qualities,,,,,Skillful qualities,kusalā dhammā,Skillful qualities,Skillful qualities [kusalā dhammā]
 2,,Middle Path,,majjhimā paṭipadā,,,Middle Way,,,,,   Middle Path,majjhimā paṭipadā,Middle Path,Middle Path [majjhimā paṭipadā]
@@ -11,23 +11,23 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 4,,Non-cruelty,,avihiṃsā,,,Harmlessness,,Compassion,,,         Non-cruelty,avihiṃsā,,
 3,,Right Speech,4,sammā-vācā,,,,,,Energy,Patience,      Right Speech,sammā-vācā,Right Speech,Right Speech [sammā-vācā]
 4,.,Abstaining from:,,veramaṇī,,,Refraining from,,,,,         Abstaining from:,veramaṇī,,
-4,*,False speech,,musā-vādā,,,Telling lies,,,,,         False speech,musā-vādā,False speech,False speech [musā-vādā]
-4,,Malicious speech,,pisuṇāya vācā,,,Divisive tale-bearing,,,,,         Malicious speech,pisuṇāya vācā,Malicious speech,Malicious speech [pisuṇāya vācā]
-4,,Harsh speech,,pharusāya vācā,,,,,,,,         Harsh speech,pharusāya vācā,Harsh speech,Harsh speech [pharusāya vācā]
-4,,Idle chatter,,samphappalāpa,,,,,,,,         Idle chatter,samphappalāpa,Idle chatter,Idle chatter [samphappalāpa]
-4,0*,Admonishment/feedback,,,,,,Feedback,,,,         Admonishment/feedback,,Admonishment/feedback,Admonishment/feedback
-4,0,Listening,,,,,,,,,,         Listening,,Listening,Listening
-4,0,Blame and praise,,nindā ca pasaṃsā ca,,,,,,,,         Blame and praise,nindā ca pasaṃsā ca,Blame and praise,Blame and praise [nindā ca pasaṃsā ca]
-4,0,Nonviolent Communication,,,,,,,,,,         Nonviolent Communication,,Nonviolent Communication,Nonviolent Communication
+4,*d,False speech,,musā-vādā,,,Telling lies,,,,,         False speech,musā-vādā,False speech,False speech [musā-vādā]
+4,d,Malicious speech,,pisuṇāya vācā,,,Divisive tale-bearing,,,,,         Malicious speech,pisuṇāya vācā,Malicious speech,Malicious speech [pisuṇāya vācā]
+4,d,Harsh speech,,pharusāya vācā,,,,,,,,         Harsh speech,pharusāya vācā,Harsh speech,Harsh speech [pharusāya vācā]
+4,d,Idle chatter,,samphappalāpa,,,,,,,,         Idle chatter,samphappalāpa,Idle chatter,Idle chatter [samphappalāpa]
+4,0*d,Admonishment/feedback,,,,,,Feedback,,,,         Admonishment/feedback,,Admonishment/feedback,Admonishment/feedback
+4,0d,Listening,,,,,,,,,,         Listening,,Listening,Listening
+4,0d,Blame and praise,,nindā ca pasaṃsā ca,,,,,,,,         Blame and praise,nindā ca pasaṃsā ca,Blame and praise,Blame and praise [nindā ca pasaṃsā ca]
+4,0d,Nonviolent Communication,,,,,,,,,,         Nonviolent Communication,,Nonviolent Communication,Nonviolent Communication
 3,,Right Action,3,sammā-kammanta,,,,,,Precepts,,      Right Action,sammā-kammanta,Right Action,Right Action [sammā-kammanta]
 4,.,Abstaining from:,,veramaṇī,,,,,,,,         Abstaining from:,veramaṇī,,
-4,*,Killing,,pāṇātipāta,,,Taking life,,,,,         Killing,pāṇātipāta,Killing,Killing [pāṇātipāta]
+4,*d,Killing,,pāṇātipāta,,,Taking life,,,,,         Killing,pāṇātipāta,Killing,Killing [pāṇātipāta]
 5,*,Vegetarianism,,,,,,,,,,            Vegetarianism,,Vegetarianism,Vegetarianism
 5,*,Suicide,,,,,,,,,,            Suicide,,Suicide,Suicide
 5,*,Euthanasia,,,,,,,,,,            Euthanasia,,Euthanasia,Euthanasia
 5,*,Abortion,,,,,,,,,,            Abortion,,Abortion,Abortion
-4,*,Stealing,,adinnādāna,,,,,,,,         Stealing,adinnādāna,Stealing,Stealing [adinnādāna]
-4,*,Sexual misconduct,,kāmesu micchācāra,,,,,,,,         Sexual misconduct,kāmesu micchācāra,Sexual misconduct,Sexual misconduct [kāmesu micchācāra]
+4,*d,Stealing,,adinnādāna,,,,,,,,         Stealing,adinnādāna,Stealing,Stealing [adinnādāna]
+4,*d,Sexual misconduct,,kāmesu micchācāra,,,,,,,,         Sexual misconduct,kāmesu micchācāra,Sexual misconduct,Sexual misconduct [kāmesu micchācāra]
 3,,Right Livelihood,,sammā-ājīva,,,,,,Work,Mutual lay/Saṅgha support,      Right Livelihood,sammā-ājīva,Right Livelihood,Right Livelihood [sammā-ājīva]
 3,*,Right Effort,4,sammā-vāyāma,,,,,,Energy,,      Right Effort,sammā-vāyāma,Right Effort,Right Effort [sammā-vāyāma]
 4,.,Effort for the,,,,,,,,,,         Effort for the,,,
@@ -37,21 +37,21 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 4,h,Fulfillment of arisen skillful qualities,,,,,,,Right Effort,,,         Fulfillment of arisen skillful qualities,,,
 3,*,Right Mindfulness,4,sammā-sati,,,,,,,,      Right Mindfulness,sammā-sati,Right Mindfulness,Right Mindfulness [sammā-sati]
 4,*,Mindfulness of body,,kāyagatā-sati,,,Mindfulness immersed in the body,,,,,         Mindfulness of body,kāyagatā-sati,Mindfulness of body,Mindfulness of body [kāyagatā-sati]
-5,,Mindfulness of breathing,,ānāpānasati,,,Mindfulness of in-and-out breathing,,,,,            Mindfulness of breathing,ānāpānasati,Mindfulness of breathing,Mindfulness of breathing [ānāpānasati]
-5,,Four Postures,4,,Postures,,,,,,,            Four Postures,,Postures,Postures
-5,,Clear comprehension,,sampajañña,,,Alertness;Full awareness;Situational awareness,,,,,            Clear comprehension,sampajañña,Clear comprehension,Clear comprehension [sampajañña]
-5,,Unattractiveness/32 parts,,asubha/dvattiṃsākāra,Unattractiveness,asubha,,,,,,            Unattractiveness/32 parts,asubha,Unattractiveness,Unattractiveness [asubha]
-5,,Elements,,dhātu,,,Properties,,,,,            Elements,dhātu,Elements,Elements [dhātu]
-5,,Recollection/Death,,maraṇassati,,,,,,,,            Recollection/Death,maraṇassati,Recollection/Death,Recollection/Death [maraṇassati]
+5,d,Mindfulness of breathing,,ānāpānasati,,,Mindfulness of in-and-out breathing,,,,,            Mindfulness of breathing,ānāpānasati,Mindfulness of breathing,Mindfulness of breathing [ānāpānasati]
+5,d,Four Postures,4,,Postures,,,,,,,            Four Postures,,Postures,Postures
+5,d,Clear comprehension,,sampajañña,,,Alertness;Full awareness;Situational awareness,,,,,            Clear comprehension,sampajañña,Clear comprehension,Clear comprehension [sampajañña]
+5,d,Unattractiveness/32 parts,,asubha/dvattiṃsākāra,Unattractiveness,asubha,,,,,,            Unattractiveness/32 parts,asubha,Unattractiveness,Unattractiveness [asubha]
+5,d,Elements,,dhātu,,,Properties,,,,,            Elements,dhātu,Elements,Elements [dhātu]
+5,d,Recollection/Death,,maraṇassati,,,,,,,,            Recollection/Death,maraṇassati,Recollection/Death,Recollection/Death [maraṇassati]
 ,,,,,,,,,,,,,,,
 4,*,Mindfulness of feeling,,vedanā-sati,,,,,,Feeling,,         Mindfulness of feeling,vedanā-sati,Mindfulness of feeling,Mindfulness of feeling [vedanā-sati]
 4,*,Mindfulness of mind,,citta-sati,,,,,,Heart/mind,,         Mindfulness of mind,citta-sati,Mindfulness of mind,Mindfulness of mind [citta-sati]
 4,*,Mindfulness of dhammas,,dhammā-sati,,,,,,Investigation of states,,         Mindfulness of dhammas,dhammā-sati,Mindfulness of dhammas,Mindfulness of dhammas [dhammā-sati]
-5,,Five Hindrances,,pañca nīvaraṇāni,Hindrances,nīvaraṇāni,,,,,,            Five Hindrances,nīvaraṇāni,Hindrances,Hindrances [nīvaraṇāni]
-5,,Five Aggregates,,pañcakkhandhā,Aggregates,khandhā,,,,,,            Five Aggregates,khandhā,Aggregates,Aggregates [khandhā]
-5,,Six Sense Bases,,saḷ-āyatana,Sense bases,āyatana,Six Sense Spheres,,,,,            Six Sense Bases,āyatana,Sense bases,Sense bases [āyatana]
-5,,Seven Factors of Awakening,,satta bojjhaṅgā,Factors of Awakening,bojjhaṅgā,Seven Wings to Awakening,,,,,            Seven Factors of Awakening,bojjhaṅgā,Factors of Awakening,Factors of Awakening [bojjhaṅgā]
-5,,Four Noble Truths,,cattāri ariya-saccāni,,,,,,,,            Four Noble Truths,cattāri ariya-saccāni,Four Noble Truths,Four Noble Truths [cattāri ariya-saccāni]
+5,d,Five Hindrances,,pañca nīvaraṇāni,Hindrances,nīvaraṇāni,,,,,,            Five Hindrances,nīvaraṇāni,Hindrances,Hindrances [nīvaraṇāni]
+5,d,Five Aggregates,,pañcakkhandhā,Aggregates,khandhā,,,,,,            Five Aggregates,khandhā,Aggregates,Aggregates [khandhā]
+5,d,Six Sense Bases,,saḷ-āyatana,Sense bases,āyatana,Six Sense Spheres,,,,,            Six Sense Bases,āyatana,Sense bases,Sense bases [āyatana]
+5,d,Seven Factors of Awakening,,satta bojjhaṅgā,Factors of Awakening,bojjhaṅgā,Seven Wings to Awakening,,,,,            Seven Factors of Awakening,bojjhaṅgā,Factors of Awakening,Factors of Awakening [bojjhaṅgā]
+5,d,Four Noble Truths,,cattāri ariya-saccāni,,,,,,,,            Four Noble Truths,cattāri ariya-saccāni,Four Noble Truths,Four Noble Truths [cattāri ariya-saccāni]
 4,0*,Ardency,,ātāpi,,,,,,Energy,,         Ardency,ātāpi,Ardency,Ardency [ātāpi]
 4,0*,Clear comprehension,,sampajañña,,,Alertness;Full awareness;Situational awareness,,,Discernment,,         Clear comprehension,sampajañña,Clear comprehension,Clear comprehension [sampajañña]
 4,0*,Mindfulness,,sati,,,,,,,,         Mindfulness,sati,Mindfulness,Mindfulness [sati]
@@ -67,24 +67,24 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 4,*,Formless attainments,,āruppa,,,,,,,,         Formless attainments,āruppa,Formless attainments,Formless attainments [āruppa]
 2,*,Four Noble Truths,4,cattāri ariya-saccāni,,,,,,,,   Four Noble Truths,cattāri ariya-saccāni,Four Noble Truths,Four Noble Truths [cattāri ariya-saccāni]
 3,*,Noble Truth of Suffering,,dukkha ariya-sacca,,,,,,,,      Noble Truth of Suffering,dukkha ariya-sacca,Noble Truth of Suffering,Noble Truth of Suffering [dukkha ariya-sacca]
-4,*,Birth,,jāti,,,,,,,,         Birth,jāti,Birth,Birth [jāti]
-4,*,Ageing,,jarā,,,,,,,,         Ageing,jarā,Ageing,Ageing [jarā]
-4,*,Sickness,,byādhi,,,,,,Health,,         Sickness,byādhi,Sickness,Sickness [byādhi]
-4,*,Death,,māraṇa,,,,,,,,         Death,māraṇa,Death,Death [māraṇa]
-4,,Suffering,,dukkha,,,Stress,,,,,         Suffering,dukkha,Suffering,Suffering [dukkha]
-4,*,Pain,,dukkha,,,Stress,,,,,         Pain,dukkha,Pain,Pain [dukkha]
-4,*,Grief,,domanassa,,,Distress,,,,,         Grief,domanassa,Grief,Grief [domanassa]
-4,,Five aggregates affected by clinging,,pañcupādānakkhandhā,,,Five clinging-aggregates,,Aggregates,,,         Five aggregates affected by clinging,pañcupādānakkhandhā,,
+4,*d,Birth,,jāti,,,,,,,,         Birth,jāti,Birth,Birth [jāti]
+4,*d,Ageing,,jarā,,,,,,,,         Ageing,jarā,Ageing,Ageing [jarā]
+4,*d,Sickness,,byādhi,,,,,,Health,,         Sickness,byādhi,Sickness,Sickness [byādhi]
+4,*d,Death,,māraṇa,,,,,,,,         Death,māraṇa,Death,Death [māraṇa]
+4,dd,Suffering,,dukkha,,,Stress,,,,,         Suffering,dukkha,Suffering,Suffering [dukkha]
+4,*d,Pain,,dukkha,,,Stress,,,,,         Pain,dukkha,Pain,Pain [dukkha]
+4,*d,Grief,,domanassa,,,Distress,,,,,         Grief,domanassa,Grief,Grief [domanassa]
+4,d,Five aggregates affected by clinging,,pañcupādānakkhandhā,,,Five clinging-aggregates,,Aggregates,,,         Five aggregates affected by clinging,pañcupādānakkhandhā,,
 3,*,Noble Truth of the Cause of Suffering,3,dukkha-samudaya ariya-sacca,Cause of Suffering,dukkha-samudayo,,,,Craving,,      Noble Truth of the Cause of Suffering,dukkha-samudayo,Cause of Suffering,Cause of Suffering [dukkha-samudayo]
-4,,Craving for sensuality,,kāma-taṇhā,,,,,Sensual desire,,,         Craving for sensuality,kāma-taṇhā,,
-4,,Craving to become,,bhava-taṇhā,,,,,Becoming,,,         Craving to become,bhava-taṇhā,,
-4,*,Craving not to become,,vibhava-taṇhā,,,,,,Becoming,,         Craving not to become,vibhava-taṇhā,Craving not to become,Craving not to become [vibhava-taṇhā]
+4,d,Craving for sensuality,,kāma-taṇhā,,,,,Sensual desire,,,         Craving for sensuality,kāma-taṇhā,,
+4,d,Craving to become,,bhava-taṇhā,,,,,Becoming,,,         Craving to become,bhava-taṇhā,,
+4,*d,Craving not to become,,vibhava-taṇhā,,,,,,Becoming,,         Craving not to become,vibhava-taṇhā,Craving not to become,Craving not to become [vibhava-taṇhā]
 3,*,Noble Truth of the Cessation of Suffering,,dukkha-nirodha ariya-saccaṃ,Cessation of Suffering,dukkha-nirodho,,,,Progress of insight,,      Noble Truth of the Cessation of Suffering,dukkha-nirodho,Cessation of Suffering,Cessation of Suffering [dukkha-nirodho]
-4,,Dispassion,,virāga,,,Fading away,,,,,         Dispassion,virāga,Dispassion,Dispassion [virāga]
-4,,Cessation,,nirodha,,,Non-arising,,,,,         Cessation,nirodha,Cessation,Cessation [nirodha]
-4,,Relinquishment,,paṭinissagga,,,,,,Release,,         Relinquishment,paṭinissagga,Relinquishment,Relinquishment [paṭinissagga]
-4,,Release,,vossagga,,,Relinquishment,,,Relinquishment,,         Release,vossagga,Release,Release [vossagga]
-4,,Liberation,,vimutti,,,Freedom,Enlightenment,,,,         Liberation,vimutti,Liberation,Liberation [vimutti]
+4,d,Dispassion,,virāga,,,Fading away,,,,,         Dispassion,virāga,Dispassion,Dispassion [virāga]
+4,d,Cessation,,nirodha,,,Non-arising,,,,,         Cessation,nirodha,Cessation,Cessation [nirodha]
+4,d,Relinquishment,,paṭinissagga,,,,,,Release,,         Relinquishment,paṭinissagga,Relinquishment,Relinquishment [paṭinissagga]
+4,d,Release,,vossagga,,,Relinquishment,,,Relinquishment,,         Release,vossagga,Release,Release [vossagga]
+4,d,Liberation,,vimutti,,,Freedom,Enlightenment,,,,         Liberation,vimutti,Liberation,Liberation [vimutti]
 3,*,Noble Truth of the Path to the Cessation of Suffering,,dukkha-nirodha-gāminī paṭipadā ariya-sacca,Path to the Cessation of Suffering,dukkha-nirodha-gāminī paṭipadā,,,Eightfold Path,,,      Noble Truth of the Path to the Cessation of Suffering,dukkha-nirodha-gāminī paṭipadā,,
 2,*,Aids to Awakening,37,bodhipakkhiyādhammā,,,Aids to Enlightenment;Wings to Awakening,,,,,   Aids to Awakening,bodhipakkhiyādhammā,Aids to Awakening,Aids to Awakening [bodhipakkhiyādhammā]
 3,4,Four Foundations of Mindfulness,4,cattāro satipaṭṭhānā,Foundations of Mindfulness,satipaṭṭhānā,Four Frames of Reference,,Right Mindfulness,,,      Four Foundations of Mindfulness,satipaṭṭhānā,,
@@ -129,12 +129,12 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,*,Virtue,,sīla,,,,,,,,      Virtue,sīla,Virtue,Virtue [sīla]
 3,*2,Conscience and prudence,,hiri-otappa,,,Moral shame and moral dread;Conscience and concern,,,,,      Conscience and prudence,hiri-otappa,Conscience and prudence,Conscience and prudence [hiri-otappa]
 3,*,Learning,,suta,,,,Study,,,,      Learning,suta,Learning,Learning [suta]
-4,g,,,Tipiṭaka,,,,Pāli Canon,,,,         Tipiṭaka,,Tipiṭaka,Tipiṭaka
+4,gd,,,Tipiṭaka,,,,Pāli Canon,,,,         Tipiṭaka,,Tipiṭaka,Tipiṭaka
 5,,,,Vinaya,,,,,,,,            Vinaya,,Vinaya,Vinaya
 5,,,,Sutta,,,,,,,,            Sutta,,Sutta,Sutta
 5,,,,Abhidhamma,,,,,,,,            Abhidhamma,,Abhidhamma,Abhidhamma
-4,,,,Āgama,,,,,,,,         Āgama,,Āgama,Āgama
-4,,Commentaries,,aṭṭhakathā,,,,,,,,         Commentaries,aṭṭhakathā,Commentaries,Commentaries [aṭṭhakathā]
+4,d,,,Āgama,,,,,,,,         Āgama,,Āgama,Āgama
+4,d,Commentaries,,aṭṭhakathā,,,,,,,,         Commentaries,aṭṭhakathā,Commentaries,Commentaries [aṭṭhakathā]
 3,*,Generosity,,dāna,,,,,,,,      Generosity,dāna,Generosity,Generosity [dāna]
 3,,Discernment,,paññā,,,,,,,,      Discernment,paññā,Discernment,Discernment [paññā]
 ,,,,,,,,,,,,,,,
@@ -172,8 +172,8 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,,Once return,,sakadāgāmī,,,,,,,,      Once return,sakadāgāmī,Once return,Once return [sakadāgāmī]
 3,,Non-return,,anāgamī,,,,,,,,      Non-return,anāgamī,Non-return,Non-return [anāgamī]
 3,,,,Arahant,,,,,,,,      Arahant,,Arahant,Arahant
-3,0,,,Bodhisattva,,,,,,,,      Bodhisattva,,Bodhisattva,Bodhisattva
-3,0,,,Paccekabuddha,,,,,,,,      Paccekabuddha,,Paccekabuddha,Paccekabuddha
+3,0d,,,Bodhisattva,,,,,,,,      Bodhisattva,,Bodhisattva,Bodhisattva
+3,0d,,,Paccekabuddha,,,,,,,,      Paccekabuddha,,Paccekabuddha,Paccekabuddha
 3,0C,,,Nibbāna,,,Unbinding,,,Deathless,Unconditioned;Unestablished consciousness,      Nibbāna,,Nibbāna,Nibbāna
 2,,Heedfulness,,appamāda,,,,,,,,   Heedfulness,appamāda,Heedfulness,Heedfulness [appamāda]
 2,,Spiritual search,,ariya-pariyesanā,,,,,,,,   Spiritual search,ariya-pariyesanā,Spiritual search,Spiritual search [ariya-pariyesanā]
@@ -201,7 +201,7 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,h,Bias from desire,,chandāgati,,,,,Desire,,,      Bias from desire,chandāgati,,
 3,h,Bias from aversion,,dosāgati,,,,,Aversion,,,      Bias from aversion,dosāgati,,
 3,h,Bias from delustion,,mohāgati,,,,,Delusion,,,      Bias from delustion,mohāgati,,
-3,h,Bias from fear,,bhayāgati,,,,,Fear,,,      Bias from fear,bhayāgati,,
+3,hd,Bias from fear,,bhayāgati,,,,,Fear,,,      Bias from fear,bhayāgati,,
 ,,,,,,,,,,,,,,,
 2,,Outflows,,āsava,,,Taints;Effluents;Fermentations;Cankers;Inflows,,,,,   Outflows,āsava,Outflows,Outflows [āsava]
 3,,Sensuality,,kāmāsava,,,,,Sensual desire,,,      Sensuality,kāmāsava,,
@@ -230,8 +230,16 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 2,,Wrong view,,micchā-diṭṭhi,,,,,Views,,,   Wrong view,micchā-diṭṭhi,,
 2,,Proliferation,,papañca,,,Objectification,Thinking (unskillful),,Directed thought and evaluation,,   Proliferation,papañca,Proliferation,Proliferation [papañca]
 3,,Craving,,taṇhā,,,,,,,,      Craving,taṇhā,Craving,Craving [taṇhā]
+4,,Craving for sensuality,,kāma-taṇhā,,,,,Sensual desire,,,,,,
+4,,Craving to become,,bhava-taṇhā,,,,,Becoming,,,,,,
+4,,Craving not to become,,vibhava-taṇhā,,,,,,Becoming,,,,,
 3,*,Views,,diṭṭhī,,,,,,,,      Views,diṭṭhī,Views,Views [diṭṭhī]
 3,,Conceit,,māna,,,,Conceiving,,Doctrine-of-self clinging,Self-identity view,      Conceit,māna,Conceit,Conceit [māna]
+2,,Clinging,,upādāna,,,Attachment;Grasping;Sustanence;Fuel,,,,,,,,
+3,h,Sensuality-clinging,,kāmupādāna,,,,,Sensual desire,,,,,,
+3,h,View-clinging,,diṭṭhupādāna,,,,,Views,,,,,,
+3,h,Precepts-and-practices clinging,,sīlabbatupādāna,,,,,Attachment to precepts and practices,,,,,,
+3,,Doctrine-of-self clinging,,attavādupādāna,,,,Soul,,Self-identity view,Conceit,,,,
 2,.,Conceit-related,,,,,,,,,,   Conceit-related,,,
 3,,Self-identity view,,sakkāya-diṭṭhi,,,,,,,,      Self-identity view,sakkāya-diṭṭhi,Self-identity view,Self-identity view [sakkāya-diṭṭhi]
 3,,Conceit,,māna,,,,Conceiving,,Doctrine-of-self clinging,Self-identity view,      Conceit,māna,Conceit,Conceit [māna]
@@ -264,26 +272,26 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,*,Consciousness,,viññāṇa,,,,,,Sense bases,Unestablished consciousness,      Consciousness,viññāṇa,Consciousness,Consciousness [viññāṇa]
 2,*,Conditionality,,idappaccayatā,,,,,,,,   Conditionality,idappaccayatā,Conditionality,Conditionality [idappaccayatā]
 2,,Dependent origination,12,paticca-samuppāda,,,,,,,,   Dependent origination,paticca-samuppāda,Dependent origination,Dependent origination [paticca-samuppāda]
-3,*,Ignorance,,avijjā,,,,,,Delusion,,      Ignorance,avijjā,Ignorance,Ignorance [avijjā]
+3,*d,Ignorance,,avijjā,,,,,,Delusion,,      Ignorance,avijjā,Ignorance,Ignorance [avijjā]
 3,,Volitional formations,,saṅkhāra,,,,,,,,      Volitional formations,saṅkhāra,Volitional formations,Volitional formations [saṅkhāra]
 3,,Consciousness,,viññāṇa,,,,,,,,      Consciousness,viññāṇa,Consciousness,Consciousness [viññāṇa]
 3,,Name and form,,nāma-rūpa,,,,,Aggregates,,,      Name and form,nāma-rūpa,,
 3,*,Six Sense Bases,6,saḷ-āyatana,Sense bases,āyatana,,,,,,      Six Sense Bases,āyatana,Sense bases,Sense bases [āyatana]
 3,*,Contact,,phassa,,,,,,,,      Contact,phassa,Contact,Contact [phassa]
 3,,Feeling,,vedanā,,,,,,,,      Feeling,vedanā,Feeling,Feeling [vedanā]
-4,,Pleasant feeling,,sukhā vedanā,,,,,Happiness,,,         Pleasant feeling,sukhā vedanā,,
-4,,Unpleasant feeling,,dukkhā vedanā,,,,,Pain,,,         Unpleasant feeling,dukkhā vedanā,,
-4,,Neither-painful-nor-pleasant feeling,,adukkhamasukhā vedanā,Neutral feeling,,,,,,,         Neither-painful-nor-pleasant feeling,adukkhamasukhā vedanā,Neutral feeling,Neutral feeling [adukkhamasukhā vedanā]
-3,*,Craving,,taṇhā,,,,,,Cause of Suffering,,      Craving,taṇhā,Craving,Craving [taṇhā]
-4,,Craving for sensuality,,kāma-taṇhā,,,,,Sensual desire,,,         Craving for sensuality,kāma-taṇhā,,
-4,,Craving to become,,bhava-taṇhā,,,,,Becoming,,,         Craving to become,bhava-taṇhā,,
-4,,Craving not to become,,vibhava-taṇhā,,,,,,,,         Craving not to become,vibhava-taṇhā,Craving not to become,Craving not to become [vibhava-taṇhā]
-3,,Clinging,,upādāna,,,Attachment;Grasping;Sustanence;Fuel,,,,,      Clinging,upādāna,Clinging,Clinging [upādāna]
-4,h,Sensuality-clinging,,kāmupādāna,,,,,Sensual desire,,,         Sensuality-clinging,kāmupādāna,,
-4,h,View-clinging,,diṭṭhupādāna,,,,,Views,,,         View-clinging,diṭṭhupādāna,,
-4,h,Precepts-and-practices clinging,,sīlabbatupādāna,,,,,Attachment to precepts and practices,,,         Precepts-and-practices clinging,sīlabbatupādāna,,
-4,,Doctrine-of-self clinging,,attavādupādāna,,,,Soul,,Self-identity view,Conceit,         Doctrine-of-self clinging,attavādupādāna,Doctrine-of-self clinging,Doctrine-of-self clinging [attavādupādāna]
-3,*,Becoming,,bhava,,,,,,Craving not to become,,      Becoming,bhava,Becoming,Becoming [bhava]
+4,d,Pleasant feeling,,sukhā vedanā,,,,,Happiness,,,         Pleasant feeling,sukhā vedanā,,
+4,d,Unpleasant feeling,,dukkhā vedanā,,,,,Pain,,,         Unpleasant feeling,dukkhā vedanā,,
+4,d,Neither-painful-nor-pleasant feeling,,adukkhamasukhā vedanā,Neutral feeling,,,,,,,         Neither-painful-nor-pleasant feeling,adukkhamasukhā vedanā,Neutral feeling,Neutral feeling [adukkhamasukhā vedanā]
+3,*d,Craving,,taṇhā,,,,,,Cause of Suffering,,      Craving,taṇhā,Craving,Craving [taṇhā]
+4,d,Craving for sensuality,,kāma-taṇhā,,,,,Sensual desire,,,         Craving for sensuality,kāma-taṇhā,,
+4,d,Craving to become,,bhava-taṇhā,,,,,Becoming,,,         Craving to become,bhava-taṇhā,,
+4,d,Craving not to become,,vibhava-taṇhā,,,,,,,,         Craving not to become,vibhava-taṇhā,Craving not to become,Craving not to become [vibhava-taṇhā]
+3,*d,Clinging,,upādāna,,,Attachment;Grasping;Sustanence;Fuel,,,,,      Clinging,upādāna,Clinging,Clinging [upādāna]
+4,h*d,Sensuality-clinging,,kāmupādāna,,,,,Sensual desire,,,         Sensuality-clinging,kāmupādāna,,
+4,h*d,View-clinging,,diṭṭhupādāna,,,,,Views,,,         View-clinging,diṭṭhupādāna,,
+4,h*d,Precepts-and-practices clinging,,sīlabbatupādāna,,,,,Attachment to precepts and practices,,,         Precepts-and-practices clinging,sīlabbatupādāna,,
+4,*d,Doctrine-of-self clinging,,attavādupādāna,,,,Soul,,Self-identity view,Conceit,         Doctrine-of-self clinging,attavādupādāna,Doctrine-of-self clinging,Doctrine-of-self clinging [attavādupādāna]
+3,*d,Becoming,,bhava,,,,,,Craving not to become,,      Becoming,bhava,Becoming,Becoming [bhava]
 3,,Birth,,jāti,,,,,,Rebirth,,      Birth,jāti,Birth,Birth [jāti]
 3,,Suffering,,dukkha,,,,,,,,      Suffering,dukkha,Suffering,Suffering [dukkha]
 2,,Characteristics of existence,3,,,,,,,,,   Characteristics of existence,,Characteristics of existence,Characteristics of existence
@@ -474,13 +482,13 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 ,,,,,,,,,,,,,,,
 1,,Teaching Dhamma,,,,,,,,,,Teaching Dhamma,,Teaching Dhamma,Teaching Dhamma
 2,,The Gradual Teaching,,anupubbikathā,Gradual Teaching,,,,,,,   The Gradual Teaching,anupubbikathā,Gradual Teaching,Gradual Teaching [anupubbikathā]
-3,,Generosity,,dāna,,,,,,,,      Generosity,dāna,Generosity,Generosity [dāna]
-3,,Virtue,,sīla,,,,,,,,      Virtue,sīla,Virtue,Virtue [sīla]
-3,,Rewards of heaven,,sagga,Heaven,,,,Deva,,,      Rewards of heaven,sagga,,
-3,,Danger of sensual pleasure,,kāmānaṃ ādīnava,,,,,Sensual desire,,,      Danger of sensual pleasure,kāmānaṃ ādīnava,,
-3,,Renunciation,,nekkhama,,,,,,,,      Renunciation,nekkhama,Renunciation,Renunciation [nekkhama]
-3,,Four Noble Truths,4,cattāri ariya-saccāni,,,,,,,,      Four Noble Truths,cattāri ariya-saccāni,Four Noble Truths,Four Noble Truths [cattāri ariya-saccāni]
-4,,Noble Truth of Suffering,,dukkha ariya-sacca,,,,,,,,         Noble Truth of Suffering,dukkha ariya-sacca,Noble Truth of Suffering,Noble Truth of Suffering [dukkha ariya-sacca]
+3,d,Generosity,,dāna,,,,,,,,      Generosity,dāna,Generosity,Generosity [dāna]
+3,d,Virtue,,sīla,,,,,,,,      Virtue,sīla,Virtue,Virtue [sīla]
+3,d,Rewards of heaven,,sagga,Heaven,,,,Deva,,,      Rewards of heaven,sagga,,
+3,d,Danger of sensual pleasure,,kāmānaṃ ādīnava,,,,,Sensual desire,,,      Danger of sensual pleasure,kāmānaṃ ādīnava,,
+3,d,Renunciation,,nekkhama,,,,,,,,      Renunciation,nekkhama,Renunciation,Renunciation [nekkhama]
+3,d,Four Noble Truths,4,cattāri ariya-saccāni,,,,,,,,      Four Noble Truths,cattāri ariya-saccāni,Four Noble Truths,Four Noble Truths [cattāri ariya-saccāni]
+4,d,Noble Truth of Suffering,,dukkha ariya-sacca,,,,,,,,         Noble Truth of Suffering,dukkha ariya-sacca,Noble Truth of Suffering,Noble Truth of Suffering [dukkha ariya-sacca]
 5,,Birth,,jāti,,,,,,,,            Birth,jāti,Birth,Birth [jāti]
 5,,Ageing,,jarā,,,,,,,,            Ageing,jarā,Ageing,Ageing [jarā]
 5,,Sickness,,byādhi,,,,,,Health,,            Sickness,byādhi,Sickness,Sickness [byādhi]
@@ -488,17 +496,17 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 5,,Pain,,dukkha,,,Stress,,,,,            Pain,dukkha,Pain,Pain [dukkha]
 5,,Grief,,domanassa,,,Distress,,,,,            Grief,domanassa,Grief,Grief [domanassa]
 5,,Five aggregates affected by clinging,,pañcupādānakkhandhā,,,Five clinging-aggregates,,Aggregates,,,            Five aggregates affected by clinging,pañcupādānakkhandhā,,
-4,,Noble Truth of the Cause of Suffering,3,dukkha-samudaya ariya-sacca,Cause of Suffering,dukkha-samudayo,,,,Craving,,         Noble Truth of the Cause of Suffering,dukkha-samudayo,Cause of Suffering,Cause of Suffering [dukkha-samudayo]
+4,d,Noble Truth of the Cause of Suffering,3,dukkha-samudaya ariya-sacca,Cause of Suffering,dukkha-samudayo,,,,Craving,,         Noble Truth of the Cause of Suffering,dukkha-samudayo,Cause of Suffering,Cause of Suffering [dukkha-samudayo]
 5,,Craving for sensuality,,kāma-taṇhā,,,,,Sensual desire,,,            Craving for sensuality,kāma-taṇhā,,
 5,,Craving to become,,bhava-taṇhā,,,,,Becoming,,,            Craving to become,bhava-taṇhā,,
 5,,Craving not to become,,vibhava-taṇhā,,,,,,Becoming,,            Craving not to become,vibhava-taṇhā,Craving not to become,Craving not to become [vibhava-taṇhā]
-4,,Noble Truth of the Cessation of Suffering,,dukkha-nirodha ariya-saccaṃ,Cessation of Suffering,dukkha-nirodho,,,,Progress of insight,,         Noble Truth of the Cessation of Suffering,dukkha-nirodho,Cessation of Suffering,Cessation of Suffering [dukkha-nirodho]
+4,d,Noble Truth of the Cessation of Suffering,,dukkha-nirodha ariya-saccaṃ,Cessation of Suffering,dukkha-nirodho,,,,Progress of insight,,         Noble Truth of the Cessation of Suffering,dukkha-nirodho,Cessation of Suffering,Cessation of Suffering [dukkha-nirodho]
 5,,Dispassion,,virāga,,,Fading away,,,,,            Dispassion,virāga,Dispassion,Dispassion [virāga]
 5,,Cessation,,nirodha,,,Non-arising,,,,,            Cessation,nirodha,Cessation,Cessation [nirodha]
 5,,Relinquishment,,paṭinissagga,,,,,,Release,,            Relinquishment,paṭinissagga,Relinquishment,Relinquishment [paṭinissagga]
 5,,Release,,vossagga,,,Relinquishment,,,Relinquishment,,            Release,vossagga,Release,Release [vossagga]
 5,,Liberation,,vimutti,,,Freedom,,,,,            Liberation,vimutti,Liberation,Liberation [vimutti]
-4,,Noble Truth of the Path to the Cessation of Suffering,,dukkha-nirodha-gāminī paṭipadā ariya-sacca,Path to the Cessation of Suffering,dukkha-nirodha-gāminī paṭipadā,,,Eightfold Path,,,         Noble Truth of the Path to the Cessation of Suffering,dukkha-nirodha-gāminī paṭipadā,,
+4,d,Noble Truth of the Path to the Cessation of Suffering,,dukkha-nirodha-gāminī paṭipadā ariya-sacca,Path to the Cessation of Suffering,dukkha-nirodha-gāminī paṭipadā,,,Eightfold Path,,,         Noble Truth of the Path to the Cessation of Suffering,dukkha-nirodha-gāminī paṭipadā,,
 ,,,,,,,,,,,,,,,
 2,,Questions,,pañhā,,,,,,,,   Questions,pañhā,Questions,Questions [pañhā]
 2,,Dhamma discussion,,dhammasākacchā,,,,,,,,   Dhamma discussion,dhammasākacchā,Dhamma discussion,Dhamma discussion [dhammasākacchā]
@@ -759,10 +767,10 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 ,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,
 2,PS,Lay supporters,,,,,,,,,,   Lay supporters,,Lay supporters,Lay supporters
-3,,King Bhumibol Adulyadej (Rama IX),,,King Rama IX,,,,,,,      King Bhumibol Adulyadej (Rama IX),,King Rama IX,King Rama IX
-3,,George Sharp,,,,,,,,,,      George Sharp,,George Sharp,George Sharp
+3,d,King Bhumibol Adulyadej (Rama IX),,,King Rama IX,,,,,,,      King Bhumibol Adulyadej (Rama IX),,King Rama IX,King Rama IX
+3,d,George Sharp,,,,,,,,,,      George Sharp,,George Sharp,George Sharp
 ,,,,,,,,,,,,,,,
-3,*,Saṅghapāla Foundation,,,Saṅghapāla,,,,,,,      Saṅghapāla Foundation,,Saṅghapāla,Saṅghapāla
+3,*d,Saṅghapāla Foundation,,,Saṅghapāla,,,,,,,      Saṅghapāla Foundation,,Saṅghapāla,Saṅghapāla
 ,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,
@@ -879,8 +887,8 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,,Non-human beings,,amanussa,,,,yakkha <i>Pāli</i>,,,,      Non-human beings,amanussa,Non-human beings,Non-human beings [amanussa]
 2,,Nature of mind,,,,,,,,Heart/mind,Knowing itself,   Nature of mind,,Nature of mind,Nature of mind
 3,,Memory,,sati,,,,,,,,      Memory,sati,Memory,Memory [sati]
-3,,Moods of the mind,,Arom kong git <i>Thai</i>,,,,,,,,      Moods of the mind,Arom kong git <i>Thai</i>,Moods of the mind,Moods of the mind [Arom kong git <i>Thai</i>]
-3,,Sleep,,,,,,,Devotion to wakefulness,,,      Sleep,,,
+3,d,Moods of the mind,,Arom kong git <i>Thai</i>,,,,,,,,      Moods of the mind,Arom kong git <i>Thai</i>,Moods of the mind,Moods of the mind [Arom kong git <i>Thai</i>]
+3,d,Sleep,,,,,,,Devotion to wakefulness,,,      Sleep,,,
 3,,Dreams,,supinā,,,,,,,,      Dreams,supinā,Dreams,Dreams [supinā]
 3,,Psychic powers,,iddhi,,,,,,,,      Psychic powers,iddhi,Psychic powers,Psychic powers [iddhi]
 2,,Supernatural,,,,,,,,,,   Supernatural,,Supernatural,Supernatural
@@ -929,18 +937,18 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,,Pāli,,,,,,,,,,      Pāli,,Pāli,Pāli
 3,,Sinhalese,,,,,,,,,,      Sinhalese,,Sinhalese,Sinhalese
 3,,Thai language,,,Thai,,,,,,,      Thai language,,Thai,Thai
-4,,Question in Thai,,,,,,,,,,         Question in Thai,,Question in Thai,Question in Thai
-4,,Thai audio,,,,,,,,,,         Thai audio,,Thai audio,Thai audio
+4,d,Question in Thai,,,,,,,,,,         Question in Thai,,Question in Thai,Question in Thai
+4,d,Thai audio,,,,,,,,,,         Thai audio,,Thai audio,Thai audio
 3,,Isan/Lao language,,,Isan,,,,,,,      Isan/Lao language,,Isan,Isan
 3,,Translation,,,,,,,,,,      Translation,,Translation,Translation
 3,,Etymology,,,,,,,,,,      Etymology,,Etymology,Etymology
 ,,,,,,,,,,,,,,,
 2,,Buddhist identity,,,,,,,,,,   Buddhist identity,,Buddhist identity,Buddhist identity
 2,PS,Popular culture,,,,,,,,,,   Popular culture,,Popular culture,Popular culture
-3,,Winnie-the-Pooh,,,,,,,,,,      Winnie-the-Pooh,,Winnie-the-Pooh,Winnie-the-Pooh
-3,,The Far Side,,,,,,,,,,      The Far Side,,The Far Side,The Far Side
-3,,The New Yorker,,,,,,,,,,      The New Yorker,,The New Yorker,The New Yorker
-3,,Calvin and Hobbes,,,,,,,,,,      Calvin and Hobbes,,Calvin and Hobbes,Calvin and Hobbes
+3,d,Winnie-the-Pooh,,,,,,,,,,      Winnie-the-Pooh,,Winnie-the-Pooh,Winnie-the-Pooh
+3,d,The Far Side,,,,,,,,,,      The Far Side,,The Far Side,The Far Side
+3,d,The New Yorker,,,,,,,,,,      The New Yorker,,The New Yorker,The New Yorker
+3,d,Calvin and Hobbes,,,,,,,,,,      Calvin and Hobbes,,Calvin and Hobbes,Calvin and Hobbes
 ,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,
@@ -970,15 +978,15 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 1,,Renunciant practice,,,,,,,,Renunciation,,Renunciant practice,,Renunciant practice,Renunciant practice
 2,,Eight Precepts,8,aṭṭha sikkhāpadāni,,,,,,,,   Eight Precepts,aṭṭha sikkhāpadāni,Eight Precepts,Eight Precepts [aṭṭha sikkhāpadāni]
 3,.,Abstaining from:,,veramaṇī,,,,,,,,      Abstaining from:,veramaṇī,,
-3,,Killing,,pāṇātipāta,,,Taking life,,,,,      Killing,pāṇātipāta,Killing,Killing [pāṇātipāta]
+3,d,Killing,,pāṇātipāta,,,Taking life,,,,,      Killing,pāṇātipāta,Killing,Killing [pāṇātipāta]
 4,,Vegetarianism,,,,,,,,,,         Vegetarianism,,Vegetarianism,Vegetarianism
 4,,Suicide,,,,,,,,,,         Suicide,,Suicide,Suicide
 4,,Euthanasia,,,,,,,,,,         Euthanasia,,Euthanasia,Euthanasia
 4,,Abortion,,,,,,,,,,         Abortion,,Abortion,Abortion
-3,,Stealing,,adinnādāna,,,,,,,,      Stealing,adinnādāna,Stealing,Stealing [adinnādāna]
+3,d,Stealing,,adinnādāna,,,,,,,,      Stealing,adinnādāna,Stealing,Stealing [adinnādāna]
 3,,Sexual activity,,abrahmacariya,,,,,Celibacy,,,      Sexual activity,abrahmacariya,,
-3,,False speech,,musā-vāda,,,,,,,,      False speech,musā-vāda,False speech,False speech [musā-vāda]
-3,,Intoxicants,,surāmeraya-majja-pamādaṭṭhāna,,,,,,,,      Intoxicants,surāmeraya-majja-pamādaṭṭhāna,Intoxicants,Intoxicants [surāmeraya-majja-pamādaṭṭhāna]
+3,d,False speech,,musā-vāda,,,,,,,,      False speech,musā-vāda,False speech,False speech [musā-vāda]
+3,d,Intoxicants,,surāmeraya-majja-pamādaṭṭhāna,,,,,,,,      Intoxicants,surāmeraya-majja-pamādaṭṭhāna,Intoxicants,Intoxicants [surāmeraya-majja-pamādaṭṭhāna]
 3,,Eating after noon,,vikāla-bhojana,,,,,,,,      Eating after noon,vikāla-bhojana,Eating after noon,Eating after noon [vikāla-bhojana]
 3,,Entertainment and adornment,,nacca-gīta-vādita,,,,,,,,      Entertainment and adornment,nacca-gīta-vādita,Entertainment and adornment,Entertainment and adornment [nacca-gīta-vādita]
 3,,High and luxurious beds,,uccāsayana-mahāsayanā,,,,,,,,      High and luxurious beds,uccāsayana-mahāsayanā,High and luxurious beds,High and luxurious beds [uccāsayana-mahāsayanā]
@@ -1020,10 +1028,10 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 4,*,Fourfold Assembly,4,,,,,,,,,         Fourfold Assembly,,Fourfold Assembly,Fourfold Assembly
 4,*,Communal harmony,,sāmaggī,,,,,,,,         Communal harmony,sāmaggī,Communal harmony,Communal harmony [sāmaggī]
 4,,Six Principles of Cordiality,6,cha dhammā sārāṇīyā,Principles of Cordiality,dhammā sārāṇīyā,,,,,,         Six Principles of Cordiality,dhammā sārāṇīyā,Principles of Cordiality,Principles of Cordiality [dhammā sārāṇīyā]
-5,3h,"Acts of goodwill by body, speech, and mind",,,,,,,Goodwill,,,"            Acts of goodwill by body, speech, and mind",,,
-5,h,Sharing requisites in common,,,,,,,Generosity,,,            Sharing requisites in common,,,
-5,h,Unbroken virtue,,,,,,,Virtue,,,            Unbroken virtue,,,
-5,h,Noble and emancipating view,,,,,,,Right View,,,            Noble and emancipating view,,,
+5,3hd,"Acts of goodwill by body, speech, and mind",,,,,,,Goodwill,,,"            Acts of goodwill by body, speech, and mind",,,
+5,hd,Sharing requisites in common,,,,,,,Generosity,,,            Sharing requisites in common,,,
+5,hd,Unbroken virtue,,,,,,,Virtue,,,            Unbroken virtue,,,
+5,hd,Noble and emancipating view,,,,,,,Right View,,,            Noble and emancipating view,,,
 ,,,,,,,,,,,,,,,
 4,*,Principles of non-decline,7,aparihānāya dhammā,,,,,,,,         Principles of non-decline,aparihānāya dhammā,Principles of non-decline,Principles of non-decline [aparihānāya dhammā]
 4,,Monastery organizational structure,,,,,,,,,,         Monastery organizational structure,,Monastery organizational structure,Monastery organizational structure

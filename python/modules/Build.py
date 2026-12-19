@@ -1930,7 +1930,7 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
         page.AppendContent(SearchWithin(basePage.info.title,Filter.Tag(tags)))
         if len(tags) == 1 and (subtagFilter := Filter.Tag.SubtagFilter(next(iter(tags)))):
             subtagCount = len(subtagFilter.passTags) - 1
-            subtagDesc = f"and its {subtagCount} subtags" if subtagCount > 1 else "and its subtag"
+            subtagDesc = subtagFilter.subtagDesc
             if subtagCount >= 20:
                 subtagFilter = f"`{subtagFilter.Query(Filter.QueryType.REGEXP)}`"
             page.AppendContent("<br>\n" + SearchWithin(f"{basePage.info.title} {subtagDesc}",subtagFilter),newSection=False)

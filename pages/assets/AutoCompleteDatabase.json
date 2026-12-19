@@ -803,12 +803,12 @@
   },
   {
     "short": "Four Noble Truths (cattāri ariya-saccāni)",
-    "chip": "tags_Four Noble Truths (cattāri ariya-saccāni) and its 20 subtags__`\\[(ageing|aggregates|becoming|birth|cause of suffering|cessation|cessation of suffering|craving not to become|death|dispassion|eightfold path|four noble truths|grief|liberation|noble truth of suffering|pain|release|relinquishment|sensual desire|sickness|suffering)\\]`",
+    "chip": "tags_Four Noble Truths (cattāri ariya-saccāni) and its 5 apt subtags__|([Cause of Suffering] [Cessation of Suffering] [Eightfold Path] [Four Noble Truths] [Noble Truth of Suffering] [Suffering])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 20 subtags",
-    "excerptCount": 1580
+    "suffix": " and its 5 apt subtags",
+    "excerptCount": 662
   },
   {
     "short": "Noble Truth of Suffering (dukkha ariya-sacca)",
@@ -889,12 +889,12 @@
   },
   {
     "short": "Eightfold Path (aṭṭaṅgika magga)",
-    "chip": "tags_Eightfold Path (aṭṭaṅgika magga) and its 52 subtags__`\\[(abortion|admonishment/feedback|aggregates|ardency|blame and praise|clear comprehension|compassion|concentration|directed thought and evaluation|eightfold path|elements|equanimity|euthanasia|factors of awakening|false speech|formless attainments|four noble truths|goodwill|happiness|harsh speech|hindrances|idle chatter|jhana|killing|listening|malicious speech|mindfulness|mindfulness of body|mindfulness of breathing|mindfulness of dhammas|mindfulness of feeling|mindfulness of mind|nonviolent communication|postures|rapture|recollection/death|renunciation|right action|right concentration|right effort|right intention|right livelihood|right mindfulness|right speech|right view|seclusion|sense bases|sexual misconduct|stealing|suicide|unattractiveness|unification|vegetarianism)\\]`",
+    "chip": "tags_Eightfold Path (aṭṭaṅgika magga) and its 27 apt subtags__`\\[(ardency|clear comprehension|compassion|concentration|directed thought and evaluation|eightfold path|equanimity|formless attainments|goodwill|happiness|jhana|mindfulness|mindfulness of body|mindfulness of dhammas|mindfulness of feeling|mindfulness of mind|rapture|renunciation|right action|right concentration|right effort|right intention|right livelihood|right mindfulness|right speech|right view|seclusion|unification)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 52 subtags",
-    "excerptCount": 2168
+    "suffix": " and its 27 apt subtags",
+    "excerptCount": 1624
   },
   {
     "short": "Right View (sammā-diṭṭhi)",
@@ -1126,12 +1126,12 @@
   },
   {
     "short": "Skillful qualities (kusalā dhammā)",
-    "chip": "tags_Skillful qualities (kusalā dhammā) and its 129 subtags__`\\[(abhidhamma|abortion|admonishment/feedback|agama|ageing|aggregates|aids to awakening|appropriate attention|arahant|ardency|association with people of integrity|bases of success|becoming|birth|blame and praise|bodhisattva|cause of suffering|cessation|cessation of suffering|clear comprehension|commentaries|compassion|concentration|conscience and prudence|contentment|courage|craving not to become|death|desire|determination|dignity|directed thought and evaluation|discernment|disenchantment|dispassion|divine abidings|eightfold path|elements|empathetic joy|energy|equanimity|euthanasia|factors for stream entry|factors of awakening|faculties|faith|false speech|forgiveness|formless attainments|four noble truths|generosity|goodwill|gratitude|grief|happiness|harsh speech|hearing the true dhamma|heart/mind|heedfulness|hindrances|humility|idle chatter|investigation of states|jhana|killing|knowledge and vision|learning|liberation|listening|malicious speech|merit|middle path|mindfulness|mindfulness of body|mindfulness of breathing|mindfulness of dhammas|mindfulness of feeling|mindfulness of mind|nibbana|noble truth of suffering|non-contention|non-return|nonviolent communication|once return|paccekabuddha|pain|patience|perfections|postures|practicing in accordance with dhamma|progress of insight|rapture|recollection/death|release|relinquishment|renunciation|right action|right concentration|right effort|right intention|right livelihood|right mindfulness|right speech|right view|seclusion|self-reliance|sense bases|sensual desire|sexual misconduct|sickness|skillful qualities|spiritual friendship|spiritual search|spiritual urgency|stages of awakening|stealing|stream entry|suffering|suicide|sutta|tipitaka|tranquility|treasures|trust|truth|unattractiveness|unification|vegetarianism|vinaya|virtue)\\]`",
+    "chip": "tags_Skillful qualities (kusalā dhammā) and its 88 apt subtags__`\\[(aids to awakening|appropriate attention|arahant|ardency|association with people of integrity|bases of success|cause of suffering|cessation|cessation of suffering|clear comprehension|compassion|concentration|conscience and prudence|contentment|courage|desire|determination|dignity|directed thought and evaluation|discernment|disenchantment|dispassion|divine abidings|eightfold path|empathetic joy|energy|equanimity|factors for stream entry|factors of awakening|faculties|faith|forgiveness|formless attainments|four noble truths|generosity|goodwill|gratitude|happiness|hearing the true dhamma|heart/mind|heedfulness|humility|investigation of states|jhana|knowledge and vision|learning|liberation|merit|middle path|mindfulness|mindfulness of body|mindfulness of dhammas|mindfulness of feeling|mindfulness of mind|nibbana|noble truth of suffering|non-contention|non-return|once return|patience|perfections|practicing in accordance with dhamma|progress of insight|rapture|release|relinquishment|renunciation|right action|right concentration|right effort|right intention|right livelihood|right mindfulness|right speech|right view|seclusion|self-reliance|skillful qualities|spiritual friendship|spiritual search|spiritual urgency|stages of awakening|stream entry|tranquility|treasures|trust|truth|unification|virtue)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 129 subtags",
-    "excerptCount": 3514
+    "suffix": " and its 88 apt subtags",
+    "excerptCount": 2976
   },
   {
     "short": "Faith (saddhā)",
@@ -1354,12 +1354,12 @@
   },
   {
     "short": "Proliferation (papañca)",
-    "chip": "tags_Proliferation (papañca) and its 3 subtags__|([Conceit] [Craving] [Proliferation] [Views])",
+    "chip": "tags_Proliferation (papañca) and its 6 subtags__|([Becoming] [Conceit] [Craving] [Craving not to become] [Proliferation] [Sensual desire] [Views])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 3 subtags",
-    "excerptCount": 458
+    "suffix": " and its 6 subtags",
+    "excerptCount": 605
   },
   {
     "short": "Views (diṭṭhī)",
@@ -1472,12 +1472,12 @@
   },
   {
     "short": "Dependent origination (paticca-samuppāda)",
-    "chip": "tags_Dependent origination (paticca-samuppāda) and its 20 subtags__`\\[(aggregates|attachment to precepts and practices|becoming|birth|clinging|consciousness|contact|craving|craving not to become|dependent origination|doctrine-of-self clinging|feeling|happiness|ignorance|neutral feeling|pain|sense bases|sensual desire|suffering|views|volitional formations)\\]`",
+    "chip": "tags_Dependent origination (paticca-samuppāda) and its 12 apt subtags__|([Aggregates] [Becoming] [Birth] [Clinging] [Consciousness] [Contact] [Craving] [Dependent origination] [Feeling] [Ignorance] [Sense bases] [Suffering] [Volitional formations])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 20 subtags",
-    "excerptCount": 1374
+    "suffix": " and its 12 apt subtags",
+    "excerptCount": 1023
   },
   {
     "short": "Ignorance (avijjā)",
@@ -2251,12 +2251,12 @@
   },
   {
     "short": "Right Mindfulness (sammā-sati)",
-    "chip": "tags_Right Mindfulness (sammā-sati) and its 17 subtags__|([Aggregates] [Ardency] [Clear comprehension] [Elements] [Factors of Awakening] [Four Noble Truths] [Hindrances] [Mindfulness] [Mindfulness of body] [Mindfulness of breathing] [Mindfulness of dhammas] [Mindfulness of feeling] [Mindfulness of mind] [Postures] [Recollection/Death] [Right Mindfulness] [Sense bases] [Unattractiveness])",
+    "chip": "tags_Right Mindfulness (sammā-sati) and its 7 apt subtags__|([Ardency] [Clear comprehension] [Mindfulness] [Mindfulness of body] [Mindfulness of dhammas] [Mindfulness of feeling] [Mindfulness of mind] [Right Mindfulness])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 17 subtags",
-    "excerptCount": 1215
+    "suffix": " and its 7 apt subtags",
+    "excerptCount": 590
   },
   {
     "short": "Mindfulness of body (kāyagatā-sati)",
@@ -2602,12 +2602,12 @@
   },
   {
     "short": "Treasures (dhanā)",
-    "chip": "tags_Treasures (dhanā) and its 12 subtags__|([Abhidhamma] [Commentaries] [Conscience and prudence] [Discernment] [Faith] [Generosity] [Learning] [Sutta] [Tipiṭaka] [Treasures] [Vinaya] [Virtue] [Āgama])",
+    "chip": "tags_Treasures (dhanā) and its 6 apt subtags__|([Conscience and prudence] [Discernment] [Faith] [Generosity] [Learning] [Treasures] [Virtue])",
     "long": "Seven Treasures (satta dhanā)",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 12 subtags",
-    "excerptCount": 1029
+    "suffix": " and its 6 apt subtags",
+    "excerptCount": 784
   },
   {
     "short": "Virtue (sīla)",
@@ -3142,12 +3142,12 @@
   },
   {
     "short": "Unskillful qualities (akusalā dhammā)",
-    "chip": "tags_Unskillful qualities (akusalā dhammā) and its 40 subtags__`\\[(abuse/violence|addiction|attachment to precepts and practices|aversion|becoming|biases|clinging|competitiveness|conceit|craving|craving for immaterial existence|craving for material existence|delusion|depression|desire|dogmatism|doubt|fear|fetters|greed|guilt/shame/inadequacy|heedlessness|hindrances|ignorance|ill-will|jealousy|judgementalism|loneliness|outflows|perfectionism|proliferation|restlessness and worry|self-identity view|self-pity|selfishness|sensual desire|sloth and torpor|spiritual bypass|unskillful qualities|unwholesome roots|views)\\]`",
+    "chip": "tags_Unskillful qualities (akusalā dhammā) and its 41 apt subtags__`\\[(abuse/violence|addiction|attachment to precepts and practices|aversion|becoming|biases|clinging|competitiveness|conceit|craving|craving for immaterial existence|craving for material existence|craving not to become|delusion|depression|desire|doctrine-of-self clinging|dogmatism|doubt|fetters|greed|guilt/shame/inadequacy|heedlessness|hindrances|ignorance|ill-will|jealousy|judgementalism|loneliness|outflows|perfectionism|proliferation|restlessness and worry|self-identity view|self-pity|selfishness|sensual desire|sloth and torpor|spiritual bypass|unskillful qualities|unwholesome roots|views)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 40 subtags",
-    "excerptCount": 1595
+    "suffix": " and its 41 apt subtags",
+    "excerptCount": 1555
   },
   {
     "short": "Unwholesome Roots (akusala-mūlā)",
@@ -4629,12 +4629,12 @@
   },
   {
     "short": "Teaching Dhamma",
-    "chip": "tags_Teaching Dhamma and its 40 subtags__`\\[(admonishment/feedback|ageing|aggregates|becoming|birth|cause of suffering|cessation|cessation of suffering|craving not to become|death|deva|dhamma books|dhamma discussion|dhamma online|dhamma recordings|dispassion|eightfold path|fierce/direct teaching|four noble truths|free distribution|generosity|gradual teaching|grief|jataka tales|liberation|mentoring|noble truth of suffering|pain|personal presence|questions|release|relinquishment|renunciation|sensual desire|sickness|similes|stories|symbolism/metaphor|teaching dhamma|verses|virtue)\\]`",
+    "chip": "tags_Teaching Dhamma and its 16 apt subtags__|([Admonishment/feedback] [Dhamma books] [Dhamma discussion] [Dhamma online] [Dhamma recordings] [Fierce/direct teaching] [Free distribution] [Gradual Teaching] [Jātaka Tales] [Mentoring] [Personal presence] [Questions] [Similes] [Stories] [Symbolism/metaphor] [Teaching Dhamma] [Verses])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 40 subtags",
-    "excerptCount": 2091
+    "suffix": " and its 16 apt subtags",
+    "excerptCount": 726
   },
   {
     "short": "Gradual Teaching (anupubbikathā)",
@@ -4648,12 +4648,12 @@
   },
   {
     "short": "Gradual Teaching (anupubbikathā)",
-    "chip": "tags_Gradual Teaching (anupubbikathā) and its 24 subtags__`\\[(ageing|aggregates|becoming|birth|cause of suffering|cessation|cessation of suffering|craving not to become|death|deva|dispassion|eightfold path|four noble truths|generosity|gradual teaching|grief|liberation|noble truth of suffering|pain|release|relinquishment|renunciation|sensual desire|sickness|virtue)\\]`",
+    "chip": "tags_Gradual Teaching (anupubbikathā) and its 6 apt subtags__|([Deva] [Four Noble Truths] [Generosity] [Gradual Teaching] [Renunciation] [Sensual desire] [Virtue])",
     "long": "The Gradual Teaching (anupubbikathā)",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 24 subtags",
-    "excerptCount": 1656
+    "suffix": " and its 6 apt subtags",
+    "excerptCount": 555
   },
   {
     "short": "Questions (pañhā)",
@@ -4815,12 +4815,12 @@
   },
   {
     "short": "Teachers",
-    "chip": "tags_Teachers and its 182 subtags__`\\[(acariya nagarjuna|ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn baen|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn buddhadasa|ajahn bunjong|ajahn candasiri|ajahn chah|ajahn chah lineage|ajahn chai|ajahn chorp|ajahn damrong|ajahn dohn|ajahn dtun|ajahn dune|ajahn fuang|ajahn fun|ajahn gavesako|ajahn gi|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jia|ajahn jitindriya|ajahn jotipalo|ajahn jumnien|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khantipalo|ajahn khao|ajahn khemadhammo|ajahn kinaree|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn lee dhammadharo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha boowa|ajahn maha chatchai|ajahn maha in|ajahn maha prasert|ajahn maha suporn|ajahn mun|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pannananda|ajahn pannavaddho|ajahn pasanno|ajahn phut|ajahn piak|ajahn piyadhammo|ajahn plien|ajahn preecha|ajahn puriso|ajahn sanong|ajahn santikaro|ajahn sao|ajahn sim|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn supah|ajahn suwat|ajahn teean|ajahn thanissaro|ajahn thate|ajahn thoon|ajahn tiradhammo|ajahn tongrat|ajahn toon|ajahn utane|ajahn vajirayan|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn waen|ajahn wan|ajahn wanchai|ajahn yatiko|ayya tathaloka|bhante dharmawara|bhante gunaratana|bhante rahula|bhante sujato|bhikkhu bodhi|bhikshu heng lyu|bhikshu heng shun|calm group|chao khun nor|chao khun prayoon|chao khun upali|chokyi nyima rinpoche|christian monastics|dalai lama|debbie stamp|dipa ma|dogen|dr. saddhatissa|father boniface|father damian|george sharp|harata roshi|huineng|jack kornfield|jalal al-din rumi|james baraz|joseph goldstein|joseph kappel|king rama ix|kittisaro|krishnamurti|lama zopa|larry rosenberg|lay supporters|lay teachers|mae chee kaew|mae chee kumfah|mae chee sansanee|mae somchai|mahasi sayadaw|mahatma gandhi|mahayana monastics|mark epstein|master hsu yun|master hsuan hua|master xuanzang|maurice walsh|monastic teachers|nick scott|other thai forest teachers|other thai monastics|other theravada monastics|p. a. payutto|pa auk sayadaw|paul breiter|preah mahaghosananda|ram dass|rev. heng sure|rodney smith|ruth denison|s. n. goenka|sanghapala|shantideva|somdet toh|somdet vajirananavarorasa|stephen batchelor|stephen levine|taungpulu sayadaw|teachers|thai ajahn chah lineage|thai forest tradition|thanissara|thich nhat hahn|thubten chodron|trulshik rinpoche|tsoknyi rinpoche|upasika kee nanayon|vajrayana monastics|ven. analayo|ven. ananda maitreya|ven. nagasena|ven. nanamoli|ven. nanatiloka|western ajahn chah lineage)\\]`",
+    "chip": "tags_Teachers and its 179 apt subtags__`\\[(acariya nagarjuna|ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn baen|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn buddhadasa|ajahn bunjong|ajahn candasiri|ajahn chah|ajahn chah lineage|ajahn chai|ajahn chorp|ajahn damrong|ajahn dohn|ajahn dtun|ajahn dune|ajahn fuang|ajahn fun|ajahn gavesako|ajahn gi|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jia|ajahn jitindriya|ajahn jotipalo|ajahn jumnien|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khantipalo|ajahn khao|ajahn khemadhammo|ajahn kinaree|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn lee dhammadharo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha boowa|ajahn maha chatchai|ajahn maha in|ajahn maha prasert|ajahn maha suporn|ajahn mun|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pannananda|ajahn pannavaddho|ajahn pasanno|ajahn phut|ajahn piak|ajahn piyadhammo|ajahn plien|ajahn preecha|ajahn puriso|ajahn sanong|ajahn santikaro|ajahn sao|ajahn sim|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn supah|ajahn suwat|ajahn teean|ajahn thanissaro|ajahn thate|ajahn thoon|ajahn tiradhammo|ajahn tongrat|ajahn toon|ajahn utane|ajahn vajirayan|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn waen|ajahn wan|ajahn wanchai|ajahn yatiko|ayya tathaloka|bhante dharmawara|bhante gunaratana|bhante rahula|bhante sujato|bhikkhu bodhi|bhikshu heng lyu|bhikshu heng shun|calm group|chao khun nor|chao khun prayoon|chao khun upali|chokyi nyima rinpoche|christian monastics|dalai lama|debbie stamp|dipa ma|dogen|dr. saddhatissa|father boniface|father damian|harata roshi|huineng|jack kornfield|jalal al-din rumi|james baraz|joseph goldstein|joseph kappel|kittisaro|krishnamurti|lama zopa|larry rosenberg|lay supporters|lay teachers|mae chee kaew|mae chee kumfah|mae chee sansanee|mae somchai|mahasi sayadaw|mahatma gandhi|mahayana monastics|mark epstein|master hsu yun|master hsuan hua|master xuanzang|maurice walsh|monastic teachers|nick scott|other thai forest teachers|other thai monastics|other theravada monastics|p. a. payutto|pa auk sayadaw|paul breiter|preah mahaghosananda|ram dass|rev. heng sure|rodney smith|ruth denison|s. n. goenka|shantideva|somdet toh|somdet vajirananavarorasa|stephen batchelor|stephen levine|taungpulu sayadaw|teachers|thai ajahn chah lineage|thai forest tradition|thanissara|thich nhat hahn|thubten chodron|trulshik rinpoche|tsoknyi rinpoche|upasika kee nanayon|vajrayana monastics|ven. analayo|ven. ananda maitreya|ven. nagasena|ven. nanamoli|ven. nanatiloka|western ajahn chah lineage)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 182 subtags",
-    "excerptCount": 1987
+    "suffix": " and its 179 apt subtags",
+    "excerptCount": 1982
   },
   {
     "short": "Monastic teachers",
@@ -7259,12 +7259,12 @@
   },
   {
     "short": "Nature of the cosmos",
-    "chip": "tags_Nature of the cosmos and its 26 subtags__`\\[(animal|brahma gods|deathless|deva|devotion to wakefulness|dreams|ghost|god|hell|human|kamma|mara|memory|metteyya bodhisatva|moods of the mind|nature of mind|nature of the cosmos|nibbana|non-human beings|psychic powers|realms of existence|rebirth|samsara|supernatural|time|unconditioned|unestablished consciousness)\\]`",
+    "chip": "tags_Nature of the cosmos and its 24 apt subtags__`\\[(animal|brahma gods|deathless|deva|dreams|ghost|god|hell|human|kamma|mara|memory|metteyya bodhisatva|nature of mind|nature of the cosmos|nibbana|non-human beings|psychic powers|realms of existence|rebirth|samsara|supernatural|time|unconditioned|unestablished consciousness)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 26 subtags",
-    "excerptCount": 776
+    "suffix": " and its 24 apt subtags",
+    "excerptCount": 734
   },
   {
     "short": "Time (kāla)",
@@ -7664,12 +7664,12 @@
   },
   {
     "short": "Cultural context",
-    "chip": "tags_Cultural context and its 28 subtags__`\\[(bhikkhuni|buddhist identity|calvin and hobbes|cultural context|culture/asia|culture/india|culture/native american|culture/natural environment|culture/other theravada traditions|culture/sri lanka|culture/thailand|culture/west|etymology|isan|language|mae chee|pali|popular culture|question in thai|siladhara|sinhalese|thai|thai audio|the far side|the new yorker|translation|winnie-the-pooh|women in buddhism|women's monastic forms)\\]`",
+    "chip": "tags_Cultural context and its 22 apt subtags__`\\[(bhikkhuni|buddhist identity|cultural context|culture/asia|culture/india|culture/native american|culture/natural environment|culture/other theravada traditions|culture/sri lanka|culture/thailand|culture/west|etymology|isan|language|mae chee|pali|popular culture|siladhara|sinhalese|thai|translation|women in buddhism|women's monastic forms)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 28 subtags",
-    "excerptCount": 950
+    "suffix": " and its 22 apt subtags",
+    "excerptCount": 936
   },
   {
     "short": "Culture/Asia",
@@ -7762,12 +7762,12 @@
   },
   {
     "short": "Language",
-    "chip": "tags_Language and its 8 subtags__|([Etymology] [Isan] [Language] [Pāli] [Question in Thai] [Sinhalese] [Thai] [Thai audio] [Translation])",
+    "chip": "tags_Language and its 6 apt subtags__|([Etymology] [Isan] [Language] [Pāli] [Sinhalese] [Thai] [Translation])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 8 subtags",
-    "excerptCount": 449
+    "suffix": " and its 6 apt subtags",
+    "excerptCount": 441
   },
   {
     "short": "Pāli",
@@ -8156,12 +8156,12 @@
   },
   {
     "short": "Renunciant practice",
-    "chip": "tags_Renunciant practice and its 80 subtags__`\\[(abbot|abortion|almsbowl|almsfood|almsround|ascetic practices|bhikkhuni|building projects|celibacy|chao khun|communal harmony|confession|dependence|devotion to wakefulness|disciplinary transactions|disrobing|eating after noon|eight precepts|entertainment and adornment|euthanasia|false speech|fasting|forest versus city monks|fourfold assembly|generosity|goodwill|high and luxurious beds|hospitality|incontrovertible practices|intoxicants|killing|lodging|lunar observance days|mae chee|medicinal requisites|mentoring|moderation in eating|monastery organizational structure|monastic crafts|monastic life|monastic life/motivation|monastic routine|monastic titles|mutual lay/sangha support|not handling money|novices|older monks|ordination|patimokkha|perception of a samana|postulants|principles of cordiality|principles of non-decline|protocols|rains retreat|renunciant practice|requisites|respect|respect for elders|right view|robes|sangha|sangha decision making|sense restraint|sequence of training|siladhara|sima|simplicity|sitter's practice|stealing|study monks|suicide|temporary ordination|thai sects|tudong|types of monks|upatakh|vegetarianism|vinaya|virtue|women's monastic forms)\\]`",
+    "chip": "tags_Renunciant practice and its 68 apt subtags__`\\[(abbot|almsbowl|almsfood|almsround|ascetic practices|bhikkhuni|building projects|celibacy|chao khun|communal harmony|confession|dependence|devotion to wakefulness|disciplinary transactions|disrobing|eating after noon|eight precepts|entertainment and adornment|fasting|forest versus city monks|fourfold assembly|high and luxurious beds|hospitality|incontrovertible practices|lodging|lunar observance days|mae chee|medicinal requisites|mentoring|moderation in eating|monastery organizational structure|monastic crafts|monastic life|monastic life/motivation|monastic routine|monastic titles|mutual lay/sangha support|not handling money|novices|older monks|ordination|patimokkha|perception of a samana|postulants|principles of cordiality|principles of non-decline|protocols|rains retreat|renunciant practice|requisites|respect|respect for elders|robes|sangha|sangha decision making|sense restraint|sequence of training|siladhara|sima|simplicity|sitter's practice|study monks|temporary ordination|thai sects|tudong|types of monks|upatakh|vinaya|women's monastic forms)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 80 subtags",
-    "excerptCount": 1559
+    "suffix": " and its 68 apt subtags",
+    "excerptCount": 1120
   },
   {
     "short": "Celibacy (brahmacariyā)",
@@ -8351,12 +8351,12 @@
   },
   {
     "short": "Monastic life (brahmacariyā)",
-    "chip": "tags_Monastic life (brahmacariyā) and its 52 subtags__`\\[(abbot|ascetic practices|bhikkhuni|chao khun|communal harmony|confession|dependence|disciplinary transactions|disrobing|fasting|forest versus city monks|fourfold assembly|generosity|goodwill|hospitality|mae chee|mentoring|monastery organizational structure|monastic crafts|monastic life|monastic life/motivation|monastic routine|monastic titles|mutual lay/sangha support|not handling money|novices|older monks|ordination|patimokkha|perception of a samana|postulants|principles of cordiality|principles of non-decline|protocols|rains retreat|respect|respect for elders|right view|sangha|sangha decision making|sequence of training|siladhara|sima|sitter's practice|study monks|temporary ordination|thai sects|tudong|types of monks|upatakh|vinaya|virtue|women's monastic forms)\\]`",
+    "chip": "tags_Monastic life (brahmacariyā) and its 48 apt subtags__`\\[(abbot|ascetic practices|bhikkhuni|chao khun|communal harmony|confession|dependence|disciplinary transactions|disrobing|fasting|forest versus city monks|fourfold assembly|hospitality|mae chee|mentoring|monastery organizational structure|monastic crafts|monastic life|monastic life/motivation|monastic routine|monastic titles|mutual lay/sangha support|not handling money|novices|older monks|ordination|patimokkha|perception of a samana|postulants|principles of cordiality|principles of non-decline|protocols|rains retreat|respect|respect for elders|sangha|sangha decision making|sequence of training|siladhara|sima|sitter's practice|study monks|temporary ordination|thai sects|tudong|types of monks|upatakh|vinaya|women's monastic forms)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 52 subtags",
-    "excerptCount": 1321
+    "suffix": " and its 48 apt subtags",
+    "excerptCount": 923
   },
   {
     "short": "Ordination (upasampadā)",
@@ -8518,12 +8518,12 @@
   },
   {
     "short": "Saṅgha (Monastic Community)",
-    "chip": "tags_Saṅgha (Monastic Community) and its 11 subtags__|([Abbot] [Communal harmony] [Fourfold Assembly] [Generosity] [Goodwill] [Monastery organizational structure] [Principles of Cordiality] [Principles of non-decline] [Right View] [Saṅgha] [Saṅgha decision making] [Virtue])",
+    "chip": "tags_Saṅgha (Monastic Community) and its 7 apt subtags__|([Abbot] [Communal harmony] [Fourfold Assembly] [Monastery organizational structure] [Principles of Cordiality] [Principles of non-decline] [Saṅgha] [Saṅgha decision making])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 11 subtags",
-    "excerptCount": 688
+    "suffix": " and its 7 apt subtags",
+    "excerptCount": 210
   },
   {
     "short": "Fourfold Assembly",

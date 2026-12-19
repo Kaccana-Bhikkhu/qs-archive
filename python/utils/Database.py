@@ -331,8 +331,9 @@ def IsSubtag(tag: str,superTag: str) -> bool:
     
     return False
 
-def Subtags(tag:str) -> set[str]:
-    """Returns the set of subtags of tag."""
+def Subtags(tag:str,aptSubtagsOnly = False) -> set[str]:
+    """Returns the set of subtags of tag.
+    if aptSubtags only, exclude subtags based on the DIRECT_SUBTAG_ONLY flag."""
     tagDL = gDatabase["tagDisplayList"]
 
     index = gDatabase["tag"][tag]["listIndex"]
@@ -341,6 +342,14 @@ def Subtags(tag:str) -> set[str]:
     subtags = set()
     index += 1
     while (index < len(tagDL) and tagDL[index]["level"] > baseLevel):
+        flagCount = len(tagDL[index]["flags"].split(ParseCSV.TagFlag.DIRECT_SUBTAG_ONLY)) - 1
+        if aptSubtagsOnly and flagCount:
+            curLevel = tagDL[index]["level"]
+            if curLevel - baseLevel > flagCount:
+                index += 1 # Skip grandparents if flagCount == 1, great-grandparents if flagCount == 2, etc.
+                while (index < len(tagDL) and tagDL[index]["level"] > curLevel):
+                    index += 1 # Skip all children of skipped tags
+                continue
         if tagDL[index]["tag"]:
             subtags.add(tagDL[index]["tag"])
         index += 1

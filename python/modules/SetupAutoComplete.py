@@ -171,13 +171,11 @@ def SubtagQueryEntry(tag: str,tagEntry:Entry) -> Iterable[AutoCompleteEntry]:
         regexpFound = {Database.ItemCode(x) for x in regexpFound}
         print("tag - regexp = ",filterFound - regexpFound)
         print("regep - tag = ",regexpFound - filterFound) """
-
     subtagCount = len(tagFilter.passTags) - 1
-    subtagDesc = f" and its {subtagCount} subtags" if subtagCount > 1 else " and its subtag"
     if subtagCount <= 19: # Too many tags and the search engine starts glitching; regexps are faster and seem to always work.
-        yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = subtagDesc,query = tagFilter.Query(),icon="tags",excerptCount=filterCount)
+        yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = " " + tagFilter.subtagDesc,query = tagFilter.Query(),icon="tags",excerptCount=filterCount)
     else:
-        yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = subtagDesc,regexp=tagFilter.Query(Filter.QueryType.REGEXP),icon="tags")
+        yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = " " + tagFilter.subtagDesc,regexp=tagFilter.Query(Filter.QueryType.REGEXP),icon="tags")
 
 
 def TagEntries() -> Iterable[AutoCompleteEntry]:

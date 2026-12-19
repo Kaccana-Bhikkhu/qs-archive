@@ -214,9 +214,16 @@ class Tag(Filter):
         """If tag has subtags, return a filter that passes tag and its subtags.
         Return None if tag does not have subtags."""
 
-        subtags = Database.Subtags(tag)
+        subtags = Database.Subtags(tag,aptSubtagsOnly=True)
+        subtagCount = len(subtags)
         subtags.add(tag)
-        return Tag(subtags) if len(subtags) > 1 else None
+        if len(subtags) <= 1:
+            return None
+        filter = Tag(subtags)
+        apt = "apt " if subtagCount != len(Database.Subtags(tag,aptSubtagsOnly=False)) else ""
+        filter.subtagDesc = f"and its {subtagCount} {apt}subtags" if subtagCount > 1 else "and its subtag"
+            # Monkey-patch this description for Build.py and AutoComplete.py to use
+        return filter
     
     def Match(self, item: dict) -> bool:
         for i in AllItems(item):
