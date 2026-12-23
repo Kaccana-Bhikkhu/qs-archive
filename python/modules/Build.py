@@ -179,7 +179,7 @@ def HtmlTagLink(tag:str, fullTag: bool = False,text:str = "",link = True,showSta
 
     flag = f'&nbsp{FA_STAR}' if showStar and tagData and tagData.get("fTagCount",0) else ""
 
-    if link:
+    if link and ref:
         splitItalics = text.split("<i>")
         if len(splitItalics) > 1:
             textOutsideLink = " <i>" + splitItalics[1]
@@ -321,8 +321,9 @@ def HtmlTagListItem(listItem: dict,showSubtagCount = False,showStar = True) -> s
     else:
         countStr = ''
     
-    if listItem['tag'] and not listItem['subsumed']:
-        nameStr = HtmlTagLink(listItem['tag'],True) + countStr
+    tag = listItem.get('tag') or listItem.get('virtualTag')
+    if tag and not listItem['subsumed']:
+        nameStr = HtmlTagLink(tag,True) + countStr
     else:
         nameStr = listItem['name'] + ("" if listItem["subsumed"] else countStr)
     

@@ -1,5 +1,5 @@
 Modified:,2026,,,,,,,,,,,,,,
-Count,283,968,59,461,192,46,82,,53,103,19,999,413,934,934
+Count,283,969,59,461,192,46,82,,53,103,19,1008,421,938,938
 Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translations,Glosses,Subsumed under,Related,Related 2,Indented tags,Pali term,Tag menu,Pali tag menu
 1,,Skillful qualities,,kusalā dhammā,,,Wholesome qualities,,,,,Skillful qualities,kusalā dhammā,Skillful qualities,Skillful qualities [kusalā dhammā]
 2,,Middle Path,,majjhimā paṭipadā,,,Middle Way,,,,,   Middle Path,majjhimā paṭipadā,Middle Path,Middle Path [majjhimā paṭipadā]
@@ -230,16 +230,16 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 2,,Wrong view,,micchā-diṭṭhi,,,,,Views,,,   Wrong view,micchā-diṭṭhi,,
 2,,Proliferation,,papañca,,,Objectification,Thinking (unskillful),,Directed thought and evaluation,,   Proliferation,papañca,Proliferation,Proliferation [papañca]
 3,,Craving,,taṇhā,,,,,,,,      Craving,taṇhā,Craving,Craving [taṇhā]
-4,,Craving for sensuality,,kāma-taṇhā,,,,,Sensual desire,,,,,,
-4,,Craving to become,,bhava-taṇhā,,,,,Becoming,,,,,,
-4,,Craving not to become,,vibhava-taṇhā,,,,,,Becoming,,,,,
+4,,Craving for sensuality,,kāma-taṇhā,,,,,Sensual desire,,,         Craving for sensuality,kāma-taṇhā,,
+4,,Craving to become,,bhava-taṇhā,,,,,Becoming,,,         Craving to become,bhava-taṇhā,,
+4,,Craving not to become,,vibhava-taṇhā,,,,,,Becoming,,         Craving not to become,vibhava-taṇhā,Craving not to become,Craving not to become [vibhava-taṇhā]
 3,*,Views,,diṭṭhī,,,,,,,,      Views,diṭṭhī,Views,Views [diṭṭhī]
 3,,Conceit,,māna,,,,Conceiving,,Doctrine-of-self clinging,Self-identity view,      Conceit,māna,Conceit,Conceit [māna]
-2,,Clinging,,upādāna,,,Attachment;Grasping;Sustanence;Fuel,,,,,,,,
-3,h,Sensuality-clinging,,kāmupādāna,,,,,Sensual desire,,,,,,
-3,h,View-clinging,,diṭṭhupādāna,,,,,Views,,,,,,
-3,h,Precepts-and-practices clinging,,sīlabbatupādāna,,,,,Attachment to precepts and practices,,,,,,
-3,,Doctrine-of-self clinging,,attavādupādāna,,,,Soul,,Self-identity view,Conceit,,,,
+2,,Clinging,,upādāna,,,Attachment;Grasping;Sustanence;Fuel,,,,,   Clinging,upādāna,Clinging,Clinging [upādāna]
+3,h,Sensuality-clinging,,kāmupādāna,,,,,Sensual desire,,,      Sensuality-clinging,kāmupādāna,,
+3,h,View-clinging,,diṭṭhupādāna,,,,,Views,,,      View-clinging,diṭṭhupādāna,,
+3,h,Precepts-and-practices clinging,,sīlabbatupādāna,,,,,Attachment to precepts and practices,,,      Precepts-and-practices clinging,sīlabbatupādāna,,
+3,,Doctrine-of-self clinging,,attavādupādāna,,,,Soul,,Self-identity view,Conceit,      Doctrine-of-self clinging,attavādupādāna,Doctrine-of-self clinging,Doctrine-of-self clinging [attavādupādāna]
 2,.,Conceit-related,,,,,,,,,,   Conceit-related,,,
 3,,Self-identity view,,sakkāya-diṭṭhi,,,,,,,,      Self-identity view,sakkāya-diṭṭhi,Self-identity view,Self-identity view [sakkāya-diṭṭhi]
 3,,Conceit,,māna,,,,Conceiving,,Doctrine-of-self clinging,Self-identity view,      Conceit,māna,Conceit,Conceit [māna]
@@ -466,6 +466,7 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,0*,Bowing,,,,,,,,,,      Bowing,,Bowing,Bowing
 3,0g,,,Mudra <i>Sanskrit</i>,,Mudra,,Hand posture,,,,      Mudra <i>Sanskrit</i>,,Mudra,Mudra
 2,,Meditation retreats,,,,,,,,,,   Meditation retreats,,Meditation retreats,Meditation retreats
+3,,Noble silence,,,,,,,,,,      Noble silence,,Noble silence,Noble silence
 2,,Meditation/Results,,,,,,,,,,   Meditation/Results,,Meditation/Results,Meditation/Results
 3,,Wrong concentration,,micchā-samādhi,,,,,,,,      Wrong concentration,micchā-samādhi,Wrong concentration,Wrong concentration [micchā-samādhi]
 3,,Defilements of insight,,vipassanā upakkilesa,,,,,,,,      Defilements of insight,vipassanā upakkilesa,Defilements of insight,Defilements of insight [vipassanā upakkilesa]
