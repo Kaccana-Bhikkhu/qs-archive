@@ -553,7 +553,7 @@ function searchWithinThisPage(clickedElement = null) {
             debugLog(searchWithinLink);
             let hashRemoved = searchWithinLink.href.replace(/#[^?]*/,""); // frame.js # notation confuses the URL parser.
             let params = new URL(hashRemoved).searchParams;
-            showFloatingSearch(null,params,"Search within " + searchWithinLink.innerText.trim());
+            showFloatingSearch(clickedElement ? "" : null,params,"Search within " + searchWithinLink.innerText.trim());
         } else {
             showFloatingSearch(null,new URLSearchParams("?q=&search=all"));
         }
