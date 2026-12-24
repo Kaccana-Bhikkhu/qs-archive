@@ -183,7 +183,7 @@ def TagEntries() -> Iterable[AutoCompleteEntry]:
 
     tagIcon = '<i class="inline-icon" data-lucide="tag"></i>'
     tags = [t for t in gDatabase["tag"].values()
-                 if t["htmlFile"] and t.get("excerptCount",0) and not ParseCSV.TagFlag.HIDE in t["flags"]]
+                 if t["htmlFile"] and not ParseCSV.TagFlag.HIDE in t["flags"]]
     tags = sorted(tags,key = lambda t: t["listIndex"])
 
     def TagEntry(tag:dict) -> AutoCompleteEntry:

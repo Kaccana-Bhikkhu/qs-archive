@@ -254,7 +254,8 @@ def SearchWithin(title: str,filterOrQuery: Filter.Filter|str) -> str:
 
 def RegisterSearchWithin(page: Html.PageDesc) -> Html.PageDesc:
     """Add a section to page indicating that it contains a search within link."""
-    page.AppendContent("True",section="searchWithin")
+    if not page.HasSection("searchWithin"):
+        page.AppendContent("True",section="searchWithin")
     return page
 
 def ListLinkedTags(title:str, tags:Iterable[str],*args,**kwargs) -> str:
@@ -1868,10 +1869,11 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
         def AddSearchWithin(page: Html.PageDesc,excerpts: list[dict]) -> None:
             "Add a search within link to a filtered tag page."
 
-            page.AppendContent(SearchWithin(f"{page.info.title} – {menuTitle}",filter))
-            if len(excerpts) <= gOptions.excerptsPerPage:
-                page.AppendContent("<br><br>")
-            RegisterSearchWithin(page)
+            if excerpts:
+                page.AppendContent(SearchWithin(f"{page.info.title} – {menuTitle}",filter))
+                if len(excerpts) <= gOptions.excerptsPerPage:
+                    page.AppendContent("<br><br>")
+                RegisterSearchWithin(page)
             AddSearchCategory(menuTitle)(page,excerpts)
 
         return FilteredExcerptsMenuItem(excerpts=excerpts,filter=filter,formatter=formatter,mainPageInfo=basePage.info,menuTitle=menuTitle,fileExt=fileExt,pageAugmentor=AddSearchWithin)
@@ -1928,16 +1930,20 @@ def TagSubsearchPages(tags: str|Iterable[str],tagExcerpts: list[dict],basePage: 
 
     def BaseSearchWithin(page: Html.PageDesc,excerpts: list[dict]) -> None:
         "Append a search within link to page."
-        page.AppendContent(SearchWithin(basePage.info.title,Filter.Tag(tags)))
+        if excerpts:
+            page.AppendContent(SearchWithin(basePage.info.title,Filter.Tag(tags)))
+            RegisterSearchWithin(page)
         if len(tags) == 1 and (subtagFilter := Filter.Tag.SubtagFilter(next(iter(tags)))):
             subtagCount = len(subtagFilter.passTags) - 1
             subtagDesc = subtagFilter.subtagDesc
             if subtagCount >= 20:
                 subtagFilter = f"`{subtagFilter.Query(Filter.QueryType.REGEXP)}`"
-            page.AppendContent("<br>\n" + SearchWithin(f"{basePage.info.title} {subtagDesc}",subtagFilter),newSection=False)
+            if excerpts:
+                page.AppendContent("<br>",newSection=False)
+            page.AppendContent(SearchWithin(f"{basePage.info.title} {subtagDesc}",subtagFilter),newSection=False)
+            RegisterSearchWithin(page)
         if len(excerpts) <= gOptions.excerptsPerPage:
             page.AppendContent("<br><br>")
-        RegisterSearchWithin(page)
 
     formatter = Formatter()
     formatter.excerptBoldTags = Filter.FrozenSet(tags)
@@ -2050,7 +2056,10 @@ def TagPages(tagPageDir: str) -> Iterator[Html.PageAugmentorType]:
             subsumedTags = [t["tag"] for t in subsumesTags.get(tag,())]
             a(ListLinkedTags("Subtag",[t for t in tagInfo['subtags'] if t not in subsumedTags]))
             a(ListLinkedTags("See also",tagInfo['related'],plural = ""))
-            a(ExcerptDurationStr(relevantExcerpts,countEvents=False,countSessions=False))
+            if ParseCSV.TagFlag.VIRTUAL in tagInfo["flags"]:
+                a("Structural tag – no excerpts")
+            else:
+                a(ExcerptDurationStr(relevantExcerpts,countEvents=False,countSessions=False))
         
         if "note" in tagInfo:
             with a.p():

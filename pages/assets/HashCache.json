@@ -20,20 +20,20 @@
     "_modified": "2026-12-19 17:34:14.000000"
   },
   "indexes/Tags_print.html": {
-    "md5": "07d19da6b55490394da5d8eb30fe24a1",
-    "_modified": "2026-12-23 16:38:22.000000"
+    "md5": "7c43de281f9fe4c3cae2c70b7793af9e",
+    "_modified": "2026-12-23 17:33:40.000000"
   },
   "drilldown/root.html": {
-    "md5": "94273c9ece7dbb08c4fc061b7e2a1ed9",
-    "_modified": "2026-12-23 16:38:22.000000"
+    "md5": "4fa07f1533a18a8c97dcb9a330acb690",
+    "_modified": "2026-12-23 17:33:40.000000"
   },
   "indexes/NumericalTags.html": {
     "md5": "92eabe9dd40f16da97eb517e01a5c155",
     "_modified": "2026-12-23 16:38:22.000000"
   },
   "indexes/SortedTags.html": {
-    "md5": "a0ff39c62875159b4132a2783ae63b24",
-    "_modified": "2026-12-23 16:06:28.000000"
+    "md5": "815935f6ff55c889dd3ce9de0af5f528",
+    "_modified": "2026-12-23 17:33:40.000000"
   },
   "indexes/SortedTags_print.html": {
     "md5": "2492334bdf87e75c32517d4da4317d21",
@@ -44,24 +44,24 @@
     "_modified": "2026-12-23 16:06:28.000000"
   },
   "indexes/AlphabeticalTags.html": {
-    "md5": "95572bf4002d1cfc014d414a937812ee",
-    "_modified": "2026-12-23 16:06:28.000000"
+    "md5": "a1db49a785abe7f36d6f5a5386bc4208",
+    "_modified": "2026-12-24 12:48:04.000000"
   },
   "indexes/EnglishTags.html": {
-    "md5": "aaf86d2cc5c106a407ed563470bd8dea",
-    "_modified": "2026-12-23 16:06:28.000000"
+    "md5": "f700c4e1afe89b2514af8e9be8cc3a41",
+    "_modified": "2026-12-24 12:48:04.000000"
   },
   "indexes/PaliTags.html": {
-    "md5": "a4652ec1cdde28a8cc508baf62ddab54",
-    "_modified": "2026-12-23 16:06:28.000000"
+    "md5": "e14a759f518eb31405eea5c1530ddfbd",
+    "_modified": "2026-12-24 12:48:04.000000"
   },
   "indexes/OtherTags.html": {
-    "md5": "b3a73ef1ff19da20873d90afa659f495",
-    "_modified": "2026-12-23 16:06:28.000000"
+    "md5": "8ca1bf9548ee8881f6a2da07f8bff406",
+    "_modified": "2026-12-24 12:48:04.000000"
   },
   "indexes/ProperTags.html": {
-    "md5": "83909ca7d63e472fbd1784525c34f8b7",
-    "_modified": "2026-12-23 16:06:28.000000"
+    "md5": "f338869b7c0479080c334b0e85381d22",
+    "_modified": "2026-12-24 12:48:04.000000"
   },
   "indexes/EventsBySeries.html": {
     "md5": "c50983062c62cce13b0bfdba2f13d75c",
@@ -3268,7 +3268,7 @@
   "tags/skillful-qualities.html": {
     "searchChip": "tag_Skillful qualities__[Skillful qualities]",
     "md5": "17352a2cfe1ccb1391e4e76524f5fe70",
-    "_modified": "2026-12-19 17:35:06.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/skillful-qualities-relevant.html": {
     "searchChip": "tag_Skillful qualities – Most relevant__&(|([Skillful qualities]+ [Skillful qualities]// ~([Skillful qualities] |(&Quotes& &Stories&))) !#-)",
@@ -3337,7 +3337,7 @@
   "tags/eightfold-path.html": {
     "searchChip": "tag_Eightfold Path__[Eightfold Path]",
     "md5": "2a2f61d017406d601e73b0479f40a5f9",
-    "_modified": "2026-12-19 17:35:06.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/eightfold-path-relevant.html": {
     "searchChip": "tag_Eightfold Path – Most relevant__&(|([Eightfold Path]+ [Eightfold Path]// ~([Eightfold Path] |(&Quotes& &Stories&))) !#-)",
@@ -3417,7 +3417,7 @@
   "tags/right-intention.html": {
     "searchChip": "tag_Right Intention__[Right Intention]",
     "md5": "d9a8ed2d2afe8bfa796d06ce47a62a1e",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/right-intention-relevant.html": {
     "searchChip": "tag_Right Intention – Most relevant__&(|([Right Intention]+ [Right Intention]// ~([Right Intention] |(&Quotes& &Stories&))) !#-)",
@@ -3470,43 +3470,43 @@
     "_modified": "2026-12-15 14:19:36.000000"
   },
   "tags/right-speech-events.html": {
-    "md5": "727c613d5e475ad8dd2c906a345c65d0",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "c94d223c6180a207916503ed0f9e9132",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/right-speech.html": {
     "searchChip": "tag_Right Speech__[Right Speech]",
-    "md5": "8c891a51eb9e271e0f5ab873c3f77024",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "md5": "45d93291ec5fda2416768ca264d9f2cc",
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/right-speech-relevant.html": {
     "searchChip": "tag_Right Speech – Most relevant__&(|([Right Speech]+ [Right Speech]// ~([Right Speech] |(&Quotes& &Stories&))) !#-)",
-    "md5": "222ef7e3c6832c64734b32cbcdf697b5",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "8d0d1a7bdd2137e2282106324ead1e3d",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/right-speech-qtag.html": {
     "searchChip": "tag_Right Speech – Questions about__&(&Questions& [Right Speech]//)",
-    "md5": "cb8b42216a0957ffc599ae24d52a71cf",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "354eddc957b1265eb907754ffaa1c257",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/right-speech-atag.html": {
     "searchChip": "tag_Right Speech – Answers involving__&(&Questions& [Right Speech] ![Right Speech]//)",
-    "md5": "6c2d0788d8c5a6404d8041d2659a8edf",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "dd5a1e6194de470ff513ef48db6ae603",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/right-speech-story.html": {
     "searchChip": "tag_Right Speech – Stories__~([Right Speech] &Stories&)",
-    "md5": "451b623fe75e1e4da2c64e4fe15859ae",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "e200f1c381e8576b83a885fbddb3913a",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/right-speech-reading.html": {
     "searchChip": "tag_Right Speech – Readings__~([Right Speech] &Readings&)",
-    "md5": "09fdec754045ef04acc9277239ca2466",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "e8aa375beaea6f1427ef7c024502d33f",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/right-speech-text.html": {
     "searchChip": "tag_Right Speech – Texts__~([Right Speech] |(#Commentary# #Sutta# #Vinaya#))",
-    "md5": "a0153fe7cd7aa2b72c2f9f43f77737f8",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "1051ed1d5c5ff4aaf8e255e12e3d4f4b",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/false-speech.html": {
     "searchChip": "tag_False speech__[False speech]",
@@ -3525,13 +3525,13 @@
   },
   "tags/idle-chatter.html": {
     "searchChip": "tag_Idle chatter__[Idle chatter]",
-    "md5": "eba7d09efe448dd2d5d6047f681f5415",
-    "_modified": "2026-12-15 14:04:42.000000"
+    "md5": "778b445f11263548401603a5f499439b",
+    "_modified": "2026-12-23 17:00:30.000000"
   },
   "tags/idle-chatter-relevant.html": {
     "searchChip": "tag_Idle chatter – Most relevant__&(|([Idle chatter]+ [Idle chatter]// ~([Idle chatter] |(&Quotes& &Stories&))) !#-)",
-    "md5": "1df133aaf72db8c280e96dff5db4a9e7",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "59d2d7c0461bf0b1a4a8a40e6c644240",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/idle-chatter-qtag.html": {
     "searchChip": "tag_Idle chatter – Questions about__&(&Questions& [Idle chatter]//)",
@@ -3626,12 +3626,12 @@
   "tags/right-action.html": {
     "searchChip": "tag_Right Action__[Right Action]",
     "md5": "8aa89a740a54f7836e7eb8fae207a245",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/killing.html": {
     "searchChip": "tag_Killing__[Killing]",
     "md5": "567cc761922c95c45c7a0d2fb8c8d72f",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/killing-relevant.html": {
     "searchChip": "tag_Killing – Most relevant__&(|([Killing]+ [Killing]// ~([Killing] |(&Quotes& &Stories&))) !#-)",
@@ -3769,7 +3769,7 @@
   "tags/right-mindfulness.html": {
     "searchChip": "tag_Right Mindfulness__[Right Mindfulness]",
     "md5": "0ed3923426a6ede5aa665efbf1c62092",
-    "_modified": "2026-12-19 17:35:08.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/right-mindfulness-relevant.html": {
     "searchChip": "tag_Right Mindfulness – Most relevant__&(|([Right Mindfulness]+ [Right Mindfulness]// ~([Right Mindfulness] |(&Quotes& &Stories&))) !#-)",
@@ -3808,7 +3808,7 @@
   "tags/mindfulness-of-body.html": {
     "searchChip": "tag_Mindfulness of body__[Mindfulness of body]",
     "md5": "85038f600e25db198e192446e70b4095",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/mindfulness-of-body-2.html": {
     "searchChip": "tag_Mindfulness of body__[Mindfulness of body]",
@@ -3907,7 +3907,7 @@
   "tags/postures.html": {
     "searchChip": "tag_Postures__[Postures]",
     "md5": "e56997d1f09e8e5caae4ba022ed0d616",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/postures-relevant.html": {
     "searchChip": "tag_Postures – Most relevant__&(|([Postures]+ [Postures]// ~([Postures] |(&Quotes& &Stories&))) !#-)",
@@ -4177,7 +4177,7 @@
   "tags/mindfulness-of-dhammas.html": {
     "searchChip": "tag_Mindfulness of dhammas__[Mindfulness of dhammas]",
     "md5": "5134f558c2e71f227890ff8eecaf0475",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/hindrances-events.html": {
     "md5": "14994943213a76fb1062f6d056ac76dd",
@@ -4186,7 +4186,7 @@
   "tags/hindrances.html": {
     "searchChip": "tag_Hindrances__[Hindrances]",
     "md5": "216be8a508fd12afa71d33c2e183dfcb",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/hindrances-relevant.html": {
     "searchChip": "tag_Hindrances – Most relevant__&(|([Hindrances]+ [Hindrances]// ~([Hindrances] |(&Quotes& &Stories&))) !#-)",
@@ -4216,7 +4216,7 @@
   "tags/aggregates.html": {
     "searchChip": "tag_Aggregates__[Aggregates]",
     "md5": "9eb1959fe859e4e675697eaee54f9b60",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/aggregates-relevant.html": {
     "searchChip": "tag_Aggregates – Most relevant__&(|([Aggregates]+ [Aggregates]// ~([Aggregates] |(&Quotes& &Stories&))) !#-)",
@@ -4286,7 +4286,7 @@
   "tags/factors-of-awakening.html": {
     "searchChip": "tag_Factors of Awakening__[Factors of Awakening]",
     "md5": "bb91184da3aeaa872b792c29c337689e",
-    "_modified": "2026-12-15 14:48:50.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/factors-of-awakening-relevant.html": {
     "searchChip": "tag_Factors of Awakening – Most relevant__&(|([Factors of Awakening]+ [Factors of Awakening]// ~([Factors of Awakening] |(&Quotes& &Stories&))) !#-)",
@@ -4311,7 +4311,7 @@
   "tags/four-noble-truths.html": {
     "searchChip": "tag_Four Noble Truths__[Four Noble Truths]",
     "md5": "c75fc75f209b27e07f7e1c83fc6c6d33",
-    "_modified": "2026-12-19 17:35:10.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/four-noble-truths-relevant.html": {
     "searchChip": "tag_Four Noble Truths – Most relevant__&(|([Four Noble Truths]+ [Four Noble Truths]// ~([Four Noble Truths] |(&Quotes& &Stories&))) !#-)",
@@ -4431,7 +4431,7 @@
   "tags/right-concentration.html": {
     "searchChip": "tag_Right Concentration__[Right Concentration]",
     "md5": "ac32db47ead98dd8ae6eade74aa123da",
-    "_modified": "2026-12-15 14:48:52.000000"
+    "_modified": "2026-12-23 17:14:54.000000"
   },
   "tags/right-concentration-relevant.html": {
     "searchChip": "tag_Right Concentration – Most relevant__&(|([Right Concentration]+ [Right Concentration]// ~([Right Concentration] |(&Quotes& &Stories&))) !#-)",
@@ -4509,38 +4509,38 @@
   },
   "tags/seclusion.html": {
     "searchChip": "tag_Seclusion__[Seclusion]",
-    "md5": "fe467b4b0420eded2d081ce926ec1442",
-    "_modified": "2026-12-15 14:04:44.000000"
+    "md5": "9b155ec67e94b6605c18759f32c54e99",
+    "_modified": "2026-12-23 17:00:30.000000"
   },
   "tags/seclusion-relevant.html": {
     "searchChip": "tag_Seclusion – Most relevant__&(|([Seclusion]+ [Seclusion]// ~([Seclusion] |(&Quotes& &Stories&))) !#-)",
-    "md5": "db6ac5c5e9690bf4b1e9f5267ac60c6a",
-    "_modified": "2026-12-15 14:19:40.000000"
+    "md5": "acc94611bcce79a2643ce2a849de369b",
+    "_modified": "2026-12-23 17:11:18.000000"
   },
   "tags/seclusion-qtag.html": {
     "searchChip": "tag_Seclusion – Questions about__&(&Questions& [Seclusion]//)",
-    "md5": "b5041465f72da53e81543dda8642f524",
-    "_modified": "2026-12-15 14:19:40.000000"
+    "md5": "21ff90400b475ccba717802159c1549c",
+    "_modified": "2026-12-23 17:11:18.000000"
   },
   "tags/seclusion-atag.html": {
     "searchChip": "tag_Seclusion – Answers involving__&(&Questions& [Seclusion] ![Seclusion]//)",
-    "md5": "6ca641c98488a624987ecee27ecfc053",
-    "_modified": "2026-12-15 14:19:40.000000"
+    "md5": "9fba5bf582269b8006c52dd7e73b6baf",
+    "_modified": "2026-12-23 17:11:18.000000"
   },
   "tags/seclusion-story.html": {
     "searchChip": "tag_Seclusion – Stories__~([Seclusion] &Stories&)",
-    "md5": "dd7ed7d2e9b50c26484c8dbeb7fd9be0",
-    "_modified": "2026-12-15 14:19:40.000000"
+    "md5": "584b948d592bdd7747724b437327890f",
+    "_modified": "2026-12-23 17:11:18.000000"
   },
   "tags/seclusion-quote.html": {
     "searchChip": "tag_Seclusion – Quotes__~([Seclusion] &Quotes&)",
-    "md5": "635e267e89c3dec1247027a85a115721",
-    "_modified": "2026-12-15 14:19:40.000000"
+    "md5": "0107e2e173613e3526805f7aea1371aa",
+    "_modified": "2026-12-23 17:11:18.000000"
   },
   "tags/seclusion-reading.html": {
     "searchChip": "tag_Seclusion – Readings__~([Seclusion] &Readings&)",
-    "md5": "14fb29d5a39a87a2abd187684b33f37b",
-    "_modified": "2026-12-15 14:19:40.000000"
+    "md5": "599c1eb14737a6d52184b3172ad11e52",
+    "_modified": "2026-12-23 17:11:18.000000"
   },
   "tags/directed-thought-and-evaluation-events.html": {
     "md5": "2a666b37911c6cd9d4276323da849f6a",
@@ -4781,7 +4781,7 @@
   "tags/noble-truth-of-suffering.html": {
     "searchChip": "tag_Noble Truth of Suffering__[Noble Truth of Suffering]",
     "md5": "da3b8d063fac9e50bec64a8ba22a5eb5",
-    "_modified": "2026-12-15 14:48:52.000000"
+    "_modified": "2026-12-23 17:14:56.000000"
   },
   "tags/noble-truth-of-suffering-relevant.html": {
     "searchChip": "tag_Noble Truth of Suffering – Most relevant__&(|([Noble Truth of Suffering]+ [Noble Truth of Suffering]// ~([Noble Truth of Suffering] |(&Quotes& &Stories&))) !#-)",
@@ -5119,7 +5119,7 @@
   "tags/cause-of-suffering.html": {
     "searchChip": "tag_Cause of Suffering__[Cause of Suffering]",
     "md5": "fb0705ec2f8007205e3737e4cdef3f35",
-    "_modified": "2026-12-15 14:48:52.000000"
+    "_modified": "2026-12-23 17:14:56.000000"
   },
   "tags/cause-of-suffering-relevant.html": {
     "searchChip": "tag_Cause of Suffering – Most relevant__&(|([Cause of Suffering]+ [Cause of Suffering]// ~([Cause of Suffering] |(&Quotes& &Stories&))) !#-)",
@@ -5178,7 +5178,7 @@
   "tags/cessation-of-suffering.html": {
     "searchChip": "tag_Cessation of Suffering__[Cessation of Suffering]",
     "md5": "419e5465d83a842a361ffa8614abde18",
-    "_modified": "2026-12-15 14:48:52.000000"
+    "_modified": "2026-12-23 17:14:56.000000"
   },
   "tags/cessation-of-suffering-relevant.html": {
     "searchChip": "tag_Cessation of Suffering – Most relevant__&(|([Cessation of Suffering]+ [Cessation of Suffering]// ~([Cessation of Suffering] |(&Quotes& &Stories&))) !#-)",
@@ -5419,12 +5419,12 @@
   "tags/aids-to-awakening.html": {
     "searchChip": "tag_Aids to Awakening__[Aids to Awakening]",
     "md5": "58f232fe116faf03d3ef1e50a5b4c2d2",
-    "_modified": "2026-12-15 14:48:52.000000"
+    "_modified": "2026-12-23 17:14:56.000000"
   },
   "tags/bases-of-success.html": {
     "searchChip": "tag_Bases of Success__[Bases of Success]",
     "md5": "78839e31130a585edd786995d23babf5",
-    "_modified": "2026-12-15 14:48:52.000000"
+    "_modified": "2026-12-23 17:14:56.000000"
   },
   "tags/bases-of-success-relevant.html": {
     "searchChip": "tag_Bases of Success – Most relevant__&(|([Bases of Success]+ [Bases of Success]// ~([Bases of Success] |(&Quotes& &Stories&))) !#-)",
@@ -5449,7 +5449,7 @@
   "tags/faculties.html": {
     "searchChip": "tag_Faculties__[Faculties]",
     "md5": "9e02647bd7ee20e793d89f72e7d9b2b9",
-    "_modified": "2026-12-15 14:48:52.000000"
+    "_modified": "2026-12-23 17:14:56.000000"
   },
   "tags/desire-events.html": {
     "md5": "0ead6670760308fec8893e5166e5f895",
@@ -5696,8 +5696,8 @@
   },
   "tags/tranquility.html": {
     "searchChip": "tag_Tranquility__[Tranquility]",
-    "md5": "861ca1bb1f852f102f917ea0fe0b3cd4",
-    "_modified": "2026-12-15 14:04:46.000000"
+    "md5": "6f774812de030c24c407aff2965a0524",
+    "_modified": "2026-12-23 17:00:32.000000"
   },
   "tags/tranquility-2.html": {
     "searchChip": "tag_Tranquility__[Tranquility]",
@@ -5732,7 +5732,7 @@
   "tags/divine-abidings.html": {
     "searchChip": "tag_Divine Abidings__[Divine Abidings]",
     "md5": "7dbc66cff70e4cf539ba446eb3b24825",
-    "_modified": "2026-12-15 14:48:52.000000"
+    "_modified": "2026-12-23 17:14:56.000000"
   },
   "tags/divine-abidings-relevant.html": {
     "searchChip": "tag_Divine Abidings – Most relevant__&(|([Divine Abidings]+ [Divine Abidings]// ~([Divine Abidings] |(&Quotes& &Stories&))) !#-)",
@@ -5775,8 +5775,8 @@
   },
   "tags/goodwill.html": {
     "searchChip": "tag_Goodwill__[Goodwill]",
-    "md5": "a6d555aa0686682f1752865e35b1e1e5",
-    "_modified": "2026-12-15 14:04:46.000000"
+    "md5": "068c907acd1defdb8885cd05e83c4a96",
+    "_modified": "2026-12-23 17:00:32.000000"
   },
   "tags/goodwill-2.html": {
     "searchChip": "tag_Goodwill__[Goodwill]",
@@ -5785,13 +5785,13 @@
   },
   "tags/goodwill-relevant.html": {
     "searchChip": "tag_Goodwill – Most relevant__&(|([Goodwill]+ [Goodwill]// ~([Goodwill] |(&Quotes& &Stories&))) !#-)",
-    "md5": "bb312cd436b6c38c90d1628a99ab13d1",
-    "_modified": "2026-12-15 14:19:46.000000"
+    "md5": "d66ad31daa2ef7947d0995f5fd9690a4",
+    "_modified": "2026-12-23 17:11:24.000000"
   },
   "tags/goodwill-qtag.html": {
     "searchChip": "tag_Goodwill – Questions about__&(&Questions& [Goodwill]//)",
-    "md5": "63dbfd84afb514828b73c242f86c6d68",
-    "_modified": "2026-12-15 14:19:48.000000"
+    "md5": "ec85a19bfb1e089effa97d25f23da531",
+    "_modified": "2026-12-23 17:11:24.000000"
   },
   "tags/goodwill-atag.html": {
     "searchChip": "tag_Goodwill – Answers involving__&(&Questions& [Goodwill] ![Goodwill]//)",
@@ -5891,7 +5891,7 @@
   "tags/treasures.html": {
     "searchChip": "tag_Treasures__[Treasures]",
     "md5": "d8b8c7e628a4ac63eecc21765f9b3484",
-    "_modified": "2026-12-19 17:35:18.000000"
+    "_modified": "2026-12-23 17:14:56.000000"
   },
   "tags/virtue.html": {
     "searchChip": "tag_Virtue__[Virtue]",
@@ -5970,7 +5970,7 @@
   "tags/learning.html": {
     "searchChip": "tag_Learning__[Learning]",
     "md5": "ee572fd3aa1285a465f8da7bc7e45cf7",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/learning-relevant.html": {
     "searchChip": "tag_Learning – Most relevant__&(|([Learning]+ [Learning]// ~([Learning] |(&Quotes& &Stories&))) !#-)",
@@ -6010,7 +6010,7 @@
   "tags/tipitaka.html": {
     "searchChip": "tag_Tipiṭaka__[Tipiṭaka]",
     "md5": "b3cfc2166bdf3d4895d507f0777db199",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/tipitaka-relevant.html": {
     "searchChip": "tag_Tipiṭaka – Most relevant__&(|([Tipiṭaka]+ [Tipiṭaka]// ~([Tipiṭaka] |(&Quotes& &Stories&))) !#-)",
@@ -6044,7 +6044,7 @@
   "tags/vinaya.html": {
     "searchChip": "tag_Vinaya__[Vinaya]",
     "md5": "efc4f4014ead7598ec6097164fd523f6",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/vinaya-relevant.html": {
     "searchChip": "tag_Vinaya – Most relevant__&(|([Vinaya]+ [Vinaya]// ~([Vinaya] |(&Quotes& &Stories&))) !#-)",
@@ -6233,7 +6233,7 @@
   "tags/perfections.html": {
     "searchChip": "tag_Perfections__[Perfections]",
     "md5": "9d415ebb1ce9fd8f1ce14f27571f9947",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/perfections-relevant.html": {
     "searchChip": "tag_Perfections – Most relevant__&(|([Perfections]+ [Perfections]// ~([Perfections] |(&Quotes& &Stories&))) !#-)",
@@ -6363,7 +6363,7 @@
   "tags/progress-of-insight.html": {
     "searchChip": "tag_Progress of insight__[Progress of insight]",
     "md5": "27040b103b970ae86076d06bc6e7c59a",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/progress-of-insight-relevant.html": {
     "searchChip": "tag_Progress of insight – Most relevant__&(|([Progress of insight]+ [Progress of insight]// ~([Progress of insight] |(&Quotes& &Stories&))) !#-)",
@@ -6448,7 +6448,7 @@
   "tags/stages-of-awakening.html": {
     "searchChip": "tag_Stages of awakening__[Stages of awakening]",
     "md5": "7344d9a5f0c74933e33317de71aa585f",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/stages-of-awakening-relevant.html": {
     "searchChip": "tag_Stages of awakening – Most relevant__&(|([Stages of awakening]+ [Stages of awakening]// ~([Stages of awakening] |(&Quotes& &Stories&))) !#-)",
@@ -6483,7 +6483,7 @@
   "tags/stream-entry.html": {
     "searchChip": "tag_Stream entry__[Stream entry]",
     "md5": "bd2cc5b8db173d2c86282d5a2623489c",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/stream-entry-relevant.html": {
     "searchChip": "tag_Stream entry – Most relevant__&(|([Stream entry]+ [Stream entry]// ~([Stream entry] |(&Quotes& &Stories&))) !#-)",
@@ -6518,12 +6518,12 @@
   "tags/factors-for-stream-entry.html": {
     "searchChip": "tag_Factors for stream entry__[Factors for stream entry]",
     "md5": "e61adbe82457cb599b884c18d020c203",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/association-with-people-of-integrity.html": {
     "searchChip": "tag_Association with people of integrity__[Association with people of integrity]",
     "md5": "b3a0f39108f341f60046a84f4a317f86",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/association-with-people-of-integrity-relevant.html": {
     "searchChip": "tag_Association with people of integrity – Most relevant__&(|([Association with people of integrity]+ [Association with people of integrity]// ~([Association with people of integrity] |(&Quotes& &Stories&))) !#-)",
@@ -6551,18 +6551,18 @@
   },
   "tags/spiritual-friendship.html": {
     "searchChip": "tag_Spiritual friendship__[Spiritual friendship]",
-    "md5": "01a101db381ef8e3d85c68a4caecc197",
-    "_modified": "2026-12-15 14:04:46.000000"
+    "md5": "3c6a73a88554bc488497001f0e92b57a",
+    "_modified": "2026-12-23 17:00:34.000000"
   },
   "tags/spiritual-friendship-relevant.html": {
     "searchChip": "tag_Spiritual friendship – Most relevant__&(|([Spiritual friendship]+ [Spiritual friendship]// ~([Spiritual friendship] |(&Quotes& &Stories&))) !#-)",
-    "md5": "0a214030003ade378382e99db3f682f4",
-    "_modified": "2026-12-15 14:19:50.000000"
+    "md5": "3392c148577fdfab173e7153d45c9f99",
+    "_modified": "2026-12-23 17:11:26.000000"
   },
   "tags/spiritual-friendship-qtag.html": {
     "searchChip": "tag_Spiritual friendship – Questions about__&(&Questions& [Spiritual friendship]//)",
-    "md5": "4b12c6e8ddc99c78f0ac8d1998da5c26",
-    "_modified": "2026-12-15 14:19:50.000000"
+    "md5": "f05326e57fc3b83baf343312d2119982",
+    "_modified": "2026-12-23 17:11:26.000000"
   },
   "tags/spiritual-friendship-atag.html": {
     "searchChip": "tag_Spiritual friendship – Answers involving__&(&Questions& [Spiritual friendship] ![Spiritual friendship]//)",
@@ -6776,7 +6776,7 @@
   "tags/nibbana.html": {
     "searchChip": "tag_Nibbāna__[Nibbāna]",
     "md5": "f58860c5d1580aaa55e21cf14e64d478",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/nibbana-relevant.html": {
     "searchChip": "tag_Nibbāna – Most relevant__&(|([Nibbāna]+ [Nibbāna]// ~([Nibbāna] |(&Quotes& &Stories&))) !#-)",
@@ -6841,7 +6841,7 @@
   "tags/spiritual-search.html": {
     "searchChip": "tag_Spiritual search__[Spiritual search]",
     "md5": "54382af467d7e1426cf96bbd22556bbb",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/spiritual-search-relevant.html": {
     "searchChip": "tag_Spiritual search – Most relevant__&(|([Spiritual search]+ [Spiritual search]// ~([Spiritual search] |(&Quotes& &Stories&))) !#-)",
@@ -7159,38 +7159,38 @@
   },
   "tags/unskillful-qualities.html": {
     "searchChip": "tag_Unskillful qualities__[Unskillful qualities]",
-    "md5": "4d4f6ad0b7e6ef7bfa31b7825c5db8a8",
-    "_modified": "2026-12-19 17:35:22.000000"
+    "md5": "b676a248cc631fc160248d920084c7ba",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/unskillful-qualities-relevant.html": {
     "searchChip": "tag_Unskillful qualities – Most relevant__&(|([Unskillful qualities]+ [Unskillful qualities]// ~([Unskillful qualities] |(&Quotes& &Stories&))) !#-)",
-    "md5": "cad73498792740029d7d200e54918485",
-    "_modified": "2026-12-19 17:35:22.000000"
+    "md5": "9f7697b2b31074d2fc3a26bb067282e4",
+    "_modified": "2026-12-24 12:49:20.000000"
   },
   "tags/unskillful-qualities-qtag.html": {
     "searchChip": "tag_Unskillful qualities – Questions about__&(&Questions& [Unskillful qualities]//)",
-    "md5": "31969396e8cd2587650da3b165f80928",
-    "_modified": "2026-12-19 17:35:22.000000"
+    "md5": "e0236cef0a9e23225fb37687a38d5aaf",
+    "_modified": "2026-12-24 12:49:20.000000"
   },
   "tags/unskillful-qualities-atag.html": {
     "searchChip": "tag_Unskillful qualities – Answers involving__&(&Questions& [Unskillful qualities] ![Unskillful qualities]//)",
-    "md5": "f4d035d6347bcb8af2ec81882f842f74",
-    "_modified": "2026-12-19 17:35:22.000000"
+    "md5": "7e91dec3923dece134640e10484f8309",
+    "_modified": "2026-12-24 12:49:20.000000"
   },
   "tags/unskillful-qualities-story.html": {
     "searchChip": "tag_Unskillful qualities – Stories__~([Unskillful qualities] &Stories&)",
-    "md5": "1a05fdc814fcd85777c11100e46e2bc0",
-    "_modified": "2026-12-19 17:35:22.000000"
+    "md5": "f0aceb53df662135d13bef49308d0dbd",
+    "_modified": "2026-12-24 12:49:20.000000"
   },
   "tags/unskillful-qualities-quote.html": {
     "searchChip": "tag_Unskillful qualities – Quotes__~([Unskillful qualities] &Quotes&)",
-    "md5": "1070d3c1b3059428383605e3d2022977",
-    "_modified": "2026-12-19 17:35:22.000000"
+    "md5": "eee9fcabd3573fa35e3f5f5924106beb",
+    "_modified": "2026-12-24 12:49:20.000000"
   },
   "tags/unwholesome-roots.html": {
     "searchChip": "tag_Unwholesome Roots__[Unwholesome Roots]",
     "md5": "d734833624b53ee46f308704b60be361",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:14:58.000000"
   },
   "tags/unwholesome-roots-relevant.html": {
     "searchChip": "tag_Unwholesome Roots – Most relevant__&(|([Unwholesome Roots]+ [Unwholesome Roots]// ~([Unwholesome Roots] |(&Quotes& &Stories&))) !#-)",
@@ -7335,12 +7335,12 @@
   "tags/biases.html": {
     "searchChip": "tag_Biases__[Biases]",
     "md5": "e1c03acc4817f21a70367fb780600d67",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/outflows.html": {
     "searchChip": "tag_Outflows__[Outflows]",
     "md5": "a4285c77803e4b7586fd7af3f10cf289",
-    "_modified": "2026-12-15 14:48:54.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/becoming.html": {
     "searchChip": "tag_Becoming__[Becoming]",
@@ -7629,61 +7629,61 @@
   "tags/fetters.html": {
     "searchChip": "tag_Fetters__[Fetters]",
     "md5": "8142a1365b219c99ed565b8404b20950",
-    "_modified": "2026-12-15 14:48:56.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/self-identity-view-events.html": {
-    "md5": "d73548022779d6100c9201e1dc7355c9",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "273ed3f73ee39beb038da09260da554b",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view.html": {
     "searchChip": "tag_Self-identity view__[Self-identity view]",
-    "md5": "9efc5d1c4e06f702fa14b3ed4b4f5a64",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "0433e0c9ba6cf5652bb2d3bea772bafc",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/self-identity-view-2.html": {
     "searchChip": "tag_Self-identity view__[Self-identity view]",
-    "md5": "7e64e1e48f412c559b407860a9e94e97",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "c2a629f0e57bc92162834e5bc231ba05",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view-relevant.html": {
     "searchChip": "tag_Self-identity view – Most relevant__&(|([Self-identity view]+ [Self-identity view]// ~([Self-identity view] |(&Quotes& &Stories&))) !#-)",
-    "md5": "93f772550845a6bbb4dd9ea0c2fff0c0",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "33b95febaa1f45f60115341a4aa51dcd",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view-qtag.html": {
     "searchChip": "tag_Self-identity view – Questions about__&(&Questions& [Self-identity view]//)",
-    "md5": "c2cb8490ff0e708e9c8db39f51c08226",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "7991a93a1fc912469413dcf95417ad41",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view-atag.html": {
     "searchChip": "tag_Self-identity view – Answers involving__&(&Questions& [Self-identity view] ![Self-identity view]//)",
-    "md5": "8d02a46ecc1fc2800bd49fd08a3bf054",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "e4e8e50e03ea7510530152a733091e7f",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view-atag-2.html": {
     "searchChip": "tag_Self-identity view – Answers involving__&(&Questions& [Self-identity view] ![Self-identity view]//)",
-    "md5": "745070f5f3cbbed3b99447c4985cf414",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "995b31bef0c04c197f98e537b30d5d76",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view-story.html": {
     "searchChip": "tag_Self-identity view – Stories__~([Self-identity view] &Stories&)",
-    "md5": "a583763da73c0114349e9b748d77967f",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "4054c9f23958d1c2c39bd2065e3bd825",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view-quote.html": {
     "searchChip": "tag_Self-identity view – Quotes__~([Self-identity view] &Quotes&)",
-    "md5": "e777b806bfc8c94f504405c5ce1ac768",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "dab47c76b2c29d710f0fc8304b73d91e",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view-reading.html": {
     "searchChip": "tag_Self-identity view – Readings__~([Self-identity view] &Readings&)",
-    "md5": "8ca1a821433ebf29b590598647d49f2b",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "761dc8f6650e6e45a44b415f8ececf16",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/self-identity-view-text.html": {
     "searchChip": "tag_Self-identity view – Texts__~([Self-identity view] |(#Commentary# #Sutta# #Vinaya#))",
-    "md5": "86018c2f3f2caac4b5ee450de92e9edc",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "24bdb4551a1017f48439b2bc175ef177",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/attachment-to-precepts-and-practices.html": {
     "searchChip": "tag_Attachment to precepts and practices__[Attachment to precepts and practices]",
@@ -7732,38 +7732,38 @@
   },
   "tags/conceit.html": {
     "searchChip": "tag_Conceit__[Conceit]",
-    "md5": "7f7a58c8af1576bf7db6f73563e7332c",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "217599813a9d7fbbd4b841f5fd8da43b",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/conceit-relevant.html": {
     "searchChip": "tag_Conceit – Most relevant__&(|([Conceit]+ [Conceit]// ~([Conceit] |(&Quotes& &Stories&))) !#-)",
-    "md5": "3451829e98b5379d641f1a1bebf7f08e",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "e5af58d98d7f1eac83a3e611cf206367",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/conceit-qtag.html": {
     "searchChip": "tag_Conceit – Questions about__&(&Questions& [Conceit]//)",
-    "md5": "bc8def73eed078614d638912f90857f6",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "b66b3250bcb80698cb14ae3b408e781d",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/conceit-atag.html": {
     "searchChip": "tag_Conceit – Answers involving__&(&Questions& [Conceit] ![Conceit]//)",
-    "md5": "f8df6a0cbdaa7620b6957b1e71927a4f",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "07b6f7a6bea8c957c9fe70590b656b84",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/conceit-story.html": {
     "searchChip": "tag_Conceit – Stories__~([Conceit] &Stories&)",
-    "md5": "9d8de450a62f589104fabbadfea0d30e",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "d075d6444ab1d3de8f7e379996c9ff0c",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/conceit-quote.html": {
     "searchChip": "tag_Conceit – Quotes__~([Conceit] &Quotes&)",
-    "md5": "c80b012faa8dd398ba77334ba46fb8fb",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "35b9962923e3154c55db38d43e873475",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/conceit-text.html": {
     "searchChip": "tag_Conceit – Texts__~([Conceit] |(#Commentary# #Sutta# #Vinaya#))",
-    "md5": "5428cb5d203d5022ce2abc482fca7170",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "a6e7fbe107c0778939ad46a3470e3902",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/heedlessness.html": {
     "searchChip": "tag_Heedlessness__[Heedlessness]",
@@ -7777,7 +7777,7 @@
   "tags/proliferation.html": {
     "searchChip": "tag_Proliferation__[Proliferation]",
     "md5": "a845cc3c58454ba2ce9ddb8ca89ab99b",
-    "_modified": "2026-12-19 17:35:24.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/proliferation-2.html": {
     "searchChip": "tag_Proliferation__[Proliferation]",
@@ -7821,7 +7821,7 @@
   "tags/craving.html": {
     "searchChip": "tag_Craving__[Craving]",
     "md5": "58850ebb368ec9ccc2ae5fb75db55e8f",
-    "_modified": "2026-12-15 14:48:56.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/craving-relevant.html": {
     "searchChip": "tag_Craving – Most relevant__&(|([Craving]+ [Craving]// ~([Craving] |(&Quotes& &Stories&))) !#-)",
@@ -7863,125 +7863,120 @@
     "md5": "7efa143ab071c4ec81269605dbf1cff4",
     "_modified": "2026-12-15 14:19:56.000000"
   },
-  "tags/conceit-related.html": {
-    "searchChip": "tag_Conceit-related__[Conceit-related]",
-    "md5": "e9e0001b53e9ca2cb330d47e450b033e",
-    "_modified": "2026-12-15 14:48:56.000000"
-  },
   "tags/judgementalism.html": {
     "searchChip": "tag_Judgementalism__[Judgementalism]",
-    "md5": "d024800a0abaac10906138bf9ed1fd5a",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "ccd5c5f32fa30cf308b498a9a69464c3",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/judgementalism-relevant.html": {
     "searchChip": "tag_Judgementalism – Most relevant__&(|([Judgementalism]+ [Judgementalism]// ~([Judgementalism] |(&Quotes& &Stories&))) !#-)",
-    "md5": "724e4cca9c0d51b53213804718a132a4",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "1a48e8fb4d4a7a1683ac3642a79329e6",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/judgementalism-qtag.html": {
     "searchChip": "tag_Judgementalism – Questions about__&(&Questions& [Judgementalism]//)",
-    "md5": "a70beb58eca8562b2b65883735d080ad",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "bcad37544b1cdf72775574952a8d3502",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/judgementalism-atag.html": {
     "searchChip": "tag_Judgementalism – Answers involving__&(&Questions& [Judgementalism] ![Judgementalism]//)",
-    "md5": "9c88001ada8fcb77eaaf9768d33b6a53",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "f8f4bea7111a6fc7292cfb1809a5c927",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/judgementalism-story.html": {
     "searchChip": "tag_Judgementalism – Stories__~([Judgementalism] &Stories&)",
-    "md5": "66cce95213b5a6c67df205e86b246df1",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "1681a8db58057cce0e89bfde470cad53",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/judgementalism-quote.html": {
     "searchChip": "tag_Judgementalism – Quotes__~([Judgementalism] &Quotes&)",
-    "md5": "67a1561e1624e8c265e870a0611c1273",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "081567abee2e29218cbb5c7f4f97b3af",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/judgementalism-text.html": {
     "searchChip": "tag_Judgementalism – Texts__~([Judgementalism] |(#Commentary# #Sutta# #Vinaya#))",
-    "md5": "7ba5e7839a0ed690f630274a1e41c5da",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "f19c7e156ee581bb750c3f7230496783",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/perfectionism.html": {
     "searchChip": "tag_Perfectionism__[Perfectionism]",
-    "md5": "0b0a72b5cf766f11526baad864dbd3a4",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "579e53f607b86ab70109602b716cce68",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/perfectionism-relevant.html": {
     "searchChip": "tag_Perfectionism – Most relevant__&(|([Perfectionism]+ [Perfectionism]// ~([Perfectionism] |(&Quotes& &Stories&))) !#-)",
-    "md5": "16123721253d86a60dc3f46c90f607cb",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "ea9253e6eb26640a90a64dc1c402ea7e",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/perfectionism-qtag.html": {
     "searchChip": "tag_Perfectionism – Questions about__&(&Questions& [Perfectionism]//)",
-    "md5": "9daabe567ad9fd72e1064b5ead4b6f9f",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "07babd8f7025705493e35ae67df89324",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/perfectionism-atag.html": {
     "searchChip": "tag_Perfectionism – Answers involving__&(&Questions& [Perfectionism] ![Perfectionism]//)",
-    "md5": "5ed04300693e3b1b74143652ba896b6e",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "5d99ab286eceebce0370476de859aaf5",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/perfectionism-story.html": {
     "searchChip": "tag_Perfectionism – Stories__~([Perfectionism] &Stories&)",
-    "md5": "c9f8493d0bbff8910c9ed65a805cd06f",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "56612936a7141ab67ae3910021ca0f61",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/perfectionism-quote.html": {
     "searchChip": "tag_Perfectionism – Quotes__~([Perfectionism] &Quotes&)",
-    "md5": "e9163994495f73c0ac4ef64b1b5ddd40",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "f4145affe0824746e0c1994a42cc60c4",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/jealousy.html": {
     "searchChip": "tag_Jealousy__[Jealousy]",
-    "md5": "cfd1f10421c2b6c3c4cb1f6bf4a350e4",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "7039b87c7bbf487d213caf72bf0e0e93",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/competitiveness.html": {
     "searchChip": "tag_Competitiveness__[Competitiveness]",
-    "md5": "22e080a49f580280ff4df96d411f3f47",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "a811f3787f75bd2c1776f1b826775b6f",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/selfishness.html": {
     "searchChip": "tag_Selfishness__[Selfishness]",
-    "md5": "601e66c5f63249ed77e60bf2281bc2c2",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "e0ed03aa326b025c17e988e11f46bd28",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/guiltshameinadequacy.html": {
     "searchChip": "tag_Guilt/shame/inadequacy__[Guilt/shame/inadequacy]",
-    "md5": "7a29ccce56c27776d7753cba3f20e0fd",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "cd8832a953612cd7f5b40111f6cefcdd",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/guiltshameinadequacy-relevant.html": {
     "searchChip": "tag_Guilt/shame/inadequacy – Most relevant__&(|([Guilt/shame/inadequacy]+ [Guilt/shame/inadequacy]// ~([Guilt/shame/inadequacy] |(&Quotes& &Stories&))) !#-)",
-    "md5": "15f2b6d7308e3d1efaa09196dcc7a7f4",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "44816d275790c27fdf816d4469252b0d",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/guiltshameinadequacy-qtag.html": {
     "searchChip": "tag_Guilt/shame/inadequacy – Questions about__&(&Questions& [Guilt/shame/inadequacy]//)",
-    "md5": "d40d16ebdf408282731643e0c0e78ba8",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "642d385f039c06626489c91c4a4073f1",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/guiltshameinadequacy-atag.html": {
     "searchChip": "tag_Guilt/shame/inadequacy – Answers involving__&(&Questions& [Guilt/shame/inadequacy] ![Guilt/shame/inadequacy]//)",
-    "md5": "1019e00a6bb4340b8d779a5037cdefaa",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "cd66b1d7800e7ded472f788034f5a893",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/guiltshameinadequacy-story.html": {
     "searchChip": "tag_Guilt/shame/inadequacy – Stories__~([Guilt/shame/inadequacy] &Stories&)",
-    "md5": "4e95737ce51a23325effbcf0363ebbb2",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "17e56b6e05f617460069a49ec75d1abc",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/guiltshameinadequacy-quote.html": {
     "searchChip": "tag_Guilt/shame/inadequacy – Quotes__~([Guilt/shame/inadequacy] &Quotes&)",
-    "md5": "faa3f7a686c687c1f320988d5dccb9dc",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "b8b11fc6d862dd02cd79b65211cf2172",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/self-pity.html": {
     "searchChip": "tag_Self-pity__[Self-pity]",
-    "md5": "a2185bce83684842a9769ebf69ad29bd",
-    "_modified": "2026-12-15 14:04:48.000000"
+    "md5": "22415573d331c062b9c64d524c114054",
+    "_modified": "2026-12-23 17:33:46.000000"
   },
   "tags/depression.html": {
     "searchChip": "tag_Depression__[Depression]",
@@ -8054,14 +8049,14 @@
     "_modified": "2026-12-15 14:04:48.000000"
   },
   "tags/indeterminate-qualities.html": {
-    "searchChip": "tag_Indeterminate qualities__[Indeterminate qualities]",
-    "md5": "6d3481c9ca1428e61302e7cadb91bf6d",
-    "_modified": "2026-12-19 17:35:26.000000"
+    "searchChip": "tags_Indeterminate qualities (37 apt subtags)__`\\[(aggregates|aspects of understanding|attitude|beauty|benefit/gratification|birth|body/form|characteristics of existence|conditionality|consciousness|contact|dependent origination|drawbacks|emotion|emptiness|escape|fear|feeling|food|habits|humor|idealism|impermanence|indeterminate qualities|intuition|lawfulness|moods of the mind|naturalness|non-identification|not-self|nutriment|perception|personality|sense bases|suchness|suffering|volition|volitional formations)\\]`",
+    "md5": "9e07dd186f787854aa7aeb40d7a78576",
+    "_modified": "2026-12-23 17:23:28.000000"
   },
   "tags/nutriment.html": {
     "searchChip": "tag_Nutriment__[Nutriment]",
     "md5": "e4efd68b0276961efa54cf1b22250c2e",
-    "_modified": "2026-12-15 14:48:56.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/food.html": {
     "searchChip": "tag_Food__[Food]",
@@ -8389,7 +8384,7 @@
   "tags/dependent-origination.html": {
     "searchChip": "tag_Dependent origination__[Dependent origination]",
     "md5": "27c089cdefe3f8f26ce50966bfa557e5",
-    "_modified": "2026-12-19 17:35:28.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/dependent-origination-relevant.html": {
     "searchChip": "tag_Dependent origination – Most relevant__&(|([Dependent origination]+ [Dependent origination]// ~([Dependent origination] |(&Quotes& &Stories&))) !#-)",
@@ -8443,7 +8438,7 @@
   "tags/clinging.html": {
     "searchChip": "tag_Clinging__[Clinging]",
     "md5": "f77b4f0059e16dfc5dedde23a42acaef",
-    "_modified": "2026-12-19 17:35:26.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/clinging-2.html": {
     "searchChip": "tag_Clinging__[Clinging]",
@@ -8507,7 +8502,7 @@
   "tags/characteristics-of-existence.html": {
     "searchChip": "tag_Characteristics of existence__[Characteristics of existence]",
     "md5": "50a8bc222cb816fafac104ef64a44214",
-    "_modified": "2026-12-15 14:48:56.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/characteristics-of-existence-relevant.html": {
     "searchChip": "tag_Characteristics of existence – Most relevant__&(|([Characteristics of existence]+ [Characteristics of existence]// ~([Characteristics of existence] |(&Quotes& &Stories&))) !#-)",
@@ -8759,7 +8754,7 @@
   "tags/aspects-of-understanding.html": {
     "searchChip": "tag_Aspects of Understanding__[Aspects of Understanding]",
     "md5": "0188c264b01e1344de4782eb37b55452",
-    "_modified": "2026-12-15 14:48:56.000000"
+    "_modified": "2026-12-23 17:15:00.000000"
   },
   "tags/drawbacks.html": {
     "searchChip": "tag_Drawbacks__[Drawbacks]",
@@ -8814,7 +8809,7 @@
   "tags/personality.html": {
     "searchChip": "tag_Personality__[Personality]",
     "md5": "7541aa5199a4eb7c06988fa3841e408d",
-    "_modified": "2026-12-15 14:48:56.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/personality-relevant.html": {
     "searchChip": "tag_Personality – Most relevant__&(|([Personality]+ [Personality]// ~([Personality] |(&Quotes& &Stories&))) !#-)",
@@ -8989,7 +8984,7 @@
   "tags/three-refuges.html": {
     "searchChip": "tag_Three Refuges__[Three Refuges]",
     "md5": "802bded11e41d0486d67c30dcbd0b40a",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/three-refuges-relevant.html": {
     "searchChip": "tag_Three Refuges – Most relevant__&(|([Three Refuges]+ [Three Refuges]// ~([Three Refuges] |(&Quotes& &Stories&))) !#-)",
@@ -9029,7 +9024,7 @@
   "tags/buddha.html": {
     "searchChip": "tag_Buddha__[Buddha]",
     "md5": "b551cc66c18e6518426f53c15df4a285",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/buddha-relevant.html": {
     "searchChip": "tag_Buddha – Most relevant__&(|([Buddha]+ [Buddha]// ~([Buddha] |(&Quotes& &Stories&))) !#-)",
@@ -9211,7 +9206,7 @@
   "tags/sangha.html": {
     "searchChip": "tag_Saṅgha__[Saṅgha]",
     "md5": "ef91dff2712545ab150e95fe5a53c033",
-    "_modified": "2026-12-19 17:35:32.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/sangha-relevant.html": {
     "searchChip": "tag_Saṅgha – Most relevant__&(|([Saṅgha]+ [Saṅgha]// ~([Saṅgha] |(&Quotes& &Stories&))) !#-)",
@@ -9241,7 +9236,7 @@
   "tags/devotional-practice.html": {
     "searchChip": "tag_Devotional practice__[Devotional practice]",
     "md5": "2f722e592bc15365166c03f072850caa",
-    "_modified": "2026-12-17 13:51:06.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/devotional-practice-relevant.html": {
     "searchChip": "tag_Devotional practice – Most relevant__&(|([Devotional practice]+ [Devotional practice]// ~([Devotional practice] |(&Quotes& &Stories&))) !#-)",
@@ -9271,7 +9266,7 @@
   "tags/ceremonyritual.html": {
     "searchChip": "tag_Ceremony/ritual__[Ceremony/ritual]",
     "md5": "3a3cf4219a9ed848b26f61af54fb6044",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/ceremonyritual-relevant.html": {
     "searchChip": "tag_Ceremony/ritual – Most relevant__&(|([Ceremony/ritual]+ [Ceremony/ritual]// ~([Ceremony/ritual] |(&Quotes& &Stories&))) !#-)",
@@ -9325,7 +9320,7 @@
   "tags/chanting.html": {
     "searchChip": "tag_Chanting__[Chanting]",
     "md5": "135f366122193bf95aea5e19cc44be54",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/chanting-relevant.html": {
     "searchChip": "tag_Chanting – Most relevant__&(|([Chanting]+ [Chanting]// ~([Chanting] |(&Quotes& &Stories&))) !#-)",
@@ -9444,7 +9439,7 @@
   "tags/festival-days.html": {
     "searchChip": "tag_Festival days__[Festival days]",
     "md5": "6cd02744b7ceb98e0d737da72d0da0bd",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/lunar-observance-days.html": {
     "searchChip": "tag_Lunar observance days__[Lunar observance days]",
@@ -9526,9 +9521,9 @@
     "_modified": "2026-12-15 14:20:02.000000"
   },
   "tags/objects-of-veneration.html": {
-    "searchChip": "tag_Objects of veneration__[Objects of veneration]",
-    "md5": "63973176de12f9a3cca8a38263a6197b",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "searchChip": "tags_Objects of veneration (8 subtags)__|([Ajahn Chah Stupa] [Amulets] [Bodhi Tree] [Buddha images] [Icons] [Malas] [Objects of veneration] [Relics] [Stupas/monuments])",
+    "md5": "e1fe7a5689fded6cdf5584281c54dff6",
+    "_modified": "2026-12-23 17:14:34.000000"
   },
   "tags/relics.html": {
     "searchChip": "tag_Relics__[Relics]",
@@ -9538,7 +9533,7 @@
   "tags/stupasmonuments.html": {
     "searchChip": "tag_Stupas/monuments__[Stupas/monuments]",
     "md5": "03f12bb4e5a4386713d7bd4fb2076a6e",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/bodhi-tree.html": {
     "searchChip": "tag_Bodhi Tree__[Bodhi Tree]",
@@ -9593,7 +9588,7 @@
   "tags/precepts.html": {
     "searchChip": "tag_Precepts__[Precepts]",
     "md5": "f8910b5e73e4bed66f3cc8306b440236",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/precepts-relevant.html": {
     "searchChip": "tag_Precepts – Most relevant__&(|([Precepts]+ [Precepts]// ~([Precepts] |(&Quotes& &Stories&))) !#-)",
@@ -9623,7 +9618,7 @@
   "tags/five-precepts.html": {
     "searchChip": "tag_Five Precepts__[Five Precepts]",
     "md5": "81934077e7b26b8a5a54d9e851b11e51",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/five-precepts-relevant.html": {
     "searchChip": "tag_Five Precepts – Most relevant__&(|([Five Precepts]+ [Five Precepts]// ~([Five Precepts] |(&Quotes& &Stories&))) !#-)",
@@ -9703,7 +9698,7 @@
   "tags/eight-precepts.html": {
     "searchChip": "tag_Eight Precepts__[Eight Precepts]",
     "md5": "7008e5d0dabfb10146bd3d6459e93d94",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/eight-precepts-relevant.html": {
     "searchChip": "tag_Eight Precepts – Most relevant__&(|([Eight Precepts]+ [Eight Precepts]// ~([Eight Precepts] |(&Quotes& &Stories&))) !#-)",
@@ -9751,8 +9746,8 @@
   },
   "tags/meditation.html": {
     "searchChip": "tag_Meditation__[Meditation]",
-    "md5": "1b4e0b0c38fad0645439e28afc11afe1",
-    "_modified": "2026-12-17 13:51:08.000000"
+    "md5": "09b523143e12a4930229a3dbb5350693",
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/meditation-relevant.html": {
     "searchChip": "tag_Meditation – Most relevant__&(|([Meditation]+ [Meditation]// ~([Meditation] |(&Quotes& &Stories&))) !#-)",
@@ -9812,7 +9807,7 @@
   "tags/meditationtechniques.html": {
     "searchChip": "tag_Meditation/Techniques__[Meditation/Techniques]",
     "md5": "a0813fa8cbff38c179ec7ee580c88f4e",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/meditationtechniques-relevant.html": {
     "searchChip": "tag_Meditation/Techniques – Most relevant__&(|([Meditation/Techniques]+ [Meditation/Techniques]// ~([Meditation/Techniques] |(&Quotes& &Stories&))) !#-)",
@@ -9907,7 +9902,7 @@
   "tags/mantra.html": {
     "searchChip": "tag_Mantra__[Mantra]",
     "md5": "654993574736be6ac665fdcc3fe8e7c7",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/koan.html": {
     "searchChip": "tag_Koan__[Koan]",
@@ -10025,7 +10020,7 @@
   "tags/recollection.html": {
     "searchChip": "tag_Recollection__[Recollection]",
     "md5": "540a56273ae90fbbf7ab38b1ca9f5d9d",
-    "_modified": "2026-12-15 14:48:58.000000"
+    "_modified": "2026-12-23 17:15:02.000000"
   },
   "tags/recollection-relevant.html": {
     "searchChip": "tag_Recollection – Most relevant__&(|([Recollection]+ [Recollection]// ~([Recollection] |(&Quotes& &Stories&))) !#-)",
@@ -10224,7 +10219,7 @@
   "tags/protective-meditations.html": {
     "searchChip": "tag_Protective Meditations__[Protective Meditations]",
     "md5": "54353a5f1d7f22598486b984540fc03b",
-    "_modified": "2026-12-15 14:49:00.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/posturesitting.html": {
     "searchChip": "tag_Posture/Sitting__[Posture/Sitting]",
@@ -10308,8 +10303,8 @@
   },
   "tags/posturestanding.html": {
     "searchChip": "tag_Posture/Standing__[Posture/Standing]",
-    "md5": "70cf5af527fd01b6823d70f27dc3663a",
-    "_modified": "2026-12-15 14:04:52.000000"
+    "md5": "7ed94817bccde9ec34417f585a26a620",
+    "_modified": "2026-12-23 17:00:38.000000"
   },
   "tags/mudra.html": {
     "searchChip": "tag_Mudra__[Mudra]",
@@ -10318,43 +10313,43 @@
   },
   "tags/meditation-retreats.html": {
     "searchChip": "tag_Meditation retreats__[Meditation retreats]",
-    "md5": "b68a413cdf7ee42a3bb8673e568d179e",
-    "_modified": "2026-12-15 14:04:52.000000"
+    "md5": "c191210207324b9e49d5dbae09168bb5",
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/meditation-retreats-relevant.html": {
     "searchChip": "tag_Meditation retreats – Most relevant__&(|([Meditation retreats]+ [Meditation retreats]// ~([Meditation retreats] |(&Quotes& &Stories&))) !#-)",
-    "md5": "5f7b1ea9b85473d78a6be197a0c8c328",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "488c77e542477a2398db080b79114215",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/meditation-retreats-qtag.html": {
     "searchChip": "tag_Meditation retreats – Questions about__&(&Questions& [Meditation retreats]//)",
-    "md5": "6d72a6d8d5810fa09c2342d4efdc08e8",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "90325497d156c151630f8176f7a02c86",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/meditation-retreats-atag.html": {
     "searchChip": "tag_Meditation retreats – Answers involving__&(&Questions& [Meditation retreats] ![Meditation retreats]//)",
-    "md5": "6308baaa5f52823774b6d33386d796e8",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "034bd7f0d9ec14e56e4a6d95ea99fe3e",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/meditation-retreats-story.html": {
     "searchChip": "tag_Meditation retreats – Stories__~([Meditation retreats] &Stories&)",
-    "md5": "35c8ec900b1b0ea074b00226a770be29",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "b3555f17f05ad27a2746fbf24eaf6529",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/meditation-retreats-quote.html": {
     "searchChip": "tag_Meditation retreats – Quotes__~([Meditation retreats] &Quotes&)",
-    "md5": "3148e662dd2726b13ee5ee7017f243ce",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "5a72fce1638262f322cbfbbe7e77816d",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/meditation-retreats-reference.html": {
     "searchChip": "tag_Meditation retreats – References__~([Meditation retreats] #Reference#)",
-    "md5": "9e25592a760d1ed8c1b06e58ac470712",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "f48be326de9ce72f8b5c2f54a76cad7a",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/meditationresults.html": {
     "searchChip": "tag_Meditation/Results__[Meditation/Results]",
     "md5": "8bc4f9ec04dc7fb35358c0bdb4e1846d",
-    "_modified": "2026-12-15 14:49:00.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/meditationresults-relevant.html": {
     "searchChip": "tag_Meditation/Results – Most relevant__&(|([Meditation/Results]+ [Meditation/Results]// ~([Meditation/Results] |(&Quotes& &Stories&))) !#-)",
@@ -10612,58 +10607,58 @@
     "_modified": "2026-12-15 14:20:06.000000"
   },
   "tags/teaching-dhamma-events.html": {
-    "md5": "2d3e18f1923b694e1be3c1f2c3c3b2e9",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "9424e7f5e8cbc1873372a25ab11df41a",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma.html": {
     "searchChip": "tag_Teaching Dhamma__[Teaching Dhamma]",
-    "md5": "2193f5f3da26f6eb104e064b0c283d7d",
-    "_modified": "2026-12-19 17:35:38.000000"
+    "md5": "3d4465b86fce7aa7b0e3c6116444d3b5",
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/teaching-dhamma-2.html": {
     "searchChip": "tag_Teaching Dhamma__[Teaching Dhamma]",
-    "md5": "ff8289b3374ae67e93c6e979e46b9853",
-    "_modified": "2026-12-19 17:35:38.000000"
+    "md5": "9e0dbc3101dccce75402e2d80cbab49b",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma-relevant.html": {
     "searchChip": "tag_Teaching Dhamma – Most relevant__&(|([Teaching Dhamma]+ [Teaching Dhamma]// ~([Teaching Dhamma] |(&Quotes& &Stories&))) !#-)",
-    "md5": "4d79f9311b36c30ac2596a32bea61c3d",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "b2ffe23da45b1a7f4ebd7c81b0b1c707",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma-relevant-2.html": {
     "searchChip": "tag_Teaching Dhamma – Most relevant__&(|([Teaching Dhamma]+ [Teaching Dhamma]// ~([Teaching Dhamma] |(&Quotes& &Stories&))) !#-)",
-    "md5": "b146f15c8de27fa9afd2b7077f4c95bb",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "815fb41b5c659dd4aa6f26e4e26d5644",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma-qtag.html": {
     "searchChip": "tag_Teaching Dhamma – Questions about__&(&Questions& [Teaching Dhamma]//)",
-    "md5": "3931d46ad245ef7725039b9d05810ac8",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "cd657c69579f6d719953ee823a939d18",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma-atag.html": {
     "searchChip": "tag_Teaching Dhamma – Answers involving__&(&Questions& [Teaching Dhamma] ![Teaching Dhamma]//)",
-    "md5": "af2144f332caee3e615a35e678a462da",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "95883ddce9dc0bd00392d75da061aa18",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma-story.html": {
     "searchChip": "tag_Teaching Dhamma – Stories__~([Teaching Dhamma] &Stories&)",
-    "md5": "7158201f12751d8e71195544aa319343",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "a84afb2ce53a83d15622625d3db30662",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma-quote.html": {
     "searchChip": "tag_Teaching Dhamma – Quotes__~([Teaching Dhamma] &Quotes&)",
-    "md5": "41d2e79ec45fa655034e91d1a9dc6c0e",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "decb047ae7810466fef3ebec9a575708",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma-reading.html": {
     "searchChip": "tag_Teaching Dhamma – Readings__~([Teaching Dhamma] &Readings&)",
-    "md5": "b06fe1b699a6049b036fd208397bca46",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "986c78fd14e03c5b60f2ecb89d3ca3fc",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/teaching-dhamma-text.html": {
     "searchChip": "tag_Teaching Dhamma – Texts__~([Teaching Dhamma] |(#Commentary# #Sutta# #Vinaya#))",
-    "md5": "c0e57519f00196e9ea46080286362105",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "4471fb0fe78354a5f3d09dcfdd3c5142",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/gradual-teaching-events.html": {
     "md5": "d8722357db930332c425f49a6b4c7b7b",
@@ -10672,7 +10667,7 @@
   "tags/gradual-teaching.html": {
     "searchChip": "tag_Gradual Teaching__[Gradual Teaching]",
     "md5": "51ebd5b207e5ee96dfbd667698dfa9b9",
-    "_modified": "2026-12-19 17:35:38.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/gradual-teaching-relevant.html": {
     "searchChip": "tag_Gradual Teaching – Most relevant__&(|([Gradual Teaching]+ [Gradual Teaching]// ~([Gradual Teaching] |(&Quotes& &Stories&))) !#-)",
@@ -10847,7 +10842,7 @@
   "tags/stories.html": {
     "searchChip": "tag_Stories__[Stories]",
     "md5": "0443e03afc8ef35304caae72bdaf9fab",
-    "_modified": "2026-12-15 14:49:00.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/jataka-tales.html": {
     "searchChip": "tag_Jātaka Tales__[Jātaka Tales]",
@@ -10906,7 +10901,7 @@
   "tags/dhamma-books.html": {
     "searchChip": "tag_Dhamma books__[Dhamma books]",
     "md5": "af7bf0413c4187b88811cd7db32718af",
-    "_modified": "2026-12-15 14:49:00.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/dhamma-books-relevant.html": {
     "searchChip": "tag_Dhamma books – Most relevant__&(|([Dhamma books]+ [Dhamma books]// ~([Dhamma books] |(&Quotes& &Stories&))) !#-)",
@@ -10975,8 +10970,8 @@
   },
   "tags/teachers.html": {
     "searchChip": "tag_Teachers__[Teachers]",
-    "md5": "a4021b9467221aa4b6197c58983b75b9",
-    "_modified": "2026-12-19 17:35:40.000000"
+    "md5": "2836511526b6f95ce00beefec5951d3f",
+    "_modified": "2026-12-23 17:33:50.000000"
   },
   "tags/teachers-relevant.html": {
     "searchChip": "tag_Teachers – Most relevant__&(|([Teachers]+ [Teachers]// ~([Teachers] |(&Quotes& &Stories&))) !#-)",
@@ -11010,8 +11005,8 @@
   },
   "tags/monastic-teachers.html": {
     "searchChip": "tag_Monastic teachers__[Monastic teachers]",
-    "md5": "5cd36f1484afbacb2768f8b0cca17f18",
-    "_modified": "2026-12-17 13:51:08.000000"
+    "md5": "6ea8003440644e4c0b179a22958c07ae",
+    "_modified": "2026-12-23 17:33:50.000000"
   },
   "tags/thai-forest-tradition-events.html": {
     "md5": "ab5a2a58ddf11623dcee547e26649b02",
@@ -11020,7 +11015,7 @@
   "tags/thai-forest-tradition.html": {
     "searchChip": "tag_Thai Forest Tradition__[Thai Forest Tradition]",
     "md5": "5873292b9e1df20029cb070b9fcd7fba",
-    "_modified": "2026-12-17 13:51:08.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/thai-forest-tradition-relevant.html": {
     "searchChip": "tag_Thai Forest Tradition – Most relevant__&(|([Thai Forest Tradition]+ [Thai Forest Tradition]// ~([Thai Forest Tradition] |(&Quotes& &Stories&))) !#-)",
@@ -11244,7 +11239,7 @@
   "tags/ajahn-chah-lineage.html": {
     "searchChip": "tag_Ajahn Chah lineage__[Ajahn Chah lineage]",
     "md5": "b74d2064ae01856d625eded1b3e0d13b",
-    "_modified": "2026-12-17 13:51:10.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/ajahn-chah-lineage-relevant.html": {
     "searchChip": "tag_Ajahn Chah lineage – Most relevant__&(|([Ajahn Chah lineage]+ [Ajahn Chah lineage]// ~([Ajahn Chah lineage] |(&Quotes& &Stories&))) !#-)",
@@ -11274,7 +11269,7 @@
   "tags/thai-ajahn-chah-lineage.html": {
     "searchChip": "tag_Thai Ajahn Chah lineage__[Thai Ajahn Chah lineage]",
     "md5": "790e34b476dd07ea7062f839667925ab",
-    "_modified": "2026-12-17 13:51:10.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/ajahn-jun.html": {
     "searchChip": "tag_Ajahn Jun__[Ajahn Jun]",
@@ -11473,7 +11468,7 @@
   "tags/western-ajahn-chah-lineage.html": {
     "searchChip": "tag_Western Ajahn Chah lineage__[Western Ajahn Chah lineage]",
     "md5": "d17ef60f006ba88e29f67cd6d291f3c9",
-    "_modified": "2026-12-17 13:51:10.000000"
+    "_modified": "2026-12-23 17:15:04.000000"
   },
   "tags/ajahn-sumedho-events.html": {
     "md5": "68f8fb7a88d1734d12bbc10063c01066",
@@ -11911,12 +11906,12 @@
   "tags/other-thai-forest-teachers.html": {
     "searchChip": "tag_Other Thai Forest teachers__[Other Thai Forest teachers]",
     "md5": "cc893491688ce1ec89cf46405b0e094d",
-    "_modified": "2026-12-17 13:51:10.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/thai-teachers.html": {
-    "searchChip": "tag_Thai teachers__[Thai teachers]",
-    "md5": "6fd7ae94a11d9da11577ebd8f0251c41",
-    "_modified": "2026-12-17 13:51:10.000000"
+    "searchChip": "tags_Thai teachers (33 subtags)__`\\[(ajahn baen|ajahn buddhadasa|ajahn chai|ajahn chorp|ajahn dohn|ajahn dune|ajahn fuang|ajahn fun|ajahn gi|ajahn jia|ajahn jumnien|ajahn khao|ajahn kinaree|ajahn lee dhammadharo|ajahn maha boowa|ajahn maha chatchai|ajahn pannananda|ajahn phut|ajahn plien|ajahn sanong|ajahn sim|ajahn supah|ajahn suwat|ajahn teean|ajahn thate|ajahn thoon|ajahn tongrat|ajahn utane|ajahn waen|ajahn wan|ajahn wanchai|mae chee kaew|mae chee sansanee|thai teachers)\\]`",
+    "md5": "d91c4950cac3f5bd76aad721a7ce7866",
+    "_modified": "2026-12-23 17:23:32.000000"
   },
   "tags/ajahn-lee-dhammadharo.html": {
     "searchChip": "tag_Ajahn Lee Dhammadharo__[Ajahn Lee Dhammadharo]",
@@ -12209,9 +12204,9 @@
     "_modified": "2026-12-15 14:04:54.000000"
   },
   "tags/western-teachers.html": {
-    "searchChip": "tag_Western teachers__[Western teachers]",
-    "md5": "61455c44ff672864389ad39d97c53d7a",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "searchChip": "tags_Western teachers (5 subtags)__|([Ajahn Khantipālo] [Ajahn Paññāvaḍḍho] [Ajahn Piyadhammo] [Ajahn Santikaro] [Ajahn Ṭhānissaro] [Western teachers])",
+    "md5": "cbd3a7e2759f21b6a8bbbedb94d02287",
+    "_modified": "2026-12-23 17:23:34.000000"
   },
   "tags/ajahn-khantipalo.html": {
     "searchChip": "tag_Ajahn Khantipālo__[Ajahn Khantipālo]",
@@ -12256,7 +12251,7 @@
   "tags/other-thai-monastics.html": {
     "searchChip": "tag_Other Thai monastics__[Other Thai monastics]",
     "md5": "03b00c7d065a12d9cd9902458b53fab7",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/ajahn-vajirayan.html": {
     "searchChip": "tag_Ajahn Vajirayan__[Ajahn Vajirayan]",
@@ -12324,9 +12319,9 @@
     "_modified": "2026-12-15 14:04:54.000000"
   },
   "tags/early-teachers.html": {
-    "searchChip": "tag_Early teachers__[Early teachers]",
-    "md5": "1da27f6312eb7c3b0bc67e2ecd654f02",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "searchChip": "tags_Early teachers (2 subtags)__|([Early teachers] [Ven. Nāgasena] [Ācariya Nāgārjuna])",
+    "md5": "0540574bc82e0fb8a3fe8640c17623e8",
+    "_modified": "2026-12-23 17:23:34.000000"
   },
   "tags/ven-nagasena.html": {
     "searchChip": "tag_Ven. Nāgasena__[Ven. Nāgasena]",
@@ -12334,9 +12329,9 @@
     "_modified": "2026-12-15 14:04:54.000000"
   },
   "tags/other-theravada-monastics.html": {
-    "searchChip": "tag_Other Theravāda monastics__[Other Theravāda monastics]",
-    "md5": "541400ba2229a5c064eb67942378f4ce",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "searchChip": "tags_Other Theravāda monastics (14 subtags)__|([Ayya Tathālokā] [Bhante Dharmawara] [Bhante Gunaratana] [Bhante Rahula] [Bhikkhu Bodhi] [Dr. Saddhatissa] [Mahasi Sayadaw] [Other Theravāda monastics] [Pa Auk Sayadaw] [Preah Mahāghosānanda] [Taungpulu Sayadaw] [Ven. Ananda Maitreya] [Ven. Anālayo] [Ven. Ñāṇamoli] [Ven. Ñāṇatiloka])",
+    "md5": "0d6ec985dc1dda5b53679c1fbcd745d0",
+    "_modified": "2026-12-23 17:33:52.000000"
   },
   "tags/mahasi-sayadaw.html": {
     "searchChip": "tag_Mahasi Sayadaw__[Mahasi Sayadaw]",
@@ -12414,9 +12409,9 @@
     "_modified": "2026-12-15 14:04:54.000000"
   },
   "tags/mahayana-monastics.html": {
-    "searchChip": "tag_Mahāyāna monastics__[Mahāyāna monastics]",
-    "md5": "9b4ad279f241f6b320fdde488651c6a3",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "searchChip": "tags_Mahāyāna monastics (11 subtags)__|([Bhikshu Heng Lyu] [Bhikshu Heng Shun] [Dōgen] [Harata Rōshi] [Huineng] [Mahāyāna monastics] [Master Hsu Yun] [Master Hsuan Hua] [Master Xuanzang] [Rev. Heng Sure] [Shantideva] [Thich Nhat Hahn])",
+    "md5": "77b7e2a7200dd60edfc904bcbc6d5365",
+    "_modified": "2026-12-23 17:14:38.000000"
   },
   "tags/dogen.html": {
     "searchChip": "tag_Dōgen__[Dōgen]",
@@ -12546,7 +12541,7 @@
   "tags/christian-monastics.html": {
     "searchChip": "tag_Christian monastics__[Christian monastics]",
     "md5": "25ed93b073df40f706e5d25c2411aa61",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/father-boniface.html": {
     "searchChip": "tag_Father Boniface__[Father Boniface]",
@@ -12556,7 +12551,7 @@
   "tags/lay-teachers.html": {
     "searchChip": "tag_Lay teachers__[Lay teachers]",
     "md5": "0aecc6ccefc4c2bc72fc66b867dad188",
-    "_modified": "2026-12-17 13:51:10.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/mahatma-gandhi.html": {
     "searchChip": "tag_Mahatma Gandhi__[Mahatma Gandhi]",
@@ -12746,7 +12741,7 @@
   "tags/lay-supporters.html": {
     "searchChip": "tag_Lay supporters__[Lay supporters]",
     "md5": "55f2cbda9728dde469c043bc9d21466b",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/lay-supporters-relevant.html": {
     "searchChip": "tag_Lay supporters – Most relevant__&(|([Lay supporters]+ [Lay supporters]// ~([Lay supporters] |(&Quotes& &Stories&))) !#-)",
@@ -12815,7 +12810,7 @@
   "tags/monasteries.html": {
     "searchChip": "tag_Monasteries__[Monasteries]",
     "md5": "0331e28ee0a0b695c8fd4022603cc084",
-    "_modified": "2026-12-17 13:51:12.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/monasteries-relevant.html": {
     "searchChip": "tag_Monasteries – Most relevant__&(|([Monasteries]+ [Monasteries]// ~([Monasteries] |(&Quotes& &Stories&))) !#-)",
@@ -12845,12 +12840,12 @@
   "tags/ajahn-chah-monasteries.html": {
     "searchChip": "tag_Ajahn Chah monasteries__[Ajahn Chah monasteries]",
     "md5": "26e2ae9b462b4ba8660695e6a4c5da1b",
-    "_modified": "2026-12-17 13:51:12.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/thai-ajahn-chah-monasteries.html": {
     "searchChip": "tag_Thai Ajahn Chah monasteries__[Thai Ajahn Chah monasteries]",
     "md5": "bf2fa3ee68c2340fbffd245b568c9c09",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/thai-ajahn-chah-monasteries-relevant.html": {
     "searchChip": "tag_Thai Ajahn Chah monasteries – Most relevant__&(|([Thai Ajahn Chah monasteries]+ [Thai Ajahn Chah monasteries]// ~([Thai Ajahn Chah monasteries] |(&Quotes& &Stories&))) !#-)",
@@ -13045,12 +13040,12 @@
   "tags/western-ajahn-chah-monasteries.html": {
     "searchChip": "tag_Western Ajahn Chah monasteries__[Western Ajahn Chah monasteries]",
     "md5": "0ddf81bb9943dc81d666d60764943f54",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/elders-council.html": {
     "searchChip": "tag_Elders' Council__[Elders' Council]",
     "md5": "1ed0360151b6c874987f9302162546d2",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "_modified": "2026-12-23 17:15:06.000000"
   },
   "tags/chithurst-events.html": {
     "md5": "db5e6d662bf49c92b7a98a652416216a",
@@ -13142,63 +13137,63 @@
     "_modified": "2026-12-15 14:04:56.000000"
   },
   "tags/abhayagiri-events.html": {
-    "md5": "095003e3b2f3e7a647b93387c99e1328",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "a6b447f09b6a80b6be04a35ed50837d0",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/abhayagiri.html": {
     "searchChip": "tag_Abhayagiri__[Abhayagiri]",
-    "md5": "e7801988b6c350412be9d53d8fd51564",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "md5": "626e8c84138777f0a24ce2140e187c21",
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/abhayagiri-2.html": {
     "searchChip": "tag_Abhayagiri__[Abhayagiri]",
-    "md5": "87e545c54d72578f980744b6d19639ec",
-    "_modified": "2026-12-15 14:50:56.000000"
+    "md5": "71d09f0b1cb3fb5a77cb0e17536c1ae3",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/abhayagiri-3.html": {
     "searchChip": "tag_Abhayagiri__[Abhayagiri]",
-    "md5": "20d4e50d663e8d6f34f8d385389bfd47",
-    "_modified": "2026-12-15 14:50:56.000000"
+    "md5": "9eb65199d7b84fb3f5487ae2c7fe983b",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/abhayagiri-relevant.html": {
     "searchChip": "tag_Abhayagiri – Most relevant__&(|([Abhayagiri]+ [Abhayagiri]// ~([Abhayagiri] |(&Quotes& &Stories&))) !#-)",
-    "md5": "9ab425af3b266817266cf065d1aff7bb",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "ee943ada853c91d3beee7e5343c80b6a",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/abhayagiri-relevant-2.html": {
     "searchChip": "tag_Abhayagiri – Most relevant__&(|([Abhayagiri]+ [Abhayagiri]// ~([Abhayagiri] |(&Quotes& &Stories&))) !#-)",
-    "md5": "59bb4ba0231bb354708f71d4636429b4",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "1eb43691de22d75a3d7c539e341530d4",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/abhayagiri-qtag.html": {
     "searchChip": "tag_Abhayagiri – Questions about__&(&Questions& [Abhayagiri]//)",
-    "md5": "1fdd8f2c2eed29c4b73838dd433ae3ec",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "22aa47a0c880796a05854ea9a6646aa5",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/abhayagiri-atag.html": {
     "searchChip": "tag_Abhayagiri – Answers involving__&(&Questions& [Abhayagiri] ![Abhayagiri]//)",
-    "md5": "a0f62274b45155b350fa7978103254c7",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "1d7c95cd04963249bdf5d79ae36f5f61",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/abhayagiri-story.html": {
     "searchChip": "tag_Abhayagiri – Stories__~([Abhayagiri] &Stories&)",
-    "md5": "cdae9b3637408ac5e4c5dac53b6f04bd",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "2d436e56d1f866919ce6ea6774f16a53",
+    "_modified": "2026-12-23 17:11:52.000000"
   },
   "tags/abhayagiri-quote.html": {
     "searchChip": "tag_Abhayagiri – Quotes__~([Abhayagiri] &Quotes&)",
-    "md5": "95b6f5ada355c3e4470978e1c857aa4c",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "03f67c1c4475c39ee6540512e2446d27",
+    "_modified": "2026-12-23 17:11:52.000000"
   },
   "tags/abhayagiri-reading.html": {
     "searchChip": "tag_Abhayagiri – Readings__~([Abhayagiri] &Readings&)",
-    "md5": "5d0fe9ed8b2dedbaefcf04656617cd34",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "384990dca3cea51fb491791426d8053c",
+    "_modified": "2026-12-23 17:11:52.000000"
   },
   "tags/abhayagiri-reference.html": {
     "searchChip": "tag_Abhayagiri – References__~([Abhayagiri] #Reference#)",
-    "md5": "8e473abbd2cf4fb8bbde010e135b6413",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "4f985245e757f34e91bee8f94f77e359",
+    "_modified": "2026-12-23 17:11:52.000000"
   },
   "tags/pacific-hermitage.html": {
     "searchChip": "tag_Pacific Hermitage__[Pacific Hermitage]",
@@ -13208,7 +13203,7 @@
   "tags/other-thai-forest-monasteries.html": {
     "searchChip": "tag_Other Thai forest monasteries__[Other Thai forest monasteries]",
     "md5": "d776c60638511c04e6012dfc6192cb40",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/wat-khao-wongkot.html": {
     "searchChip": "tag_Wat Khao Wongkot__[Wat Khao Wongkot]",
@@ -13236,9 +13231,9 @@
     "_modified": "2026-12-15 14:04:56.000000"
   },
   "tags/thai-forest-monasteries-in-the-west.html": {
-    "searchChip": "tag_Thai Forest monasteries in the West__[Thai Forest monasteries in the West]",
-    "md5": "23f242e6c28801c4aa89a38a0a826d15",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "searchChip": "tags_Thai Forest monasteries in the West (3 subtags)__|([Clear Mountain] [Thai Forest monasteries in the West] [Wat Buridat] [Wat Metta])",
+    "md5": "93356ff664e555de981cd53fce5e6c9d",
+    "_modified": "2026-12-23 17:14:40.000000"
   },
   "tags/wat-buridat.html": {
     "searchChip": "tag_Wat Buridat__[Wat Buridat]",
@@ -13251,9 +13246,9 @@
     "_modified": "2026-12-15 14:04:56.000000"
   },
   "tags/other-thai-monasteries.html": {
-    "searchChip": "tag_Other Thai monasteries__[Other Thai monasteries]",
-    "md5": "c30fafbb79c1120a1221658c72abb08f",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "searchChip": "tags_Other Thai monasteries (3 subtags)__|([Other Thai monasteries] [Wat Phleng Vipassanā] [Wat Ram Poeng] [Wat Sai Ngam (Suphanburi)])",
+    "md5": "0a01266957d31ea3dc2b9beb4f8f26ff",
+    "_modified": "2026-12-23 17:23:34.000000"
   },
   "tags/wat-ram-poeng.html": {
     "searchChip": "tag_Wat Ram Poeng__[Wat Ram Poeng]",
@@ -13266,9 +13261,9 @@
     "_modified": "2026-12-15 14:04:56.000000"
   },
   "tags/non-thai-buddhist-monasteries.html": {
-    "searchChip": "tag_Non-Thai Buddhist monasteries__[Non-Thai Buddhist monasteries]",
-    "md5": "6d536c18f902b274d4191391585720a0",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "searchChip": "tags_Non-Thai Buddhist monasteries (12 subtags)__|([Abhayagiri (Sri Lanka)] [Aloka Vihara] [Aranya Bodhi Hermitage] [Berkeley Buddhist Monastery] [Bhāvanā Society] [City of Ten Thousand Buddhas] [DRBA monsteries] [Dhammadharini Monastery] [Gold Mountain Monastery] [Gomde California] [Karuna Buddhist Vihara] [Non-Thai Buddhist monasteries] [Three Conditions Monastery])",
+    "md5": "26957eadefe0063cf51587193aeb3307",
+    "_modified": "2026-12-23 17:23:34.000000"
   },
   "tags/city-of-ten-thousand-buddhas.html": {
     "searchChip": "tag_City of Ten Thousand Buddhas__[City of Ten Thousand Buddhas]",
@@ -13326,9 +13321,9 @@
     "_modified": "2026-12-15 14:04:56.000000"
   },
   "tags/christian-monasteries.html": {
-    "searchChip": "tag_Christian monasteries__[Christian monasteries]",
-    "md5": "23dd45fdc90024c8ed4e7be1083bec69",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "searchChip": "tags_Christian monasteries (subtag)__|([Christian monasteries] [Holy Transfiguration Monastery])",
+    "md5": "c0a751371cb86056a7ea22a69e9af17d",
+    "_modified": "2026-12-23 17:14:40.000000"
   },
   "tags/holy-transfiguration-monastery.html": {
     "searchChip": "tag_Holy Transfiguration Monastery__[Holy Transfiguration Monastery]",
@@ -13338,7 +13333,7 @@
   "tags/non-monastic-centers.html": {
     "searchChip": "tag_Non-monastic centers__[Non-monastic centers]",
     "md5": "8703f8ec15765a9acc961b250d4f363c",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/insight-meditation-society.html": {
     "searchChip": "tag_Insight Meditation Society__[Insight Meditation Society]",
@@ -13393,7 +13388,7 @@
   "tags/nature-of-the-cosmos.html": {
     "searchChip": "tag_Nature of the cosmos__[Nature of the cosmos]",
     "md5": "e47b7f23f5806656b674f86cdea355b1",
-    "_modified": "2026-12-19 17:35:48.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/nature-of-the-cosmos-relevant.html": {
     "searchChip": "tag_Nature of the cosmos – Most relevant__&(|([Nature of the cosmos]+ [Nature of the cosmos]// ~([Nature of the cosmos] |(&Quotes& &Stories&))) !#-)",
@@ -13538,7 +13533,7 @@
   "tags/realms-of-existence.html": {
     "searchChip": "tag_Realms of existence__[Realms of existence]",
     "md5": "79ba50a04776f73ccdcb9627affaf972",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/realms-of-existence-relevant.html": {
     "searchChip": "tag_Realms of existence – Most relevant__&(|([Realms of existence]+ [Realms of existence]// ~([Realms of existence] |(&Quotes& &Stories&))) !#-)",
@@ -13709,9 +13704,9 @@
     "_modified": "2026-12-15 14:04:56.000000"
   },
   "tags/other-beings.html": {
-    "searchChip": "tag_Other beings__[Other beings]",
-    "md5": "cf9368dcb963f17605842a84d4804d85",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "searchChip": "tags_Other beings (5 subtags)__|([Brahma gods] [God] [Metteyya Bodhisatva] [Māra] [Non-human beings] [Other beings])",
+    "md5": "fff72fb4b8608287cc2fbe092d9f23a8",
+    "_modified": "2026-12-23 17:23:36.000000"
   },
   "tags/god.html": {
     "searchChip": "tag_God__[God]",
@@ -13766,7 +13761,7 @@
   "tags/nature-of-mind.html": {
     "searchChip": "tag_Nature of mind__[Nature of mind]",
     "md5": "ae5f6a0256aa7631b99e8976a038a12b",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/nature-of-mind-relevant.html": {
     "searchChip": "tag_Nature of mind – Most relevant__&(|([Nature of mind]+ [Nature of mind]// ~([Nature of mind] |(&Quotes& &Stories&))) !#-)",
@@ -13940,7 +13935,7 @@
   "tags/history.html": {
     "searchChip": "tag_History__[History]",
     "md5": "65ffb86b5378c1c77536978d70ccae5f",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/previous-buddhas.html": {
     "searchChip": "tag_Previous Buddhas__[Previous Buddhas]",
@@ -14085,7 +14080,7 @@
   "tags/historywestern-buddhism.html": {
     "searchChip": "tag_History/Western Buddhism__[History/Western Buddhism]",
     "md5": "123bcc324b40de6c85768fe610f7ef45",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/historywestern-buddhist-monasticism.html": {
     "searchChip": "tag_History/Western Buddhist monasticism__[History/Western Buddhist monasticism]",
@@ -14150,7 +14145,7 @@
   "tags/cultural-context.html": {
     "searchChip": "tag_Cultural context__[Cultural context]",
     "md5": "2af50757dd5b4512f49d1c99f20e49ad",
-    "_modified": "2026-12-19 17:35:52.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/cultural-context-relevant.html": {
     "searchChip": "tag_Cultural context – Most relevant__&(|([Cultural context]+ [Cultural context]// ~([Cultural context] |(&Quotes& &Stories&))) !#-)",
@@ -14174,8 +14169,8 @@
   },
   "tags/culturenatural-environment.html": {
     "searchChip": "tag_Culture/Natural environment__[Culture/Natural environment]",
-    "md5": "d59bb43d441544d3e9959391e319376a",
-    "_modified": "2026-12-15 14:04:58.000000"
+    "md5": "80e56c8f211de43efa6702116e8366f9",
+    "_modified": "2026-12-23 17:00:44.000000"
   },
   "tags/culturenatural-environment-relevant.html": {
     "searchChip": "tag_Culture/Natural environment – Most relevant__&(|([Culture/Natural environment]+ [Culture/Natural environment]// ~([Culture/Natural environment] |(&Quotes& &Stories&))) !#-)",
@@ -14340,12 +14335,12 @@
   "tags/women-in-buddhism.html": {
     "searchChip": "tag_Women in Buddhism__[Women in Buddhism]",
     "md5": "ab51721054fd32d12574592bfac88a23",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/womens-monastic-forms.html": {
     "searchChip": "tag_Women's monastic forms__[Women's monastic forms]",
     "md5": "a03c8c3d7a5df23efee134a120e812f9",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/bhikkhuni.html": {
     "searchChip": "tag_Bhikkhunī__[Bhikkhunī]",
@@ -14385,7 +14380,7 @@
   "tags/language.html": {
     "searchChip": "tag_Language__[Language]",
     "md5": "b5bf88919016dc36a932347ecc8bddd0",
-    "_modified": "2026-12-19 17:35:52.000000"
+    "_modified": "2026-12-23 17:15:08.000000"
   },
   "tags/language-relevant.html": {
     "searchChip": "tag_Language – Most relevant__&(|([Language]+ [Language]// ~([Language] |(&Quotes& &Stories&))) !#-)",
@@ -14454,7 +14449,7 @@
   "tags/thai.html": {
     "searchChip": "tag_Thai__[Thai]",
     "md5": "d5e3f8528a10ee914fd33bc352b95aa4",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/thai-relevant.html": {
     "searchChip": "tag_Thai – Most relevant__&(|([Thai]+ [Thai]// ~([Thai] |(&Quotes& &Stories&))) !#-)",
@@ -14588,7 +14583,7 @@
   "tags/popular-culture.html": {
     "searchChip": "tag_Popular culture__[Popular culture]",
     "md5": "3dc29b684e0254b7d61d5190e06291ec",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/winnie-the-pooh.html": {
     "searchChip": "tag_Winnie-the-Pooh__[Winnie-the-Pooh]",
@@ -14613,7 +14608,7 @@
   "tags/spiritual-traditions.html": {
     "searchChip": "tag_Spiritual traditions__[Spiritual traditions]",
     "md5": "64bba4e2a9c3f7348919b3a5649b3b50",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/spiritual-traditions-relevant.html": {
     "searchChip": "tag_Spiritual traditions – Most relevant__&(|([Spiritual traditions]+ [Spiritual traditions]// ~([Spiritual traditions] |(&Quotes& &Stories&))) !#-)",
@@ -14673,7 +14668,7 @@
   "tags/mahayana.html": {
     "searchChip": "tag_Mahāyāna__[Mahāyāna]",
     "md5": "cfaf9897aee07bf91ed5865fd52e6dbc",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/mahayana-relevant.html": {
     "searchChip": "tag_Mahāyāna – Most relevant__&(|([Mahāyāna]+ [Mahāyāna]// ~([Mahāyāna] |(&Quotes& &Stories&))) !#-)",
@@ -14773,7 +14768,7 @@
   "tags/hinduism.html": {
     "searchChip": "tag_Hinduism__[Hinduism]",
     "md5": "1055f78b3635007b1bfd4eacffea25a1",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/hinduism-relevant.html": {
     "searchChip": "tag_Hinduism – Most relevant__&(|([Hinduism]+ [Hinduism]// ~([Hinduism] |(&Quotes& &Stories&))) !#-)",
@@ -14893,7 +14888,7 @@
   "tags/renunciant-practice.html": {
     "searchChip": "tag_Renunciant practice__[Renunciant practice]",
     "md5": "5b4dbf999e5bc461f596c07493831f47",
-    "_modified": "2026-12-19 17:35:54.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/celibacy.html": {
     "searchChip": "tag_Celibacy__[Celibacy]",
@@ -14938,7 +14933,7 @@
   "tags/requisites.html": {
     "searchChip": "tag_Requisites__[Requisites]",
     "md5": "a761ec0045890ad8a521fa0aa2a1d18b",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/requisites-relevant.html": {
     "searchChip": "tag_Requisites – Most relevant__&(|([Requisites]+ [Requisites]// ~([Requisites] |(&Quotes& &Stories&))) !#-)",
@@ -14998,7 +14993,7 @@
   "tags/almsfood.html": {
     "searchChip": "tag_Almsfood__[Almsfood]",
     "md5": "3d57472a68fa5080a0ad08326ad0e5bb",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/almsfood-relevant.html": {
     "searchChip": "tag_Almsfood – Most relevant__&(|([Almsfood]+ [Almsfood]// ~([Almsfood] |(&Quotes& &Stories&))) !#-)",
@@ -15093,7 +15088,7 @@
   "tags/lodging.html": {
     "searchChip": "tag_Lodging__[Lodging]",
     "md5": "5e56cb01d310a6fa574bb10b433667b6",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/lodging-relevant.html": {
     "searchChip": "tag_Lodging – Most relevant__&(|([Lodging]+ [Lodging]// ~([Lodging] |(&Quotes& &Stories&))) !#-)",
@@ -15122,28 +15117,28 @@
   },
   "tags/building-projects.html": {
     "searchChip": "tag_Building projects__[Building projects]",
-    "md5": "ecd8d8ebceb1ca03b6b9be53b81e3913",
-    "_modified": "2026-12-15 14:04:58.000000"
+    "md5": "3e950f462aa073839f8a3eff6e6782af",
+    "_modified": "2026-12-23 17:00:46.000000"
   },
   "tags/building-projects-relevant.html": {
     "searchChip": "tag_Building projects – Most relevant__&(|([Building projects]+ [Building projects]// ~([Building projects] |(&Quotes& &Stories&))) !#-)",
-    "md5": "2993366dd3b600444b9bcd6dc91e57fe",
-    "_modified": "2026-12-15 14:20:24.000000"
+    "md5": "65a08852be96599175b73223a65ab7a0",
+    "_modified": "2026-12-23 17:11:58.000000"
   },
   "tags/building-projects-atag.html": {
     "searchChip": "tag_Building projects – Answers involving__&(&Questions& [Building projects] ![Building projects]//)",
-    "md5": "a2cc2c40727b9de788cbad7f7b7adee1",
-    "_modified": "2026-12-15 14:20:24.000000"
+    "md5": "b5ac773129f9b892ed539f3fc1b643b4",
+    "_modified": "2026-12-23 17:11:58.000000"
   },
   "tags/building-projects-story.html": {
     "searchChip": "tag_Building projects – Stories__~([Building projects] &Stories&)",
-    "md5": "2d3c4d9a4a9bde9a48198e30a19279a5",
-    "_modified": "2026-12-15 14:20:24.000000"
+    "md5": "6b8d29c82f43a819ebc6a2e02883c3a9",
+    "_modified": "2026-12-23 17:11:58.000000"
   },
   "tags/building-projects-quote.html": {
     "searchChip": "tag_Building projects – Quotes__~([Building projects] &Quotes&)",
-    "md5": "6485e0d5a85aff59893bf3c7b027b4e5",
-    "_modified": "2026-12-15 14:20:24.000000"
+    "md5": "53c84079a2975d16daa05965da047ff0",
+    "_modified": "2026-12-23 17:11:58.000000"
   },
   "tags/medicinal-requisites.html": {
     "searchChip": "tag_Medicinal requisites__[Medicinal requisites]",
@@ -15242,7 +15237,7 @@
   "tags/monastic-life.html": {
     "searchChip": "tag_Monastic life__[Monastic life]",
     "md5": "266264c71d9aff3702a862c13404dce5",
-    "_modified": "2026-12-19 17:35:56.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/monastic-life-2.html": {
     "searchChip": "tag_Monastic life__[Monastic life]",
@@ -15337,7 +15332,7 @@
   "tags/ordination.html": {
     "searchChip": "tag_Ordination__[Ordination]",
     "md5": "faf7d229e57c483fa47f634dba7faaf1",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/ordination-relevant.html": {
     "searchChip": "tag_Ordination – Most relevant__&(|([Ordination]+ [Ordination]// ~([Ordination] |(&Quotes& &Stories&))) !#-)",
@@ -15646,7 +15641,7 @@
   "tags/principles-of-cordiality.html": {
     "searchChip": "tag_Principles of Cordiality__[Principles of Cordiality]",
     "md5": "1be19bbfb58e69d718a6b6a12926bf3c",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/principles-of-cordiality-relevant.html": {
     "searchChip": "tag_Principles of Cordiality – Most relevant__&(|([Principles of Cordiality]+ [Principles of Cordiality]// ~([Principles of Cordiality] |(&Quotes& &Stories&))) !#-)",
@@ -15766,7 +15761,7 @@
   "tags/respect.html": {
     "searchChip": "tag_Respect__[Respect]",
     "md5": "a43c2abd3fcf11bedbccdd9eba12a88c",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/respect-relevant.html": {
     "searchChip": "tag_Respect – Most relevant__&(|([Respect]+ [Respect]// ~([Respect] |(&Quotes& &Stories&))) !#-)",
@@ -15796,7 +15791,7 @@
   "tags/monastic-titles.html": {
     "searchChip": "tag_Monastic titles__[Monastic titles]",
     "md5": "f1f196ebfd2752f4b0921b4d05411876",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/respect-for-elders.html": {
     "searchChip": "tag_Respect for elders__[Respect for elders]",
@@ -15905,7 +15900,7 @@
   "tags/ascetic-practices.html": {
     "searchChip": "tag_Ascetic practices__[Ascetic practices]",
     "md5": "40c0e432caec38f16d103cfcf5be09fc",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/ascetic-practices-relevant.html": {
     "searchChip": "tag_Ascetic practices – Most relevant__&(|([Ascetic practices]+ [Ascetic practices]// ~([Ascetic practices] |(&Quotes& &Stories&))) !#-)",
@@ -16004,7 +15999,7 @@
   "tags/types-of-monks.html": {
     "searchChip": "tag_Types of monks__[Types of monks]",
     "md5": "8665219f64f2cf93612f3e1478daa7ec",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "tags/forest-versus-city-monks.html": {
     "searchChip": "tag_Forest versus city monks__[Forest versus city monks]",
@@ -16193,13 +16188,13 @@
   },
   "tags/everyday-life.html": {
     "searchChip": "tag_Everyday life__[Everyday life]",
-    "md5": "d0925295b8bcbe0b4f252bb97dcbcd4a",
-    "_modified": "2026-12-17 13:51:16.000000"
+    "md5": "ff59e044069df1a62c5116b2e87a3b9f",
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/everyday-life-relevant.html": {
     "searchChip": "tag_Everyday life – Most relevant__&(|([Everyday life]+ [Everyday life]// ~([Everyday life] |(&Quotes& &Stories&))) !#-)",
-    "md5": "ef2b2d3ab3e0cff7fac16e68d000a32c",
-    "_modified": "2026-12-15 14:20:26.000000"
+    "md5": "c3bc1d931e1c4e2e7a4145cd3e62973e",
+    "_modified": "2026-12-23 17:12:00.000000"
   },
   "tags/everyday-life-qtag.html": {
     "searchChip": "tag_Everyday life – Questions about__&(&Questions& [Everyday life]//)",
@@ -16303,7 +16298,7 @@
   "tags/worldly-conditions.html": {
     "searchChip": "tag_Worldly Conditions__[Worldly Conditions]",
     "md5": "c1ca9d00492473a84dcdf09ae4ca9d83",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/gain-and-loss.html": {
     "searchChip": "tag_Gain and loss__[Gain and loss]",
@@ -16316,14 +16311,14 @@
     "_modified": "2026-12-15 14:05:00.000000"
   },
   "tags/personal.html": {
-    "searchChip": "tag_Personal__[Personal]",
-    "md5": "18a94e7c0d175b3459017f6edb3cba0d",
-    "_modified": "2026-12-17 13:51:16.000000"
+    "searchChip": "tags_Personal (21 subtags)__`\\[(agriculture|artistic expression|chi gong|children|cleanliness|exercise|family|gender|healing|health|mental illness|pace of life|parents|personal|purpose/meaning|recreation/leisure/sport|relationships|retirement|smoking|time management|travel|work)\\]`",
+    "md5": "1e1d04ef9b72743ccc330e54a7715196",
+    "_modified": "2026-12-23 17:23:38.000000"
   },
   "tags/health.html": {
     "searchChip": "tag_Health__[Health]",
     "md5": "784f21f4d3f396a4d8fee2d4bacde7b3",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/health-relevant.html": {
     "searchChip": "tag_Health – Most relevant__&(|([Health]+ [Health]// ~([Health] |(&Quotes& &Stories&))) !#-)",
@@ -16442,38 +16437,38 @@
   },
   "tags/work.html": {
     "searchChip": "tag_Work__[Work]",
-    "md5": "16367126819226f1908146d8b6bd52e5",
-    "_modified": "2026-12-15 14:49:08.000000"
+    "md5": "48c2c4f76302661b8fd410b98e2439ce",
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/work-relevant.html": {
     "searchChip": "tag_Work – Most relevant__&(|([Work]+ [Work]// ~([Work] |(&Quotes& &Stories&))) !#-)",
-    "md5": "7b72cd8168d9c992f3c7155862c009e1",
-    "_modified": "2026-12-15 14:20:28.000000"
+    "md5": "b1c5ddfabe95cb78baa5c48fdf354287",
+    "_modified": "2026-12-23 17:12:00.000000"
   },
   "tags/work-qtag.html": {
     "searchChip": "tag_Work – Questions about__&(&Questions& [Work]//)",
-    "md5": "ff07b9dbe742ce2db8bc3f8738ee4863",
-    "_modified": "2026-12-15 14:20:28.000000"
+    "md5": "031b82b73263fcf88798e920c72e0207",
+    "_modified": "2026-12-23 17:12:00.000000"
   },
   "tags/work-atag.html": {
     "searchChip": "tag_Work – Answers involving__&(&Questions& [Work] ![Work]//)",
-    "md5": "7ec9d155621350351c533c7f9f808aae",
-    "_modified": "2026-12-15 14:20:28.000000"
+    "md5": "fdc4c9ff8ea49103b60e708f6686b978",
+    "_modified": "2026-12-23 17:12:00.000000"
   },
   "tags/work-story.html": {
     "searchChip": "tag_Work – Stories__~([Work] &Stories&)",
-    "md5": "af5c03405ebd78e4a8ed60b0a5f74bca",
-    "_modified": "2026-12-15 14:20:28.000000"
+    "md5": "de9d642ae1cd0b1d6e6255970a1ad139",
+    "_modified": "2026-12-23 17:12:02.000000"
   },
   "tags/work-quote.html": {
     "searchChip": "tag_Work – Quotes__~([Work] &Quotes&)",
-    "md5": "bb6cc91a832b1d43b0e5609a5ad3870a",
-    "_modified": "2026-12-15 14:20:28.000000"
+    "md5": "a61ef3dbe96979ac524b115d6dc878b5",
+    "_modified": "2026-12-23 17:12:02.000000"
   },
   "tags/work-reading.html": {
     "searchChip": "tag_Work – Readings__~([Work] &Readings&)",
-    "md5": "6b8f8426a7e5b25fcd08792e0f6657d7",
-    "_modified": "2026-12-15 14:20:28.000000"
+    "md5": "b1983a648fb0c2b859d7ed235cc8b52a",
+    "_modified": "2026-12-23 17:12:02.000000"
   },
   "tags/time-management.html": {
     "searchChip": "tag_Time management__[Time management]",
@@ -16523,7 +16518,7 @@
   "tags/family.html": {
     "searchChip": "tag_Family__[Family]",
     "md5": "52b2722b4a2497f094dd7e751b4e4ca6",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/family-relevant.html": {
     "searchChip": "tag_Family – Most relevant__&(|([Family]+ [Family]// ~([Family] |(&Quotes& &Stories&))) !#-)",
@@ -16761,8 +16756,8 @@
   },
   "tags/community.html": {
     "searchChip": "tag_Community__[Community]",
-    "md5": "746c95b0ea658e253ec359ed6407c552",
-    "_modified": "2026-12-17 13:51:16.000000"
+    "md5": "08435747da39c383c6cfc57609f34888",
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/community-relevant.html": {
     "searchChip": "tag_Community – Most relevant__&(|([Community]+ [Community]// ~([Community] |(&Quotes& &Stories&))) !#-)",
@@ -16776,8 +16771,8 @@
   },
   "tags/community-atag.html": {
     "searchChip": "tag_Community – Answers involving__&(&Questions& [Community] ![Community]//)",
-    "md5": "0f20487ec1fd930efdcc1250828ae94d",
-    "_modified": "2026-12-15 14:20:28.000000"
+    "md5": "56d2c7202932f09bd9e4a9078be5de33",
+    "_modified": "2026-12-23 17:12:02.000000"
   },
   "tags/community-story.html": {
     "searchChip": "tag_Community – Stories__~([Community] &Stories&)",
@@ -16792,7 +16787,7 @@
   "tags/environment.html": {
     "searchChip": "tag_Environment__[Environment]",
     "md5": "f2f8abf280aeba5e3415fa87c18660b8",
-    "_modified": "2026-12-15 14:49:08.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/environment-relevant.html": {
     "searchChip": "tag_Environment – Most relevant__&(|([Environment]+ [Environment]// ~([Environment] |(&Quotes& &Stories&))) !#-)",
@@ -16906,7 +16901,7 @@
   "tags/politics-and-society.html": {
     "searchChip": "tag_Politics and society__[Politics and society]",
     "md5": "31c284b786feb581a19174dbe7148880",
-    "_modified": "2026-12-15 14:49:08.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/politics-and-society-relevant.html": {
     "searchChip": "tag_Politics and society – Most relevant__&(|([Politics and society]+ [Politics and society]// ~([Politics and society] |(&Quotes& &Stories&))) !#-)",
@@ -16966,7 +16961,7 @@
   "tags/crime.html": {
     "searchChip": "tag_Crime__[Crime]",
     "md5": "9d162ce6f51cceaa63f647a51721d03e",
-    "_modified": "2026-12-15 14:49:08.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/prisons.html": {
     "searchChip": "tag_Prisons__[Prisons]",
@@ -17046,7 +17041,7 @@
   "tags/commerceeconomics.html": {
     "searchChip": "tag_Commerce/economics__[Commerce/economics]",
     "md5": "e47f8b0222af878592e2a8b974def3a8",
-    "_modified": "2026-12-15 14:49:08.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/commerceeconomics-relevant.html": {
     "searchChip": "tag_Commerce/economics – Most relevant__&(|([Commerce/economics]+ [Commerce/economics]// ~([Commerce/economics] |(&Quotes& &Stories&))) !#-)",
@@ -17116,7 +17111,7 @@
   "tags/health-care.html": {
     "searchChip": "tag_Health care__[Health care]",
     "md5": "ad1bf0d1b4c0c21664d96b9a4f5f7f2d",
-    "_modified": "2026-12-15 14:49:08.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/health-care-relevant.html": {
     "searchChip": "tag_Health care – Most relevant__&(|([Health care]+ [Health care]// ~([Health care] |(&Quotes& &Stories&))) !#-)",
@@ -17221,7 +17216,7 @@
   "tags/technology.html": {
     "searchChip": "tag_Technology__[Technology]",
     "md5": "9e440acb0bc895af60e2b09fd1aab7c7",
-    "_modified": "2026-12-15 14:49:08.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/technology-relevant.html": {
     "searchChip": "tag_Technology – Most relevant__&(|([Technology]+ [Technology]// ~([Technology] |(&Quotes& &Stories&))) !#-)",
@@ -17261,7 +17256,7 @@
   "tags/media.html": {
     "searchChip": "tag_Media__[Media]",
     "md5": "2ea33f565286fb321988a00900f361cc",
-    "_modified": "2026-12-15 14:49:08.000000"
+    "_modified": "2026-12-23 17:15:12.000000"
   },
   "tags/media-relevant.html": {
     "searchChip": "tag_Media – Most relevant__&(|([Media]+ [Media]// ~([Media] |(&Quotes& &Stories&))) !#-)",
@@ -19207,8 +19202,8 @@
   },
   "tags/right-speech-quote.html": {
     "searchChip": "tag_Right Speech – Quotes__~([Right Speech] &Quotes&)",
-    "md5": "b1480a80e2cbb4cbe0acc17201f5f9e3",
-    "_modified": "2026-12-15 14:19:36.000000"
+    "md5": "560bba816fba5a7c384b53a867ab04b2",
+    "_modified": "2026-12-23 17:11:14.000000"
   },
   "tags/relinquishment-relevant-2.html": {
     "searchChip": "tag_Relinquishment – Most relevant__&(|([Relinquishment]+ [Relinquishment]// ~([Relinquishment] |(&Quotes& &Stories&))) !#-)",
@@ -19366,8 +19361,8 @@
   },
   "tags/self-identity-view-3.html": {
     "searchChip": "tag_Self-identity view__[Self-identity view]",
-    "md5": "78653f3eb590cddea519335145ed5366",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "5b5230ac535cee54d7c38f8f1ba85954",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/buddhabiography-quote.html": {
     "searchChip": "tag_Buddha/Biography – Quotes__~([Buddha/Biography] &Quotes&)",
@@ -19531,7 +19526,7 @@
   "tags/incontrovertible-practices.html": {
     "searchChip": "tag_Incontrovertible practices__[Incontrovertible practices]",
     "md5": "0b984723e0f00ca92276f840c973b60a",
-    "_modified": "2026-12-15 14:49:06.000000"
+    "_modified": "2026-12-23 17:15:10.000000"
   },
   "drilldown/incontrovertible-practices.html": {
     "md5": "9fc0265cd690858d8cd8b3048674e599",
@@ -19844,8 +19839,8 @@
   },
   "tags/meditation-retreats-text.html": {
     "searchChip": "tag_Meditation retreats – Texts__~([Meditation retreats] |(#Commentary# #Sutta# #Vinaya#))",
-    "md5": "36bfd1616e7130601bedc1dd598cd8c1",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "2d9d9fcb141eb9c73a025dcb7c759dc7",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/ajahn-khao-relevant.html": {
     "searchChip": "tag_Ajahn Khao – Most relevant__&(|([Ajahn Khao]+ [Ajahn Khao]// ~([Ajahn Khao] |(&Quotes& &Stories&))) !#-)",
@@ -22012,8 +22007,8 @@
   },
   "tags/teaching-dhamma-3.html": {
     "searchChip": "tag_Teaching Dhamma__[Teaching Dhamma]",
-    "md5": "9881559296ed5e470bffa5110a28ea73",
-    "_modified": "2026-12-19 17:35:38.000000"
+    "md5": "1aa5e793427e8412ac6d64b2d2a41f9a",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "texts/MN35.html": {
     "searchChip": "DhammaWheel.png_MN 35: Cūḷasaccakasutta__\"$MN35\"",
@@ -22320,8 +22315,8 @@
   },
   "tags/teaching-dhamma-reference.html": {
     "searchChip": "tag_Teaching Dhamma – References__~([Teaching Dhamma] #Reference#)",
-    "md5": "fc224a28b05fcedff559ae96746d3a8d",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "77ae4b5006a81ba468e22282a6d40f7a",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/culturethailand-reference.html": {
     "searchChip": "tag_Culture/Thailand – References__~([Culture/Thailand] #Reference#)",
@@ -22627,8 +22622,8 @@
   },
   "tags/self-identity-view-relevant-2.html": {
     "searchChip": "tag_Self-identity view – Most relevant__&(|([Self-identity view]+ [Self-identity view]// ~([Self-identity view] |(&Quotes& &Stories&))) !#-)",
-    "md5": "f86af93e187163f9319d30fa604302af",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "31a3d44c62a6e5aed628a732e88cd211",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/proliferation-relevant-2.html": {
     "searchChip": "tag_Proliferation – Most relevant__&(|([Proliferation]+ [Proliferation]// ~([Proliferation] |(&Quotes& &Stories&))) !#-)",
@@ -22747,8 +22742,8 @@
   },
   "tags/meditation-2.html": {
     "searchChip": "tag_Meditation__[Meditation]",
-    "md5": "ec12d980b56b7427c8705f5e78239b1e",
-    "_modified": "2026-12-17 13:52:46.000000"
+    "md5": "973e46bc0c08136772679ddf449dcc47",
+    "_modified": "2026-12-23 17:11:38.000000"
   },
   "tags/perception-of-light-relevant.html": {
     "searchChip": "tag_Perception of light – Most relevant__&(|([Perception of light]+ [Perception of light]// ~([Perception of light] |(&Quotes& &Stories&))) !#-)",
@@ -23807,8 +23802,8 @@
   },
   "tags/teaching-dhamma-atag-2.html": {
     "searchChip": "tag_Teaching Dhamma – Answers involving__&(&Questions& [Teaching Dhamma] ![Teaching Dhamma]//)",
-    "md5": "741c161002ce0a4e7069ff2ddd920151",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "1923946d25a91b58a787c456fd1843a0",
+    "_modified": "2026-12-23 17:11:42.000000"
   },
   "tags/ajahn-chah-10.html": {
     "searchChip": "tag_Ajahn Chah__[Ajahn Chah]",
@@ -24359,9 +24354,9 @@
     "_modified": "2026-12-15 14:04:54.000000"
   },
   "tags/drba-monsteries.html": {
-    "searchChip": "tag_DRBA monsteries__[DRBA monsteries]",
-    "md5": "828f6b088877f8f0f46812b9c863f1e8",
-    "_modified": "2026-12-15 14:49:04.000000"
+    "searchChip": "tags_DRBA monsteries (3 subtags)__|([Berkeley Buddhist Monastery] [City of Ten Thousand Buddhas] [DRBA monsteries] [Gold Mountain Monastery])",
+    "md5": "3d3ee158bafae8b3750ce80926c516ed",
+    "_modified": "2026-12-23 17:14:40.000000"
   },
   "texts/AN5_53.html": {
     "searchChip": "DhammaWheel.png_AN 5.53: Padhāniyaṅgasutta__\"$AN5.53\"",
@@ -24715,8 +24710,8 @@
   },
   "tags/unskillful-qualities-reading.html": {
     "searchChip": "tag_Unskillful qualities – Readings__~([Unskillful qualities] &Readings&)",
-    "md5": "08d366af6657c04ba54e4ae3fd648048",
-    "_modified": "2026-12-19 17:35:22.000000"
+    "md5": "4a06b70aed2852b053da9c6800a0d15b",
+    "_modified": "2026-12-24 12:49:20.000000"
   },
   "tags/unwholesome-roots-2.html": {
     "searchChip": "tag_Unwholesome Roots__[Unwholesome Roots]",
@@ -24755,23 +24750,23 @@
   },
   "tags/selfishness-relevant.html": {
     "searchChip": "tag_Selfishness – Most relevant__&(|([Selfishness]+ [Selfishness]// ~([Selfishness] |(&Quotes& &Stories&))) !#-)",
-    "md5": "57753983e6062445a8d83ba8dfbf9189",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "62bcb01f14b70b6c909f86ce3e9306ad",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/selfishness-qtag.html": {
     "searchChip": "tag_Selfishness – Questions about__&(&Questions& [Selfishness]//)",
-    "md5": "abc371dc4f6eea4cd450f9873dda861f",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "c9e757d114ea761c4c6bdb8deffbd4e9",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/selfishness-atag.html": {
     "searchChip": "tag_Selfishness – Answers involving__&(&Questions& [Selfishness] ![Selfishness]//)",
-    "md5": "8a5778820e68983f4674ba5686158c5e",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "d814aa9b6fcd21855f44c1eaf602235b",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/selfishness-story.html": {
     "searchChip": "tag_Selfishness – Stories__~([Selfishness] &Stories&)",
-    "md5": "c4b886840b2ba5874904fdf333ec567d",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "a1c5c92feeb63e68352e765c5d7f7506",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/spiritual-bypass-relevant.html": {
     "searchChip": "tag_Spiritual bypass – Most relevant__&(|([Spiritual bypass]+ [Spiritual bypass]// ~([Spiritual bypass] |(&Quotes& &Stories&))) !#-)",
@@ -24992,23 +24987,23 @@
   },
   "tags/posturestanding-relevant.html": {
     "searchChip": "tag_Posture/Standing – Most relevant__&(|([Posture/Standing]+ [Posture/Standing]// ~([Posture/Standing] |(&Quotes& &Stories&))) !#-)",
-    "md5": "f4a0016a31b011429df82c465465d2f7",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "ff2abd85e606f5c7a2f52d95386d5242",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/posturestanding-qtag.html": {
     "searchChip": "tag_Posture/Standing – Questions about__&(&Questions& [Posture/Standing]//)",
-    "md5": "aa3e64cca9468fd238be6b2e982d602a",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "fd7587fa84179bae855371bb2dc34a22",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/posturestanding-atag.html": {
     "searchChip": "tag_Posture/Standing – Answers involving__&(&Questions& [Posture/Standing] ![Posture/Standing]//)",
-    "md5": "1c25ebf626a3e42cfce54efb6f064844",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "bbd0f64e234f1f47f3ac32e1afa3f80c",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/posturestanding-story.html": {
     "searchChip": "tag_Posture/Standing – Stories__~([Posture/Standing] &Stories&)",
-    "md5": "49d91d442c964b4d6f6f9f4c1986b083",
-    "_modified": "2026-12-15 14:20:06.000000"
+    "md5": "eb24b210e443ce676112780bc57fa48b",
+    "_modified": "2026-12-23 17:11:40.000000"
   },
   "tags/meditationunusual-experiences-quote.html": {
     "searchChip": "tag_Meditation/Unusual experiences – Quotes__~([Meditation/Unusual experiences] &Quotes&)",
@@ -25524,13 +25519,13 @@
   },
   "tags/abhayagiri-relevant-3.html": {
     "searchChip": "tag_Abhayagiri – Most relevant__&(|([Abhayagiri]+ [Abhayagiri]// ~([Abhayagiri] |(&Quotes& &Stories&))) !#-)",
-    "md5": "9c4891e83afc93dcc10a488c33b4bc85",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "938194611c0826d21d35582abfd3ca1a",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/abhayagiri-story-2.html": {
     "searchChip": "tag_Abhayagiri – Stories__~([Abhayagiri] &Stories&)",
-    "md5": "f940afaa915f7b1b1f36c9f3c0d38f63",
-    "_modified": "2026-12-15 14:20:16.000000"
+    "md5": "1de94f4f138fc355a13c39ba1c100455",
+    "_modified": "2026-12-23 17:11:52.000000"
   },
   "tags/spirit-rock-relevant.html": {
     "searchChip": "tag_Spirit Rock – Most relevant__&(|([Spirit Rock]+ [Spirit Rock]// ~([Spirit Rock] |(&Quotes& &Stories&))) !#-)",
@@ -25636,9 +25631,9 @@
     "_modified": "2026-12-23 16:38:22.000000"
   },
   "tags/vajrayana-monastics.html": {
-    "searchChip": "tag_Vajrayāna monastics__[Vajrayāna monastics]",
-    "md5": "151ef413a72362b08baa01f5c29c69ec",
-    "_modified": "2026-12-15 14:49:02.000000"
+    "searchChip": "tags_Vajrayāna monastics (6 subtags)__|([Chokyi Nyima Rinpoche] [Dalai Lama] [Lama Zopa] [Thubten Chodron] [Trulshik Rinpoche] [Tsoknyi Rinpoche] [Vajrayāna monastics])",
+    "md5": "333ad98c22d63ae82e0e89954295b72f",
+    "_modified": "2026-12-23 17:14:38.000000"
   },
   "events/UD2026-3.html": {
     "searchChip": "calendar_Dāna Pārami__@UD2026-3",
@@ -25921,8 +25916,8 @@
   },
   "tags/self-identity-view-4.html": {
     "searchChip": "tag_Self-identity view__[Self-identity view]",
-    "md5": "21476c978063f27ee6d38aac5f86ce4a",
-    "_modified": "2026-12-15 14:19:54.000000"
+    "md5": "48f3f6b72771c66ad27d29dfe279e822",
+    "_modified": "2026-12-24 12:49:24.000000"
   },
   "tags/volitional-formations-text.html": {
     "searchChip": "tag_Volitional formations – Texts__~([Volitional formations] |(#Commentary# #Sutta# #Vinaya#))",
@@ -26000,8 +25995,8 @@
   },
   "tags/abhayagiri-4.html": {
     "searchChip": "tag_Abhayagiri__[Abhayagiri]",
-    "md5": "86bb90156980027d02eff7d3749a3edf",
-    "_modified": "2026-12-15 14:50:56.000000"
+    "md5": "4e6592bf43012378908778175e231948",
+    "_modified": "2026-12-23 17:11:50.000000"
   },
   "tags/bhavana-society.html": {
     "searchChip": "tag_Bhāvanā Society__[Bhāvanā Society]",
@@ -26532,8 +26527,8 @@
   },
   "tags/selfishness-quote.html": {
     "searchChip": "tag_Selfishness – Quotes__~([Selfishness] &Quotes&)",
-    "md5": "a28b58ad5cc547c4ca23e9ec1da62c10",
-    "_modified": "2026-12-15 14:19:56.000000"
+    "md5": "6de90f58465c0a94cb955835794996cc",
+    "_modified": "2026-12-24 12:49:26.000000"
   },
   "tags/pali-atag-2.html": {
     "searchChip": "tag_Pāli – Answers involving__&(&Questions& [Pāli] ![Pāli]//)",
@@ -26634,5 +26629,15 @@
   "drilldown/meditation-retreats.html": {
     "md5": "7ac87bd2aa86780faa3a94c561e7b821",
     "_modified": "2026-12-23 16:38:22.000000"
+  },
+  "tags/noble-silence.html": {
+    "searchChip": "tag_Noble silence__[Noble silence]",
+    "md5": "d6ee36417b31f14f76e20e01ee5a6b20",
+    "_modified": "2026-12-23 17:00:38.000000"
+  },
+  "tags/conceit-related-defilements.html": {
+    "searchChip": "tags_Conceit-related defilements (9 subtags)__|([Competitiveness] [Conceit] [Conceit-related defilements] [Guilt/shame/inadequacy] [Jealousy] [Judgementalism] [Perfectionism] [Self-identity view] [Self-pity] [Selfishness])",
+    "md5": "a63cd817ada1577f35ebc85ed21f3547",
+    "_modified": "2026-12-23 17:33:46.000000"
   }
 }

@@ -221,8 +221,12 @@ class Tag(Filter):
             return None
         filter = Tag(subtags)
         apt = "apt " if subtagCount != len(Database.Subtags(tag,aptSubtagsOnly=False)) else ""
-        filter.subtagDesc = f"and its {subtagCount} {apt}subtags" if subtagCount > 1 else "and its subtag"
-            # Monkey-patch this description for Build.py and AutoComplete.py to use
+        baseSubtagDesc = f"{subtagCount} {apt}subtags" if subtagCount > 1 else "subtag"
+        if gDatabase["tag"][tag].get("excerptCount"):
+            filter.subtagDesc = f"and its {baseSubtagDesc}"
+        else:
+            filter.subtagDesc = f"({baseSubtagDesc if len(subtags) > 1 else '1 subtag'})"
+                # Monkey-patch this description for Build.py and AutoComplete.py to use
         return filter
     
     def Match(self, item: dict) -> bool:

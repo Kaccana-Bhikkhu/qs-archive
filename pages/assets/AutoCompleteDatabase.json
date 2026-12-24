@@ -2353,7 +2353,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 9 subtags",
-    "excerptCount": 723
+    "excerptCount": 722
   },
   {
     "short": "Jhāna",
@@ -2773,7 +2773,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 9 subtags",
-    "excerptCount": 844
+    "excerptCount": 843
   },
   {
     "short": "Seclusion (viveka)",
@@ -2782,7 +2782,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 75,
+    "excerptCount": 74,
     "chip": "tag_Seclusion__[Seclusion]"
   },
   {
@@ -3316,6 +3316,25 @@
     "chip": "tag_Heedlessness__[Heedlessness]"
   },
   {
+    "short": "Conceit-related",
+    "link": "tags/conceit-related.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Conceit-related__[Conceit-related]"
+  },
+  {
+    "short": "Conceit-related",
+    "chip": "tags_Conceit-related (9 subtags)__|([Competitiveness] [Conceit] [Conceit-related] [Guilt/shame/inadequacy] [Jealousy] [Judgementalism] [Perfectionism] [Self-identity view] [Self-pity] [Selfishness])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (9 subtags)",
+    "excerptCount": 476
+  },
+  {
     "short": "Judgementalism",
     "link": "tags/judgementalism.html",
     "long": "",
@@ -3444,6 +3463,25 @@
     "suffix": "",
     "excerptCount": 13,
     "chip": "tag_Spiritual bypass__[Spiritual bypass]"
+  },
+  {
+    "short": "Indeterminate qualities (abyākatā dhammā)",
+    "link": "tags/indeterminate-qualities.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Indeterminate qualities__[Indeterminate qualities]"
+  },
+  {
+    "short": "Indeterminate qualities (abyākatā dhammā)",
+    "chip": "tags_Indeterminate qualities (abyākatā dhammā) (37 apt subtags)__`\\[(aggregates|aspects of understanding|attitude|beauty|benefit/gratification|birth|body/form|characteristics of existence|conditionality|consciousness|contact|dependent origination|drawbacks|emotion|emptiness|escape|fear|feeling|food|habits|humor|idealism|impermanence|indeterminate qualities|intuition|lawfulness|moods of the mind|naturalness|non-identification|not-self|nutriment|perception|personality|sense bases|suchness|suffering|volition|volitional formations)\\]`",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (37 apt subtags)",
+    "excerptCount": 1673
   },
   {
     "short": "Nutriment (āhāra)",
@@ -3928,6 +3966,25 @@
     "chip": "tag_Visiting holy sites__[Visiting holy sites]"
   },
   {
+    "short": "Objects of veneration",
+    "link": "tags/objects-of-veneration.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Objects of veneration__[Objects of veneration]"
+  },
+  {
+    "short": "Objects of veneration",
+    "chip": "tags_Objects of veneration (8 subtags)__|([Ajahn Chah Stupa] [Amulets] [Bodhi Tree] [Buddha images] [Icons] [Malas] [Objects of veneration] [Relics] [Stupas/monuments])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (8 subtags)",
+    "excerptCount": 54
+  },
+  {
     "short": "Relics (sarīra)",
     "link": "tags/relics.html",
     "long": "",
@@ -4145,11 +4202,11 @@
   },
   {
     "short": "Meditation (bhāvanā)",
-    "chip": "tags_Meditation (bhāvanā) and its 70 subtags__`\\[(ardency|body scanning|bowing|buddho mantra|calming meditation|clear comprehension|compassion|continuity of mindfulness|defilements of insight|direct experience|directed thought and evaluation|divine abidings|elements|empathetic joy|equanimity|formless attainments|gladdening the mind|goodwill|happiness|hua tou|insight meditation|jhana|kasina|knowing itself|koan|long-term practice|mantra|meditation|meditation retreats|meditation/general advice|meditation/results|meditation/techniques|meditation/unusual experiences|mindfulness|mindfulness of body|mindfulness of breathing|mindfulness of dhammas|mindfulness of feeling|mindfulness of mind|movement meditation|mudra|nimitta|noting|perception of light|posture/lying down|posture/sitting|posture/standing|posture/walking|postures|present moment awareness|protective meditations|rapture|recollection|recollection/buddha|recollection/death|recollection/devas|recollection/dhamma|recollection/generosity|recollection/peace|recollection/sangha|recollection/virtue|right concentration|right effort|right mindfulness|seclusion|sound of silence|spaciousness|unattractiveness|unification|visualization|wrong concentration)\\]`",
+    "chip": "tags_Meditation (bhāvanā) and its 71 subtags__`\\[(ardency|body scanning|bowing|buddho mantra|calming meditation|clear comprehension|compassion|continuity of mindfulness|defilements of insight|direct experience|directed thought and evaluation|divine abidings|elements|empathetic joy|equanimity|formless attainments|gladdening the mind|goodwill|happiness|hua tou|insight meditation|jhana|kasina|knowing itself|koan|long-term practice|mantra|meditation|meditation retreats|meditation/general advice|meditation/results|meditation/techniques|meditation/unusual experiences|mindfulness|mindfulness of body|mindfulness of breathing|mindfulness of dhammas|mindfulness of feeling|mindfulness of mind|movement meditation|mudra|nimitta|noble silence|noting|perception of light|posture/lying down|posture/sitting|posture/standing|posture/walking|postures|present moment awareness|protective meditations|rapture|recollection|recollection/buddha|recollection/death|recollection/devas|recollection/dhamma|recollection/generosity|recollection/peace|recollection/sangha|recollection/virtue|right concentration|right effort|right mindfulness|seclusion|sound of silence|spaciousness|unattractiveness|unification|visualization|wrong concentration)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 70 subtags",
+    "suffix": " and its 71 subtags",
     "excerptCount": 2173
   },
   {
@@ -4525,8 +4582,26 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 82,
+    "excerptCount": 81,
     "chip": "tag_Meditation retreats__[Meditation retreats]"
+  },
+  {
+    "short": "Meditation retreats",
+    "chip": "tags_Meditation retreats and its subtag__|([Meditation retreats] [Noble silence])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " and its subtag",
+    "excerptCount": 82
+  },
+  {
+    "short": "Noble silence",
+    "link": "tags/noble-silence.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 5
   },
   {
     "short": "Meditation/Results",
@@ -5928,6 +6003,25 @@
     "chip": "tag_Chao Khun Prayoon__[Chao Khun Prayoon]"
   },
   {
+    "short": "Early teachers",
+    "link": "tags/early-teachers.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Early teachers__[Early teachers]"
+  },
+  {
+    "short": "Early teachers",
+    "chip": "tags_Early teachers (2 subtags)__|([Early teachers] [Ven. Nāgasena] [Ācariya Nāgārjuna])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (2 subtags)",
+    "excerptCount": 2
+  },
+  {
     "short": "Ven. Nāgasena",
     "link": "tags/ven-nagasena.html",
     "long": "Venerable Nāgasena",
@@ -5946,6 +6040,25 @@
     "suffix": "",
     "excerptCount": 1,
     "chip": "tag_Ācariya Nāgārjuna__[Ācariya Nāgārjuna]"
+  },
+  {
+    "short": "Other Theravāda monastics",
+    "link": "tags/other-theravada-monastics.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Other Theravāda monastics__[Other Theravāda monastics]"
+  },
+  {
+    "short": "Other Theravāda monastics",
+    "chip": "tags_Other Theravāda monastics (14 subtags)__|([Ayya Tathālokā] [Bhante Dharmawara] [Bhante Gunaratana] [Bhante Rahula] [Bhikkhu Bodhi] [Dr. Saddhatissa] [Mahasi Sayadaw] [Other Theravāda monastics] [Pa Auk Sayadaw] [Preah Mahāghosānanda] [Taungpulu Sayadaw] [Ven. Ananda Maitreya] [Ven. Anālayo] [Ven. Ñāṇamoli] [Ven. Ñāṇatiloka])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (14 subtags)",
+    "excerptCount": 65
   },
   {
     "short": "Ven. Ñāṇatiloka",
@@ -6088,6 +6201,25 @@
     "chip": "tag_Ven. Anālayo__[Ven. Anālayo]"
   },
   {
+    "short": "Mahāyāna monastics",
+    "link": "tags/mahayana-monastics.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Mahāyāna monastics__[Mahāyāna monastics]"
+  },
+  {
+    "short": "Mahāyāna monastics",
+    "chip": "tags_Mahāyāna monastics (11 subtags)__|([Bhikshu Heng Lyu] [Bhikshu Heng Shun] [Dōgen] [Harata Rōshi] [Huineng] [Mahāyāna monastics] [Master Hsu Yun] [Master Hsuan Hua] [Master Xuanzang] [Rev. Heng Sure] [Shantideva] [Thich Nhat Hahn])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (11 subtags)",
+    "excerptCount": 60
+  },
+  {
     "short": "Master Xuanzang",
     "link": "tags/master-xuanzang.html",
     "long": "",
@@ -6196,6 +6328,25 @@
     "suffix": "",
     "excerptCount": 2,
     "chip": "tag_Bhikshu Heng Lyu__[Bhikshu Heng Lyu]"
+  },
+  {
+    "short": "Vajrayāna monastics",
+    "link": "tags/vajrayana-monastics.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Vajrayāna monastics__[Vajrayāna monastics]"
+  },
+  {
+    "short": "Vajrayāna monastics",
+    "chip": "tags_Vajrayāna monastics (6 subtags)__|([Chokyi Nyima Rinpoche] [Dalai Lama] [Lama Zopa] [Thubten Chodron] [Trulshik Rinpoche] [Tsoknyi Rinpoche] [Vajrayāna monastics])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (6 subtags)",
+    "excerptCount": 21
   },
   {
     "short": "Trulshik Rinpoche",
@@ -6989,6 +7140,25 @@
     "chip": "tag_Wat Asokaram__[Wat Asokaram]"
   },
   {
+    "short": "Thai Forest monasteries in the West",
+    "link": "tags/thai-forest-monasteries-in-the-west.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Thai Forest monasteries in the West__[Thai Forest monasteries in the West]"
+  },
+  {
+    "short": "Thai Forest monasteries in the West",
+    "chip": "tags_Thai Forest monasteries in the West (3 subtags)__|([Clear Mountain] [Thai Forest monasteries in the West] [Wat Buridat] [Wat Metta])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (3 subtags)",
+    "excerptCount": 7
+  },
+  {
     "short": "Wat Buridat",
     "link": "tags/wat-buridat.html",
     "long": "",
@@ -7017,6 +7187,25 @@
     "suffix": "",
     "excerptCount": 4,
     "chip": "tag_Clear Mountain__[Clear Mountain]"
+  },
+  {
+    "short": "Other Thai monasteries",
+    "link": "tags/other-thai-monasteries.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Other Thai monasteries__[Other Thai monasteries]"
+  },
+  {
+    "short": "Other Thai monasteries",
+    "chip": "tags_Other Thai monasteries (3 subtags)__|([Other Thai monasteries] [Wat Phleng Vipassanā] [Wat Ram Poeng] [Wat Sai Ngam (Suphanburi)])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (3 subtags)",
+    "excerptCount": 11
   },
   {
     "short": "Wat Phleng Vipassanā",
@@ -7049,6 +7238,25 @@
     "chip": "tag_Wat Sai Ngam (Suphanburi)__[Wat Sai Ngam (Suphanburi)]"
   },
   {
+    "short": "Non-Thai Buddhist monasteries",
+    "link": "tags/non-thai-buddhist-monasteries.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Non-Thai Buddhist monasteries__[Non-Thai Buddhist monasteries]"
+  },
+  {
+    "short": "Non-Thai Buddhist monasteries",
+    "chip": "tags_Non-Thai Buddhist monasteries (12 subtags)__|([Abhayagiri (Sri Lanka)] [Aloka Vihara] [Aranya Bodhi Hermitage] [Berkeley Buddhist Monastery] [Bhāvanā Society] [City of Ten Thousand Buddhas] [DRBA monsteries] [Dhammadharini Monastery] [Gold Mountain Monastery] [Gomde California] [Karuna Buddhist Vihara] [Non-Thai Buddhist monasteries] [Three Conditions Monastery])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (12 subtags)",
+    "excerptCount": 33
+  },
+  {
     "short": "Abhayagiri (Sri Lanka)",
     "link": "tags/abhayagiri-sri-lanka.html",
     "long": "Abhayagiri Monastery (Sri Lanka)",
@@ -7067,6 +7275,25 @@
     "suffix": "",
     "excerptCount": 2,
     "chip": "tag_Three Conditions Monastery__[Three Conditions Monastery]"
+  },
+  {
+    "short": "DRBA monsteries",
+    "link": "tags/drba-monsteries.html",
+    "long": "Dharma Realm Buddhist Association monasteries",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_DRBA monsteries__[DRBA monsteries]"
+  },
+  {
+    "short": "DRBA monsteries",
+    "chip": "tags_DRBA monsteries (3 subtags)__|([Berkeley Buddhist Monastery] [City of Ten Thousand Buddhas] [DRBA monsteries] [Gold Mountain Monastery])",
+    "long": "Dharma Realm Buddhist Association monasteries",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (3 subtags)",
+    "excerptCount": 24
   },
   {
     "short": "Gold Mountain Monastery",
@@ -7157,6 +7384,25 @@
     "suffix": "",
     "excerptCount": 1,
     "chip": "tag_Karuna Buddhist Vihara__[Karuna Buddhist Vihara]"
+  },
+  {
+    "short": "Christian monasteries",
+    "link": "tags/christian-monasteries.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Christian monasteries__[Christian monasteries]"
+  },
+  {
+    "short": "Christian monasteries",
+    "chip": "tags_Christian monasteries (subtag)__|([Christian monasteries] [Holy Transfiguration Monastery])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (subtag)",
+    "excerptCount": 8
   },
   {
     "short": "Holy Transfiguration Monastery",
@@ -7354,6 +7600,25 @@
     "suffix": "",
     "excerptCount": 3,
     "chip": "tag_Hell__[Hell]"
+  },
+  {
+    "short": "Other beings",
+    "link": "tags/other-beings.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Other beings__[Other beings]"
+  },
+  {
+    "short": "Other beings",
+    "chip": "tags_Other beings (5 subtags)__|([Brahma gods] [God] [Metteyya Bodhisatva] [Māra] [Non-human beings] [Other beings])",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (5 subtags)",
+    "excerptCount": 45
   },
   {
     "short": "God",
@@ -8996,6 +9261,25 @@
     "suffix": "",
     "excerptCount": 16,
     "chip": "tag_Blame and praise__[Blame and praise]"
+  },
+  {
+    "short": "Personal",
+    "link": "tags/personal.html",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tag\"></i>",
+    "suffix": "",
+    "excerptCount": 0,
+    "chip": "tag_Personal__[Personal]"
+  },
+  {
+    "short": "Personal",
+    "chip": "tags_Personal (21 subtags)__`\\[(agriculture|artistic expression|chi gong|children|cleanliness|exercise|family|gender|healing|health|mental illness|pace of life|parents|personal|purpose/meaning|recreation/leisure/sport|relationships|retirement|smoking|time management|travel|work)\\]`",
+    "long": "",
+    "number": "",
+    "icon": "<i data-lucide=\"tags\"></i>",
+    "suffix": " (21 subtags)",
+    "excerptCount": 438
   },
   {
     "short": "Health",

@@ -209983,7 +209983,7 @@
       "primaries": 1,
       "htmlFile": "blame-and-praise.html",
       "excerptCount": 16,
-      "listIndex": 934
+      "listIndex": 933
     },
     "Nonviolent Communication": {
       "tag": "Nonviolent Communication",
@@ -210386,7 +210386,7 @@
       "excerptCount": 278,
       "fTagCount": 7,
       "subtopicFTagCount": 7,
-      "listIndex": 389
+      "listIndex": 388
     },
     "Postures": {
       "tag": "Postures",
@@ -210414,7 +210414,7 @@
       "primaries": 1,
       "htmlFile": "postures.html",
       "excerptCount": 21,
-      "listIndex": 427
+      "listIndex": 426
     },
     "Clear comprehension": {
       "tag": "Clear comprehension",
@@ -210475,7 +210475,7 @@
       "excerptCount": 69,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 390
+      "listIndex": 389
     },
     "Elements": {
       "tag": "Elements",
@@ -210504,7 +210504,7 @@
       "excerptCount": 41,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 391
+      "listIndex": 390
     },
     "Recollection/Death": {
       "tag": "Recollection/Death",
@@ -210531,7 +210531,7 @@
       "excerptCount": 58,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 419
+      "listIndex": 418
     },
     "Mindfulness of feeling": {
       "tag": "Mindfulness of feeling",
@@ -210690,7 +210690,7 @@
       "excerptCount": 150,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
-      "listIndex": 249
+      "listIndex": 248
     },
     "Sense bases": {
       "tag": "Sense bases",
@@ -210717,7 +210717,7 @@
       "excerptCount": 107,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 261
+      "listIndex": 260
     },
     "Factors of Awakening": {
       "tag": "Factors of Awakening",
@@ -211284,7 +211284,7 @@
       "excerptCount": 401,
       "fTagCount": 6,
       "subtopicFTagCount": 6,
-      "listIndex": 281
+      "listIndex": 280
     },
     "Pain": {
       "tag": "Pain",
@@ -212174,7 +212174,7 @@
       "excerptCount": 132,
       "fTagCount": 5,
       "subtopicFTagCount": 4,
-      "listIndex": 868
+      "listIndex": 867
     },
     "Sutta": {
       "tag": "Sutta",
@@ -212832,7 +212832,7 @@
       "excerptCount": 96,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 766
+      "listIndex": 765
     },
     "Heedfulness": {
       "tag": "Heedfulness",
@@ -213144,7 +213144,7 @@
         "Wrong view",
         "Proliferation",
         "Clinging",
-        "Conceit-related",
+        "Conceit-related defilements",
         "Selfish love",
         "Depression",
         "Loneliness",
@@ -213362,7 +213362,7 @@
       "excerptCount": 60,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 276
+      "listIndex": 275
     },
     "Ignorance": {
       "tag": "Ignorance",
@@ -213391,7 +213391,7 @@
       "excerptCount": 35,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 257
+      "listIndex": 256
     },
     "Views": {
       "tag": "Views",
@@ -213624,7 +213624,7 @@
       "subtags": [],
       "supertags": [
         "Fetters",
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 2,
       "primaries": 1,
@@ -213724,7 +213724,7 @@
       "supertags": [
         "Fetters",
         "Proliferation",
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 3,
       "primaries": 1,
@@ -213828,7 +213828,7 @@
       "excerptCount": 114,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 267
+      "listIndex": 266
     },
     "Clinging": {
       "tag": "Clinging",
@@ -213866,37 +213866,12 @@
       "excerptCount": 188,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 271
+      "listIndex": 270
     },
-    "Doctrine-of-self clinging": {
-      "tag": "Doctrine-of-self clinging",
-      "pali": "attavādupādāna",
-      "fullTag": "Doctrine-of-self clinging",
-      "fullPali": "attavādupādāna",
-      "number": "",
-      "alternateTranslations": [],
-      "glosses": [
-        "Soul"
-      ],
-      "related": [
-        "Self-identity view",
-        "Conceit"
-      ],
-      "flags": "*d",
-      "subtags": [],
-      "supertags": [
-        "Clinging"
-      ],
-      "copies": 2,
-      "primaries": 1,
-      "htmlFile": "doctrine-of-self-clinging.html",
-      "excerptCount": 15,
-      "listIndex": 275
-    },
-    "Conceit-related": {
-      "tag": "Conceit-related",
+    "Conceit-related defilements": {
+      "tag": "Conceit-related defilements",
       "pali": "",
-      "fullTag": "Conceit-related",
+      "fullTag": "Conceit-related defilements",
       "fullPali": "",
       "number": "",
       "alternateTranslations": [],
@@ -213919,8 +213894,8 @@
       ],
       "copies": 1,
       "primaries": 0,
-      "htmlFile": "conceit-related.html",
-      "listIndex": 226
+      "htmlFile": "conceit-related-defilements.html",
+      "listIndex": 225
     },
     "Judgementalism": {
       "tag": "Judgementalism",
@@ -213936,7 +213911,7 @@
       "flags": "",
       "subtags": [],
       "supertags": [
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 1,
       "primaries": 0,
@@ -213947,7 +213922,7 @@
       "excerptCount": 55,
       "fTagCount": 3,
       "subtopicFTagCount": 1,
-      "listIndex": 229
+      "listIndex": 228
     },
     "Perfectionism": {
       "tag": "Perfectionism",
@@ -213961,7 +213936,7 @@
       "flags": "",
       "subtags": [],
       "supertags": [
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 1,
       "primaries": 0,
@@ -213971,7 +213946,7 @@
       ],
       "excerptCount": 20,
       "fTagCount": 2,
-      "listIndex": 230
+      "listIndex": 229
     },
     "Jealousy": {
       "tag": "Jealousy",
@@ -213985,7 +213960,7 @@
       "flags": "",
       "subtags": [],
       "supertags": [
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 1,
       "primaries": 0,
@@ -213994,7 +213969,7 @@
         "Conceit"
       ],
       "excerptCount": 7,
-      "listIndex": 231
+      "listIndex": 230
     },
     "Competitiveness": {
       "tag": "Competitiveness",
@@ -214008,7 +213983,7 @@
       "flags": "",
       "subtags": [],
       "supertags": [
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 1,
       "primaries": 0,
@@ -214019,7 +213994,7 @@
       "excerptCount": 7,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 232
+      "listIndex": 231
     },
     "Selfishness": {
       "tag": "Selfishness",
@@ -214033,7 +214008,7 @@
       "flags": "",
       "subtags": [],
       "supertags": [
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 1,
       "primaries": 0,
@@ -214044,7 +214019,7 @@
       "excerptCount": 14,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 233
+      "listIndex": 232
     },
     "Guilt/shame/inadequacy": {
       "tag": "Guilt/shame/inadequacy",
@@ -214061,7 +214036,7 @@
       "flags": "",
       "subtags": [],
       "supertags": [
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 1,
       "primaries": 0,
@@ -214072,7 +214047,7 @@
       "excerptCount": 48,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 234
+      "listIndex": 233
     },
     "Self-pity": {
       "tag": "Self-pity",
@@ -214086,7 +214061,7 @@
       "flags": "",
       "subtags": [],
       "supertags": [
-        "Conceit-related"
+        "Conceit-related defilements"
       ],
       "copies": 1,
       "primaries": 0,
@@ -214095,7 +214070,7 @@
         "Conceit"
       ],
       "excerptCount": 4,
-      "listIndex": 235
+      "listIndex": 234
     },
     "Depression": {
       "tag": "Depression",
@@ -214120,7 +214095,7 @@
       "htmlFile": "depression.html",
       "excerptCount": 27,
       "fTagCount": 3,
-      "listIndex": 237
+      "listIndex": 236
     },
     "Loneliness": {
       "tag": "Loneliness",
@@ -214140,7 +214115,7 @@
       "primaries": 0,
       "htmlFile": "loneliness.html",
       "excerptCount": 5,
-      "listIndex": 238
+      "listIndex": 237
     },
     "Abuse/violence": {
       "tag": "Abuse/violence",
@@ -214163,7 +214138,7 @@
       "htmlFile": "abuseviolence.html",
       "excerptCount": 26,
       "fTagCount": 3,
-      "listIndex": 239
+      "listIndex": 238
     },
     "Addiction": {
       "tag": "Addiction",
@@ -214184,7 +214159,7 @@
       "htmlFile": "addiction.html",
       "excerptCount": 11,
       "fTagCount": 1,
-      "listIndex": 240
+      "listIndex": 239
     },
     "Dogmatism": {
       "tag": "Dogmatism",
@@ -214206,7 +214181,7 @@
       "primaries": 0,
       "htmlFile": "dogmatism.html",
       "excerptCount": 2,
-      "listIndex": 241
+      "listIndex": 240
     },
     "Spiritual bypass": {
       "tag": "Spiritual bypass",
@@ -214227,7 +214202,7 @@
       "htmlFile": "spiritual-bypass.html",
       "excerptCount": 13,
       "fTagCount": 2,
-      "listIndex": 242
+      "listIndex": 241
     },
     "Indeterminate qualities": {
       "tag": "Indeterminate qualities",
@@ -214259,7 +214234,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "indeterminate-qualities.html",
-      "listIndex": 243
+      "listIndex": 242
     },
     "Nutriment": {
       "tag": "Nutriment",
@@ -214285,7 +214260,7 @@
       "htmlFile": "nutriment.html",
       "excerptCount": 12,
       "fTagCount": 1,
-      "listIndex": 244
+      "listIndex": 243
     },
     "Food": {
       "tag": "Food",
@@ -214306,7 +214281,7 @@
       "htmlFile": "food.html",
       "excerptCount": 71,
       "fTagCount": 3,
-      "listIndex": 245
+      "listIndex": 244
     },
     "Contact": {
       "tag": "Contact",
@@ -214332,7 +214307,7 @@
       "excerptCount": 37,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 262
+      "listIndex": 261
     },
     "Volition": {
       "tag": "Volition",
@@ -214355,7 +214330,7 @@
       "htmlFile": "volition.html",
       "excerptCount": 96,
       "fTagCount": 3,
-      "listIndex": 247
+      "listIndex": 246
     },
     "Consciousness": {
       "tag": "Consciousness",
@@ -214385,7 +214360,7 @@
       "excerptCount": 68,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 254
+      "listIndex": 253
     },
     "Body/form": {
       "tag": "Body/form",
@@ -214410,7 +214385,7 @@
       "htmlFile": "bodyform.html",
       "excerptCount": 52,
       "fTagCount": 2,
-      "listIndex": 250
+      "listIndex": 249
     },
     "Feeling": {
       "tag": "Feeling",
@@ -214443,7 +214418,7 @@
       "excerptCount": 106,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 251
+      "listIndex": 250
     },
     "Perception": {
       "tag": "Perception",
@@ -214466,7 +214441,7 @@
       "sessionCount": 4,
       "excerptCount": 117,
       "fTagCount": 3,
-      "listIndex": 252
+      "listIndex": 251
     },
     "Volitional formations": {
       "tag": "Volitional formations",
@@ -214499,7 +214474,7 @@
       "excerptCount": 95,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 253
+      "listIndex": 252
     },
     "Conditionality": {
       "tag": "Conditionality",
@@ -214525,7 +214500,7 @@
       "excerptCount": 173,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 255
+      "listIndex": 254
     },
     "Dependent origination": {
       "tag": "Dependent origination",
@@ -214563,7 +214538,7 @@
       "excerptCount": 55,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 256
+      "listIndex": 255
     },
     "Neutral feeling": {
       "tag": "Neutral feeling",
@@ -214584,7 +214559,32 @@
       "htmlFile": "neutral-feeling.html",
       "excerptCount": 20,
       "fTagCount": 1,
-      "listIndex": 266
+      "listIndex": 265
+    },
+    "Doctrine-of-self clinging": {
+      "tag": "Doctrine-of-self clinging",
+      "pali": "attavādupādāna",
+      "fullTag": "Doctrine-of-self clinging",
+      "fullPali": "attavādupādāna",
+      "number": "",
+      "alternateTranslations": [],
+      "glosses": [
+        "Soul"
+      ],
+      "related": [
+        "Self-identity view",
+        "Conceit"
+      ],
+      "flags": "*d",
+      "subtags": [],
+      "supertags": [
+        "Clinging"
+      ],
+      "copies": 1,
+      "primaries": 1,
+      "htmlFile": "doctrine-of-self-clinging.html",
+      "excerptCount": 15,
+      "listIndex": 274
     },
     "Characteristics of existence": {
       "tag": "Characteristics of existence",
@@ -214616,7 +214616,7 @@
       "sessionCount": 1,
       "excerptCount": 72,
       "fTagCount": 2,
-      "listIndex": 279
+      "listIndex": 278
     },
     "Impermanence": {
       "tag": "Impermanence",
@@ -214649,7 +214649,7 @@
       "excerptCount": 226,
       "fTagCount": 6,
       "subtopicFTagCount": 6,
-      "listIndex": 280
+      "listIndex": 279
     },
     "Not-self": {
       "tag": "Not-self",
@@ -214678,7 +214678,7 @@
       "excerptCount": 176,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
-      "listIndex": 282
+      "listIndex": 281
     },
     "Naturalness": {
       "tag": "Naturalness",
@@ -214700,7 +214700,7 @@
       "sessionCount": 1,
       "excerptCount": 46,
       "fTagCount": 2,
-      "listIndex": 283
+      "listIndex": 282
     },
     "Lawfulness": {
       "tag": "Lawfulness",
@@ -214720,7 +214720,7 @@
       "primaries": 0,
       "htmlFile": "lawfulness.html",
       "excerptCount": 7,
-      "listIndex": 284
+      "listIndex": 283
     },
     "Emptiness": {
       "tag": "Emptiness",
@@ -214741,7 +214741,7 @@
       "htmlFile": "emptiness.html",
       "excerptCount": 43,
       "fTagCount": 3,
-      "listIndex": 286
+      "listIndex": 285
     },
     "Suchness": {
       "tag": "Suchness",
@@ -214762,7 +214762,7 @@
       "htmlFile": "suchness.html",
       "excerptCount": 7,
       "fTagCount": 1,
-      "listIndex": 287
+      "listIndex": 286
     },
     "Non-identification": {
       "tag": "Non-identification",
@@ -214786,7 +214786,7 @@
       "htmlFile": "non-identification.html",
       "excerptCount": 38,
       "fTagCount": 1,
-      "listIndex": 288
+      "listIndex": 287
     },
     "Aspects of Understanding": {
       "tag": "Aspects of Understanding",
@@ -214811,7 +214811,7 @@
       "htmlFile": "aspects-of-understanding.html",
       "excerptCount": 13,
       "fTagCount": 1,
-      "listIndex": 289
+      "listIndex": 288
     },
     "Benefit/gratification": {
       "tag": "Benefit/gratification",
@@ -214833,7 +214833,7 @@
       "primaries": 0,
       "htmlFile": "benefitgratification.html",
       "excerptCount": 22,
-      "listIndex": 290
+      "listIndex": 289
     },
     "Drawbacks": {
       "tag": "Drawbacks",
@@ -214858,7 +214858,7 @@
       "htmlFile": "drawbacks.html",
       "excerptCount": 33,
       "fTagCount": 1,
-      "listIndex": 291
+      "listIndex": 290
     },
     "Escape": {
       "tag": "Escape",
@@ -214880,7 +214880,7 @@
       "primaries": 0,
       "htmlFile": "escape.html",
       "excerptCount": 7,
-      "listIndex": 292
+      "listIndex": 291
     },
     "Moods of the mind": {
       "tag": "Moods of the mind",
@@ -214903,7 +214903,7 @@
       "note": "This tag refers specifically to the Thai phrase _arom kong jit_, and is distinct from the English tag [Emotion](tag:).",
       "excerptCount": 12,
       "fTagCount": 1,
-      "listIndex": 293
+      "listIndex": 292
     },
     "Emotion": {
       "tag": "Emotion",
@@ -214924,7 +214924,7 @@
       "htmlFile": "emotion.html",
       "excerptCount": 46,
       "fTagCount": 4,
-      "listIndex": 294
+      "listIndex": 293
     },
     "Attitude": {
       "tag": "Attitude",
@@ -214944,7 +214944,7 @@
       "primaries": 0,
       "htmlFile": "attitude.html",
       "excerptCount": 12,
-      "listIndex": 295
+      "listIndex": 294
     },
     "Personality": {
       "tag": "Personality",
@@ -214968,7 +214968,7 @@
       "htmlFile": "personality.html",
       "excerptCount": 65,
       "fTagCount": 3,
-      "listIndex": 296
+      "listIndex": 295
     },
     "Habits": {
       "tag": "Habits",
@@ -214989,7 +214989,7 @@
       "htmlFile": "habits.html",
       "excerptCount": 60,
       "fTagCount": 2,
-      "listIndex": 297
+      "listIndex": 296
     },
     "Humor": {
       "tag": "Humor",
@@ -215010,7 +215010,7 @@
       "htmlFile": "humor.html",
       "excerptCount": 68,
       "fTagCount": 2,
-      "listIndex": 298
+      "listIndex": 297
     },
     "Fear": {
       "tag": "Fear",
@@ -215035,7 +215035,7 @@
       "excerptCount": 124,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
-      "listIndex": 299
+      "listIndex": 298
     },
     "Idealism": {
       "tag": "Idealism",
@@ -215056,7 +215056,7 @@
       "htmlFile": "idealism.html",
       "excerptCount": 68,
       "fTagCount": 2,
-      "listIndex": 300
+      "listIndex": 299
     },
     "Intuition": {
       "tag": "Intuition",
@@ -215076,7 +215076,7 @@
       "primaries": 0,
       "htmlFile": "intuition.html",
       "excerptCount": 11,
-      "listIndex": 301
+      "listIndex": 300
     },
     "Beauty": {
       "tag": "Beauty",
@@ -215097,7 +215097,7 @@
       "htmlFile": "beauty.html",
       "excerptCount": 19,
       "fTagCount": 1,
-      "listIndex": 302
+      "listIndex": 301
     },
     "Three Refuges": {
       "tag": "Three Refuges",
@@ -215124,7 +215124,7 @@
       "excerptCount": 93,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 303
+      "listIndex": 302
     },
     "Buddha": {
       "tag": "Buddha",
@@ -215157,7 +215157,7 @@
       "excerptCount": 107,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 304
+      "listIndex": 303
     },
     "Buddha/Biography": {
       "tag": "Buddha/Biography",
@@ -215185,7 +215185,7 @@
       "excerptCount": 145,
       "fTagCount": 6,
       "subtopicFTagCount": 6,
-      "listIndex": 772
+      "listIndex": 771
     },
     "Buddha images": {
       "tag": "Buddha images",
@@ -215208,7 +215208,7 @@
       "eventCount": 1,
       "excerptCount": 25,
       "fTagCount": 1,
-      "listIndex": 329
+      "listIndex": 328
     },
     "Buddho mantra": {
       "tag": "Buddho mantra",
@@ -215234,7 +215234,7 @@
       "excerptCount": 28,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 403
+      "listIndex": 402
     },
     "Dhamma": {
       "tag": "Dhamma",
@@ -215263,7 +215263,7 @@
       "excerptCount": 123,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 308
+      "listIndex": 307
     },
     "Saṅgha": {
       "tag": "Saṅgha",
@@ -215303,7 +215303,7 @@
       "excerptCount": 100,
       "fTagCount": 5,
       "subtopicFTagCount": 4,
-      "listIndex": 879
+      "listIndex": 878
     },
     "Devotional practice": {
       "tag": "Devotional practice",
@@ -215336,7 +215336,7 @@
       "eventCount": 1,
       "excerptCount": 38,
       "fTagCount": 3,
-      "listIndex": 310
+      "listIndex": 309
     },
     "Ceremony/ritual": {
       "tag": "Ceremony/ritual",
@@ -215362,7 +215362,7 @@
       "eventCount": 1,
       "excerptCount": 23,
       "fTagCount": 1,
-      "listIndex": 311
+      "listIndex": 310
     },
     "Pūjā": {
       "tag": "Pūjā",
@@ -215382,7 +215382,7 @@
       "primaries": 0,
       "htmlFile": "puja.html",
       "excerptCount": 14,
-      "listIndex": 312
+      "listIndex": 311
     },
     "Chanting": {
       "tag": "Chanting",
@@ -215412,7 +215412,7 @@
       "excerptCount": 123,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
-      "listIndex": 313
+      "listIndex": 312
     },
     "Anumodana": {
       "tag": "Anumodana",
@@ -215434,7 +215434,7 @@
       "primaries": 0,
       "htmlFile": "anumodana.html",
       "excerptCount": 8,
-      "listIndex": 314
+      "listIndex": 313
     },
     "Protective chants": {
       "tag": "Protective chants",
@@ -215455,7 +215455,7 @@
       "htmlFile": "protective-chants.html",
       "sessionCount": 1,
       "excerptCount": 16,
-      "listIndex": 315
+      "listIndex": 314
     },
     "Prayer": {
       "tag": "Prayer",
@@ -215475,7 +215475,7 @@
       "primaries": 0,
       "htmlFile": "prayer.html",
       "excerptCount": 4,
-      "listIndex": 316
+      "listIndex": 315
     },
     "Bowing": {
       "tag": "Bowing",
@@ -215497,7 +215497,7 @@
       "htmlFile": "bowing.html",
       "excerptCount": 23,
       "fTagCount": 3,
-      "listIndex": 432
+      "listIndex": 431
     },
     "Asking forgiveness ceremony": {
       "tag": "Asking forgiveness ceremony",
@@ -215517,7 +215517,7 @@
       "primaries": 0,
       "htmlFile": "asking-forgiveness-ceremony.html",
       "excerptCount": 6,
-      "listIndex": 318
+      "listIndex": 317
     },
     "Festival days": {
       "tag": "Festival days",
@@ -215541,7 +215541,7 @@
       "primaries": 0,
       "htmlFile": "festival-days.html",
       "excerptCount": 11,
-      "listIndex": 319
+      "listIndex": 318
     },
     "Lunar observance days": {
       "tag": "Lunar observance days",
@@ -215565,7 +215565,7 @@
       "htmlFile": "lunar-observance-days.html",
       "excerptCount": 39,
       "fTagCount": 1,
-      "listIndex": 320
+      "listIndex": 319
     },
     "Kaṭhina": {
       "tag": "Kaṭhina",
@@ -215586,7 +215586,7 @@
       "htmlFile": "kathina.html",
       "eventCount": 1,
       "excerptCount": 10,
-      "listIndex": 321
+      "listIndex": 320
     },
     "Ajahn Chah Remembrance Day": {
       "tag": "Ajahn Chah Remembrance Day",
@@ -215606,7 +215606,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-chah-remembrance-day.html",
       "excerptCount": 7,
-      "listIndex": 322
+      "listIndex": 321
     },
     "Visiting holy sites": {
       "tag": "Visiting holy sites",
@@ -215629,7 +215629,7 @@
       "sessionCount": 1,
       "excerptCount": 20,
       "fTagCount": 1,
-      "listIndex": 323
+      "listIndex": 322
     },
     "Objects of veneration": {
       "tag": "Objects of veneration",
@@ -215656,7 +215656,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "objects-of-veneration.html",
-      "listIndex": 324
+      "listIndex": 323
     },
     "Relics": {
       "tag": "Relics",
@@ -215677,7 +215677,7 @@
       "htmlFile": "relics.html",
       "excerptCount": 13,
       "fTagCount": 1,
-      "listIndex": 325
+      "listIndex": 324
     },
     "Stupas/monuments": {
       "tag": "Stupas/monuments",
@@ -215701,7 +215701,7 @@
       "primaries": 0,
       "htmlFile": "stupasmonuments.html",
       "excerptCount": 5,
-      "listIndex": 326
+      "listIndex": 325
     },
     "Ajahn Chah Stupa": {
       "tag": "Ajahn Chah Stupa",
@@ -215721,7 +215721,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-chah-stupa.html",
       "excerptCount": 8,
-      "listIndex": 327
+      "listIndex": 326
     },
     "Bodhi Tree": {
       "tag": "Bodhi Tree",
@@ -215741,7 +215741,7 @@
       "primaries": 0,
       "htmlFile": "bodhi-tree.html",
       "excerptCount": 4,
-      "listIndex": 328
+      "listIndex": 327
     },
     "Malas": {
       "tag": "Malas",
@@ -215761,7 +215761,7 @@
       "primaries": 0,
       "htmlFile": "malas.html",
       "excerptCount": 1,
-      "listIndex": 330
+      "listIndex": 329
     },
     "Amulets": {
       "tag": "Amulets",
@@ -215781,7 +215781,7 @@
       "primaries": 0,
       "htmlFile": "amulets.html",
       "excerptCount": 6,
-      "listIndex": 331
+      "listIndex": 330
     },
     "Icons": {
       "tag": "Icons",
@@ -215801,7 +215801,7 @@
       "primaries": 0,
       "htmlFile": "icons.html",
       "excerptCount": 1,
-      "listIndex": 332
+      "listIndex": 331
     },
     "Funerals": {
       "tag": "Funerals",
@@ -215822,7 +215822,7 @@
       "htmlFile": "funerals.html",
       "excerptCount": 37,
       "fTagCount": 3,
-      "listIndex": 333
+      "listIndex": 332
     },
     "Superstition": {
       "tag": "Superstition",
@@ -215842,7 +215842,7 @@
       "primaries": 0,
       "htmlFile": "superstition.html",
       "excerptCount": 6,
-      "listIndex": 334
+      "listIndex": 333
     },
     "Precepts": {
       "tag": "Precepts",
@@ -215871,7 +215871,7 @@
       "excerptCount": 67,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 335
+      "listIndex": 334
     },
     "Five Precepts": {
       "tag": "Five Precepts",
@@ -215903,7 +215903,7 @@
       "excerptCount": 29,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 336
+      "listIndex": 335
     },
     "Intoxicants": {
       "tag": "Intoxicants",
@@ -215925,7 +215925,7 @@
       "htmlFile": "intoxicants.html",
       "excerptCount": 35,
       "fTagCount": 2,
-      "listIndex": 346
+      "listIndex": 345
     },
     "Eight Precepts": {
       "tag": "Eight Precepts",
@@ -215961,7 +215961,7 @@
       ],
       "excerptCount": 21,
       "fTagCount": 2,
-      "listIndex": 347
+      "listIndex": 346
     },
     "Eating after noon": {
       "tag": "Eating after noon",
@@ -215983,7 +215983,7 @@
       "primaries": 1,
       "htmlFile": "eating-after-noon.html",
       "excerptCount": 8,
-      "listIndex": 358
+      "listIndex": 357
     },
     "Entertainment and adornment": {
       "tag": "Entertainment and adornment",
@@ -216006,7 +216006,7 @@
       "htmlFile": "entertainment-and-adornment.html",
       "excerptCount": 9,
       "fTagCount": 1,
-      "listIndex": 359
+      "listIndex": 358
     },
     "High and luxurious beds": {
       "tag": "High and luxurious beds",
@@ -216029,7 +216029,7 @@
       "primaries": 1,
       "htmlFile": "high-and-luxurious-beds.html",
       "excerptCount": 2,
-      "listIndex": 360
+      "listIndex": 359
     },
     "Meditation": {
       "tag": "Meditation",
@@ -216074,7 +216074,7 @@
       "excerptCount": 133,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 362
+      "listIndex": 361
     },
     "Meditation/General advice": {
       "tag": "Meditation/General advice",
@@ -216099,7 +216099,7 @@
       "excerptCount": 26,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 363
+      "listIndex": 362
     },
     "Meditation/Techniques": {
       "tag": "Meditation/Techniques",
@@ -216137,7 +216137,7 @@
       "htmlFile": "meditationtechniques.html",
       "excerptCount": 54,
       "fTagCount": 3,
-      "listIndex": 388
+      "listIndex": 387
     },
     "Perception of light": {
       "tag": "Perception of light",
@@ -216158,7 +216158,7 @@
       "htmlFile": "perception-of-light.html",
       "excerptCount": 14,
       "fTagCount": 1,
-      "listIndex": 392
+      "listIndex": 391
     },
     "Kasiṇa": {
       "tag": "Kasiṇa",
@@ -216179,7 +216179,7 @@
       "htmlFile": "kasina.html",
       "excerptCount": 5,
       "fTagCount": 1,
-      "listIndex": 393
+      "listIndex": 392
     },
     "Visualization": {
       "tag": "Visualization",
@@ -216199,7 +216199,7 @@
       "primaries": 0,
       "htmlFile": "visualization.html",
       "excerptCount": 24,
-      "listIndex": 399
+      "listIndex": 398
     },
     "Body scanning": {
       "tag": "Body scanning",
@@ -216224,7 +216224,7 @@
       "excerptCount": 15,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 400
+      "listIndex": 399
     },
     "Noting": {
       "tag": "Noting",
@@ -216244,7 +216244,7 @@
       "primaries": 0,
       "htmlFile": "noting.html",
       "excerptCount": 12,
-      "listIndex": 401
+      "listIndex": 400
     },
     "Mantra": {
       "tag": "Mantra",
@@ -216266,7 +216266,7 @@
       "primaries": 0,
       "htmlFile": "mantra.html",
       "excerptCount": 10,
-      "listIndex": 402
+      "listIndex": 401
     },
     "Koan": {
       "tag": "Koan",
@@ -216286,7 +216286,7 @@
       "primaries": 0,
       "htmlFile": "koan.html",
       "excerptCount": 13,
-      "listIndex": 404
+      "listIndex": 403
     },
     "Hua tou": {
       "tag": "Hua tou",
@@ -216306,7 +216306,7 @@
       "primaries": 0,
       "htmlFile": "hua-tou.html",
       "excerptCount": 5,
-      "listIndex": 405
+      "listIndex": 404
     },
     "Sound of silence": {
       "tag": "Sound of silence",
@@ -216326,7 +216326,7 @@
       "primaries": 0,
       "htmlFile": "sound-of-silence.html",
       "excerptCount": 8,
-      "listIndex": 406
+      "listIndex": 405
     },
     "Movement meditation": {
       "tag": "Movement meditation",
@@ -216346,7 +216346,7 @@
       "primaries": 0,
       "htmlFile": "movement-meditation.html",
       "excerptCount": 6,
-      "listIndex": 407
+      "listIndex": 406
     },
     "Gladdening the mind": {
       "tag": "Gladdening the mind",
@@ -216369,7 +216369,7 @@
       "sessionCount": 1,
       "excerptCount": 62,
       "fTagCount": 3,
-      "listIndex": 408
+      "listIndex": 407
     },
     "Calming meditation": {
       "tag": "Calming meditation",
@@ -216396,7 +216396,7 @@
       "excerptCount": 61,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 409
+      "listIndex": 408
     },
     "Insight meditation": {
       "tag": "Insight meditation",
@@ -216423,7 +216423,7 @@
       "excerptCount": 122,
       "fTagCount": 6,
       "subtopicFTagCount": 6,
-      "listIndex": 410
+      "listIndex": 409
     },
     "Recollection": {
       "tag": "Recollection",
@@ -216464,7 +216464,7 @@
       "excerptCount": 98,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 411
+      "listIndex": 410
     },
     "Recollection/Buddha": {
       "tag": "Recollection/Buddha",
@@ -216492,7 +216492,7 @@
       "excerptCount": 37,
       "fTagCount": 3,
       "subtopicFTagCount": 1,
-      "listIndex": 412
+      "listIndex": 411
     },
     "Recollection/Dhamma": {
       "tag": "Recollection/Dhamma",
@@ -216519,7 +216519,7 @@
       "excerptCount": 34,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 413
+      "listIndex": 412
     },
     "Recollection/Saṅgha": {
       "tag": "Recollection/Saṅgha",
@@ -216546,7 +216546,7 @@
       "excerptCount": 21,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 414
+      "listIndex": 413
     },
     "Recollection/Virtue": {
       "tag": "Recollection/Virtue",
@@ -216573,7 +216573,7 @@
       "excerptCount": 33,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 415
+      "listIndex": 414
     },
     "Recollection/Generosity": {
       "tag": "Recollection/Generosity",
@@ -216598,7 +216598,7 @@
         "Generosity"
       ],
       "excerptCount": 14,
-      "listIndex": 416
+      "listIndex": 415
     },
     "Recollection/Devas": {
       "tag": "Recollection/Devas",
@@ -216626,7 +216626,7 @@
       "excerptCount": 13,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 417
+      "listIndex": 416
     },
     "Recollection/Peace": {
       "tag": "Recollection/Peace",
@@ -216650,7 +216650,7 @@
       ],
       "excerptCount": 10,
       "fTagCount": 1,
-      "listIndex": 421
+      "listIndex": 420
     },
     "Protective Meditations": {
       "tag": "Protective Meditations",
@@ -216675,7 +216675,7 @@
       "primaries": 0,
       "htmlFile": "protective-meditations.html",
       "excerptCount": 5,
-      "listIndex": 422
+      "listIndex": 421
     },
     "Posture/Sitting": {
       "tag": "Posture/Sitting",
@@ -216696,7 +216696,7 @@
       "htmlFile": "posturesitting.html",
       "excerptCount": 39,
       "fTagCount": 2,
-      "listIndex": 428
+      "listIndex": 427
     },
     "Posture/Walking": {
       "tag": "Posture/Walking",
@@ -216721,7 +216721,7 @@
       "excerptCount": 62,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 429
+      "listIndex": 428
     },
     "Posture/Lying down": {
       "tag": "Posture/Lying down",
@@ -216744,7 +216744,7 @@
       "htmlFile": "posturelying-down.html",
       "excerptCount": 8,
       "fTagCount": 1,
-      "listIndex": 430
+      "listIndex": 429
     },
     "Posture/Standing": {
       "tag": "Posture/Standing",
@@ -216764,7 +216764,7 @@
       "primaries": 0,
       "htmlFile": "posturestanding.html",
       "excerptCount": 10,
-      "listIndex": 431
+      "listIndex": 430
     },
     "Mudra": {
       "tag": "Mudra",
@@ -216786,7 +216786,7 @@
       "primaries": 0,
       "htmlFile": "mudra.html",
       "excerptCount": 6,
-      "listIndex": 433
+      "listIndex": 432
     },
     "Meditation retreats": {
       "tag": "Meditation retreats",
@@ -216809,7 +216809,7 @@
       "htmlFile": "meditation-retreats.html",
       "excerptCount": 81,
       "fTagCount": 4,
-      "listIndex": 434
+      "listIndex": 433
     },
     "Noble silence": {
       "tag": "Noble silence",
@@ -216830,7 +216830,7 @@
       "htmlFile": "noble-silence.html",
       "excerptCount": 5,
       "fTagCount": 1,
-      "listIndex": 435
+      "listIndex": 434
     },
     "Meditation/Results": {
       "tag": "Meditation/Results",
@@ -216864,7 +216864,7 @@
       "excerptCount": 21,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 436
+      "listIndex": 435
     },
     "Wrong concentration": {
       "tag": "Wrong concentration",
@@ -216884,7 +216884,7 @@
       "primaries": 0,
       "htmlFile": "wrong-concentration.html",
       "excerptCount": 8,
-      "listIndex": 437
+      "listIndex": 436
     },
     "Defilements of insight": {
       "tag": "Defilements of insight",
@@ -216904,7 +216904,7 @@
       "primaries": 0,
       "htmlFile": "defilements-of-insight.html",
       "excerptCount": 7,
-      "listIndex": 438
+      "listIndex": 437
     },
     "Nimitta": {
       "tag": "Nimitta",
@@ -216925,7 +216925,7 @@
       "htmlFile": "nimitta.html",
       "excerptCount": 20,
       "fTagCount": 1,
-      "listIndex": 439
+      "listIndex": 438
     },
     "Continuity of mindfulness": {
       "tag": "Continuity of mindfulness",
@@ -216950,7 +216950,7 @@
       "excerptCount": 74,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 440
+      "listIndex": 439
     },
     "Present moment awareness": {
       "tag": "Present moment awareness",
@@ -216975,7 +216975,7 @@
       "excerptCount": 58,
       "fTagCount": 3,
       "subtopicFTagCount": 1,
-      "listIndex": 441
+      "listIndex": 440
     },
     "Spaciousness": {
       "tag": "Spaciousness",
@@ -216996,7 +216996,7 @@
       "htmlFile": "spaciousness.html",
       "excerptCount": 56,
       "fTagCount": 2,
-      "listIndex": 442
+      "listIndex": 441
     },
     "Direct experience": {
       "tag": "Direct experience",
@@ -217021,7 +217021,7 @@
       "excerptCount": 70,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 443
+      "listIndex": 442
     },
     "Knowing itself": {
       "tag": "Knowing itself",
@@ -217049,7 +217049,7 @@
       "excerptCount": 122,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
-      "listIndex": 444
+      "listIndex": 443
     },
     "Meditation/Unusual experiences": {
       "tag": "Meditation/Unusual experiences",
@@ -217070,7 +217070,7 @@
       "htmlFile": "meditationunusual-experiences.html",
       "excerptCount": 27,
       "fTagCount": 2,
-      "listIndex": 445
+      "listIndex": 444
     },
     "Long-term practice": {
       "tag": "Long-term practice",
@@ -217095,7 +217095,7 @@
       "excerptCount": 61,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 446
+      "listIndex": 445
     },
     "Teaching Dhamma": {
       "tag": "Teaching Dhamma",
@@ -217134,7 +217134,7 @@
       "excerptCount": 259,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 447
+      "listIndex": 446
     },
     "Gradual Teaching": {
       "tag": "Gradual Teaching",
@@ -217168,7 +217168,7 @@
       "excerptCount": 25,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 448
+      "listIndex": 447
     },
     "Questions": {
       "tag": "Questions",
@@ -217193,7 +217193,7 @@
       "excerptCount": 46,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 474
+      "listIndex": 473
     },
     "Dhamma discussion": {
       "tag": "Dhamma discussion",
@@ -217216,7 +217216,7 @@
         "Teaching Dhamma"
       ],
       "excerptCount": 2,
-      "listIndex": 475
+      "listIndex": 474
     },
     "Mentoring": {
       "tag": "Mentoring",
@@ -217242,7 +217242,7 @@
       "excerptCount": 30,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 867
+      "listIndex": 866
     },
     "Personal presence": {
       "tag": "Personal presence",
@@ -217267,7 +217267,7 @@
       "excerptCount": 34,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 477
+      "listIndex": 476
     },
     "Fierce/direct teaching": {
       "tag": "Fierce/direct teaching",
@@ -217292,7 +217292,7 @@
       "excerptCount": 68,
       "fTagCount": 3,
       "subtopicFTagCount": 1,
-      "listIndex": 479
+      "listIndex": 478
     },
     "Verses": {
       "tag": "Verses",
@@ -217312,7 +217312,7 @@
       "primaries": 0,
       "htmlFile": "verses.html",
       "excerptCount": 2,
-      "listIndex": 480
+      "listIndex": 479
     },
     "Stories": {
       "tag": "Stories",
@@ -217337,7 +217337,7 @@
         "Teaching Dhamma"
       ],
       "excerptCount": 9,
-      "listIndex": 481
+      "listIndex": 480
     },
     "Jātaka Tales": {
       "tag": "Jātaka Tales",
@@ -217357,7 +217357,7 @@
       "primaries": 0,
       "htmlFile": "jataka-tales.html",
       "excerptCount": 8,
-      "listIndex": 482
+      "listIndex": 481
     },
     "Similes": {
       "tag": "Similes",
@@ -217379,7 +217379,7 @@
       "sessionCount": 1,
       "excerptCount": 225,
       "fTagCount": 3,
-      "listIndex": 483
+      "listIndex": 482
     },
     "Symbolism/metaphor": {
       "tag": "Symbolism/metaphor",
@@ -217402,7 +217402,7 @@
         "Teaching Dhamma"
       ],
       "excerptCount": 16,
-      "listIndex": 484
+      "listIndex": 483
     },
     "Dhamma books": {
       "tag": "Dhamma books",
@@ -217427,7 +217427,7 @@
       "htmlFile": "dhamma-books.html",
       "excerptCount": 59,
       "fTagCount": 1,
-      "listIndex": 485
+      "listIndex": 484
     },
     "Free distribution": {
       "tag": "Free distribution",
@@ -217447,7 +217447,7 @@
       "primaries": 0,
       "htmlFile": "free-distribution.html",
       "excerptCount": 4,
-      "listIndex": 486
+      "listIndex": 485
     },
     "Dhamma recordings": {
       "tag": "Dhamma recordings",
@@ -217467,7 +217467,7 @@
       "primaries": 0,
       "htmlFile": "dhamma-recordings.html",
       "excerptCount": 8,
-      "listIndex": 487
+      "listIndex": 486
     },
     "Dhamma online": {
       "tag": "Dhamma online",
@@ -217487,7 +217487,7 @@
       "primaries": 0,
       "htmlFile": "dhamma-online.html",
       "excerptCount": 29,
-      "listIndex": 488
+      "listIndex": 487
     },
     "Teachers": {
       "tag": "Teachers",
@@ -217514,7 +217514,7 @@
       "excerptCount": 30,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 489
+      "listIndex": 488
     },
     "Monastic teachers": {
       "tag": "Monastic teachers",
@@ -217542,7 +217542,7 @@
       "primaries": 0,
       "htmlFile": "monastic-teachers.html",
       "excerptCount": 4,
-      "listIndex": 490
+      "listIndex": 489
     },
     "Thai Forest Tradition": {
       "tag": "Thai Forest Tradition",
@@ -217575,7 +217575,7 @@
       "excerptCount": 121,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 491
+      "listIndex": 490
     },
     "Ajahn Sao": {
       "tag": "Ajahn Sao",
@@ -217595,7 +217595,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-sao.html",
       "excerptCount": 7,
-      "listIndex": 492
+      "listIndex": 491
     },
     "Ajahn Mun": {
       "tag": "Ajahn Mun",
@@ -217620,7 +217620,7 @@
       "excerptCount": 87,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 493
+      "listIndex": 492
     },
     "Ajahn Chah": {
       "tag": "Ajahn Chah",
@@ -217647,7 +217647,7 @@
       "excerptCount": 996,
       "fTagCount": 7,
       "subtopicFTagCount": 7,
-      "listIndex": 494
+      "listIndex": 493
     },
     "Ajahn Chah lineage": {
       "tag": "Ajahn Chah lineage",
@@ -217671,7 +217671,7 @@
       "htmlFile": "ajahn-chah-lineage.html",
       "excerptCount": 17,
       "fTagCount": 2,
-      "listIndex": 495
+      "listIndex": 494
     },
     "Thai Ajahn Chah lineage": {
       "tag": "Thai Ajahn Chah lineage",
@@ -217715,7 +217715,7 @@
       "primaries": 0,
       "htmlFile": "thai-ajahn-chah-lineage.html",
       "excerptCount": 1,
-      "listIndex": 496
+      "listIndex": 495
     },
     "Ajahn Jun": {
       "tag": "Ajahn Jun",
@@ -217735,7 +217735,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-jun.html",
       "excerptCount": 3,
-      "listIndex": 498
+      "listIndex": 497
     },
     "Ajahn Sinuan": {
       "tag": "Ajahn Sinuan",
@@ -217755,7 +217755,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-sinuan.html",
       "excerptCount": 3,
-      "listIndex": 499
+      "listIndex": 498
     },
     "Ajahn Liem": {
       "tag": "Ajahn Liem",
@@ -217782,7 +217782,7 @@
       "excerptCount": 51,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 500
+      "listIndex": 499
     },
     "Ajahn Boon Choo": {
       "tag": "Ajahn Boon Choo",
@@ -217802,7 +217802,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-boon-choo.html",
       "excerptCount": 9,
-      "listIndex": 501
+      "listIndex": 500
     },
     "Ajahn Mahā Amorn": {
       "tag": "Ajahn Mahā Amorn",
@@ -217822,7 +217822,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-maha-amorn.html",
       "excerptCount": 6,
-      "listIndex": 497
+      "listIndex": 496
     },
     "Ajahn BahnKow": {
       "tag": "Ajahn BahnKow",
@@ -217842,7 +217842,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-bahnkow.html",
       "excerptCount": 1,
-      "listIndex": 510
+      "listIndex": 509
     },
     "Ajahn Anek": {
       "tag": "Ajahn Anek",
@@ -217862,7 +217862,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-anek.html",
       "excerptCount": 5,
-      "listIndex": 508
+      "listIndex": 507
     },
     "Ajahn Koon (Na Pho)": {
       "tag": "Ajahn Koon (Na Pho)",
@@ -217882,7 +217882,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-koon-na-pho.html",
       "excerptCount": 5,
-      "listIndex": 504
+      "listIndex": 503
     },
     "Ajahn Koon (Chiang Rai)": {
       "tag": "Ajahn Koon (Chiang Rai)",
@@ -217902,7 +217902,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-koon-chiang-rai.html",
       "excerptCount": 1,
-      "listIndex": 507
+      "listIndex": 506
     },
     "Ajahn Toon": {
       "tag": "Ajahn Toon",
@@ -217922,7 +217922,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-toon.html",
       "excerptCount": 3,
-      "listIndex": 503
+      "listIndex": 502
     },
     "Ajahn Gunha": {
       "tag": "Ajahn Gunha",
@@ -217942,7 +217942,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-gunha.html",
       "excerptCount": 3,
-      "listIndex": 511
+      "listIndex": 510
     },
     "Ajahn Bunjong": {
       "tag": "Ajahn Bunjong",
@@ -217962,7 +217962,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-bunjong.html",
       "excerptCount": 1,
-      "listIndex": 509
+      "listIndex": 508
     },
     "Ajahn Mahā In": {
       "tag": "Ajahn Mahā In",
@@ -217982,7 +217982,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-maha-in.html",
       "excerptCount": 1,
-      "listIndex": 506
+      "listIndex": 505
     },
     "Ajahn Somboon": {
       "tag": "Ajahn Somboon",
@@ -218002,7 +218002,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-somboon.html",
       "excerptCount": 1,
-      "listIndex": 512
+      "listIndex": 511
     },
     "Ajahn Dtun": {
       "tag": "Ajahn Dtun",
@@ -218023,7 +218023,7 @@
       "htmlFile": "ajahn-dtun.html",
       "excerptCount": 11,
       "fTagCount": 1,
-      "listIndex": 516
+      "listIndex": 515
     },
     "Ajahn Anan": {
       "tag": "Ajahn Anan",
@@ -218044,7 +218044,7 @@
       "htmlFile": "ajahn-anan.html",
       "excerptCount": 10,
       "fTagCount": 1,
-      "listIndex": 515
+      "listIndex": 514
     },
     "Ajahn Piak": {
       "tag": "Ajahn Piak",
@@ -218065,7 +218065,7 @@
       "htmlFile": "ajahn-piak.html",
       "excerptCount": 5,
       "fTagCount": 1,
-      "listIndex": 514
+      "listIndex": 513
     },
     "Ajahn Mahā Adisak": {
       "tag": "Ajahn Mahā Adisak",
@@ -218085,7 +218085,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-maha-adisak.html",
       "excerptCount": 1,
-      "listIndex": 519
+      "listIndex": 518
     },
     "Ajahn Preecha": {
       "tag": "Ajahn Preecha",
@@ -218105,7 +218105,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-preecha.html",
       "excerptCount": 1,
-      "listIndex": 518
+      "listIndex": 517
     },
     "Ajahn Jundee": {
       "tag": "Ajahn Jundee",
@@ -218125,7 +218125,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-jundee.html",
       "excerptCount": 3,
-      "listIndex": 513
+      "listIndex": 512
     },
     "Ajahn Damrong": {
       "tag": "Ajahn Damrong",
@@ -218145,7 +218145,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-damrong.html",
       "excerptCount": 2,
-      "listIndex": 505
+      "listIndex": 504
     },
     "Ajahn Mahā Suporn": {
       "tag": "Ajahn Mahā Suporn",
@@ -218165,7 +218165,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-maha-suporn.html",
       "excerptCount": 1,
-      "listIndex": 502
+      "listIndex": 501
     },
     "Mae Somchai": {
       "tag": "Mae Somchai",
@@ -218185,7 +218185,7 @@
       "primaries": 0,
       "htmlFile": "mae-somchai.html",
       "excerptCount": 1,
-      "listIndex": 517
+      "listIndex": 516
     },
     "Western Ajahn Chah lineage": {
       "tag": "Western Ajahn Chah lineage",
@@ -218243,7 +218243,7 @@
       "eventCount": 1,
       "excerptCount": 11,
       "fTagCount": 1,
-      "listIndex": 520
+      "listIndex": 519
     },
     "Ajahn Sumedho": {
       "tag": "Ajahn Sumedho",
@@ -218269,7 +218269,7 @@
       "excerptCount": 202,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 521
+      "listIndex": 520
     },
     "Ajahn Anando": {
       "tag": "Ajahn Anando",
@@ -218289,7 +218289,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-anando.html",
       "excerptCount": 7,
-      "listIndex": 525
+      "listIndex": 524
     },
     "Ajahn Puriso": {
       "tag": "Ajahn Puriso",
@@ -218309,7 +218309,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-puriso.html",
       "excerptCount": 9,
-      "listIndex": 530
+      "listIndex": 529
     },
     "Ajahn Pasanno": {
       "tag": "Ajahn Pasanno",
@@ -218336,7 +218336,7 @@
       "excerptCount": 508,
       "fTagCount": 7,
       "subtopicFTagCount": 7,
-      "listIndex": 524
+      "listIndex": 523
     },
     "Ajahn Vīradhammo": {
       "tag": "Ajahn Vīradhammo",
@@ -218356,7 +218356,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-viradhammo.html",
       "excerptCount": 11,
-      "listIndex": 528
+      "listIndex": 527
     },
     "Ajahn Tiradhammo": {
       "tag": "Ajahn Tiradhammo",
@@ -218376,7 +218376,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-tiradhammo.html",
       "excerptCount": 3,
-      "listIndex": 527
+      "listIndex": 526
     },
     "Ajahn Khemadhammo": {
       "tag": "Ajahn Khemadhammo",
@@ -218396,7 +218396,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-khemadhammo.html",
       "excerptCount": 5,
-      "listIndex": 522
+      "listIndex": 521
     },
     "Ajahn Jāgaro": {
       "tag": "Ajahn Jāgaro",
@@ -218416,7 +218416,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-jagaro.html",
       "excerptCount": 3,
-      "listIndex": 523
+      "listIndex": 522
     },
     "Ajahn Brahmavaṃso": {
       "tag": "Ajahn Brahmavaṃso",
@@ -218436,7 +218436,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-brahmavamso.html",
       "excerptCount": 5,
-      "listIndex": 526
+      "listIndex": 525
     },
     "Ajahn Munindo": {
       "tag": "Ajahn Munindo",
@@ -218456,7 +218456,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-munindo.html",
       "excerptCount": 3,
-      "listIndex": 532
+      "listIndex": 531
     },
     "Ajahn Vajiro": {
       "tag": "Ajahn Vajiro",
@@ -218476,7 +218476,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-vajiro.html",
       "excerptCount": 3,
-      "listIndex": 537
+      "listIndex": 536
     },
     "Ajahn Kalyāṇo": {
       "tag": "Ajahn Kalyāṇo",
@@ -218496,7 +218496,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-kalyano.html",
       "excerptCount": 1,
-      "listIndex": 540
+      "listIndex": 539
     },
     "Ajahn Kusalo": {
       "tag": "Ajahn Kusalo",
@@ -218516,7 +218516,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-kusalo.html",
       "excerptCount": 2,
-      "listIndex": 545
+      "listIndex": 544
     },
     "Ajahn Siripañño": {
       "tag": "Ajahn Siripañño",
@@ -218536,7 +218536,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-siripanno.html",
       "excerptCount": 4,
-      "listIndex": 550
+      "listIndex": 549
     },
     "Ajahn Kevali": {
       "tag": "Ajahn Kevali",
@@ -218556,7 +218556,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-kevali.html",
       "excerptCount": 1,
-      "listIndex": 552
+      "listIndex": 551
     },
     "Ajahn Sucitto": {
       "tag": "Ajahn Sucitto",
@@ -218577,7 +218577,7 @@
       "htmlFile": "ajahn-sucitto.html",
       "excerptCount": 27,
       "fTagCount": 1,
-      "listIndex": 531
+      "listIndex": 530
     },
     "Ajahn Ñāṇadhammo": {
       "tag": "Ajahn Ñāṇadhammo",
@@ -218597,7 +218597,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-nanadhammo.html",
       "excerptCount": 3,
-      "listIndex": 535
+      "listIndex": 534
     },
     "Ajahn Soṇa": {
       "tag": "Ajahn Soṇa",
@@ -218617,7 +218617,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-sona.html",
       "excerptCount": 4,
-      "listIndex": 543
+      "listIndex": 542
     },
     "Ajahn Gavesako": {
       "tag": "Ajahn Gavesako",
@@ -218637,7 +218637,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-gavesako.html",
       "excerptCount": 4,
-      "listIndex": 529
+      "listIndex": 528
     },
     "Ajahn Amaro": {
       "tag": "Ajahn Amaro",
@@ -218663,7 +218663,7 @@
       "excerptCount": 133,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 534
+      "listIndex": 533
     },
     "Ajahn Jayasaro": {
       "tag": "Ajahn Jayasaro",
@@ -218684,7 +218684,7 @@
       "htmlFile": "ajahn-jayasaro.html",
       "excerptCount": 31,
       "fTagCount": 1,
-      "listIndex": 536
+      "listIndex": 535
     },
     "Ajahn Visuddhi": {
       "tag": "Ajahn Visuddhi",
@@ -218704,7 +218704,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-visuddhi.html",
       "excerptCount": 1,
-      "listIndex": 541
+      "listIndex": 540
     },
     "Ajahn Jayanto": {
       "tag": "Ajahn Jayanto",
@@ -218724,7 +218724,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-jayanto.html",
       "excerptCount": 1,
-      "listIndex": 544
+      "listIndex": 543
     },
     "Ajahn Yatiko": {
       "tag": "Ajahn Yatiko",
@@ -218744,7 +218744,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-yatiko.html",
       "excerptCount": 6,
-      "listIndex": 546
+      "listIndex": 545
     },
     "Ajahn Achalo": {
       "tag": "Ajahn Achalo",
@@ -218764,7 +218764,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-achalo.html",
       "excerptCount": 4,
-      "listIndex": 549
+      "listIndex": 548
     },
     "Ajahn Sudanto": {
       "tag": "Ajahn Sudanto",
@@ -218786,7 +218786,7 @@
       "sessionCount": 1,
       "excerptCount": 20,
       "fTagCount": 1,
-      "listIndex": 548
+      "listIndex": 547
     },
     "Ajahn Karuṇadhammo": {
       "tag": "Ajahn Karuṇadhammo",
@@ -218807,7 +218807,7 @@
       "htmlFile": "ajahn-karunadhammo.html",
       "excerptCount": 41,
       "fTagCount": 2,
-      "listIndex": 551
+      "listIndex": 550
     },
     "Ajahn Jotipālo": {
       "tag": "Ajahn Jotipālo",
@@ -218827,7 +218827,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-jotipalo.html",
       "excerptCount": 9,
-      "listIndex": 553
+      "listIndex": 552
     },
     "Ajahn Ñāṇiko": {
       "tag": "Ajahn Ñāṇiko",
@@ -218848,7 +218848,7 @@
       "htmlFile": "ajahn-naniko.html",
       "excerptCount": 41,
       "fTagCount": 1,
-      "listIndex": 554
+      "listIndex": 553
     },
     "Ajahn Kovilo": {
       "tag": "Ajahn Kovilo",
@@ -218868,7 +218868,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-kovilo.html",
       "excerptCount": 4,
-      "listIndex": 555
+      "listIndex": 554
     },
     "Bhante Sujato": {
       "tag": "Bhante Sujato",
@@ -218888,7 +218888,7 @@
       "primaries": 0,
       "htmlFile": "bhante-sujato.html",
       "excerptCount": 1,
-      "listIndex": 547
+      "listIndex": 546
     },
     "Ajahn Sundarā": {
       "tag": "Ajahn Sundarā",
@@ -218908,7 +218908,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-sundara.html",
       "excerptCount": 11,
-      "listIndex": 538
+      "listIndex": 537
     },
     "Ajahn Candasirī": {
       "tag": "Ajahn Candasirī",
@@ -218928,7 +218928,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-candasiri.html",
       "excerptCount": 1,
-      "listIndex": 539
+      "listIndex": 538
     },
     "Ajahn Jitindriyā": {
       "tag": "Ajahn Jitindriyā",
@@ -218948,7 +218948,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-jitindriya.html",
       "excerptCount": 1,
-      "listIndex": 542
+      "listIndex": 541
     },
     "Mae Chee Kumfah": {
       "tag": "Mae Chee Kumfah",
@@ -218968,7 +218968,7 @@
       "primaries": 0,
       "htmlFile": "mae-chee-kumfah.html",
       "excerptCount": 3,
-      "listIndex": 533
+      "listIndex": 532
     },
     "Other Thai Forest teachers": {
       "tag": "Other Thai Forest teachers",
@@ -218991,7 +218991,7 @@
       "primaries": 0,
       "htmlFile": "other-thai-forest-teachers.html",
       "excerptCount": 1,
-      "listIndex": 556
+      "listIndex": 555
     },
     "Thai teachers": {
       "tag": "Thai teachers",
@@ -219044,7 +219044,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "thai-teachers.html",
-      "listIndex": 557
+      "listIndex": 556
     },
     "Ajahn Lee Dhammadharo": {
       "tag": "Ajahn Lee Dhammadharo",
@@ -219065,7 +219065,7 @@
       "htmlFile": "ajahn-lee-dhammadharo.html",
       "excerptCount": 14,
       "fTagCount": 1,
-      "listIndex": 568
+      "listIndex": 567
     },
     "Ajahn Chai": {
       "tag": "Ajahn Chai",
@@ -219085,7 +219085,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-chai.html",
       "excerptCount": 1,
-      "listIndex": 576
+      "listIndex": 575
     },
     "Ajahn Gi": {
       "tag": "Ajahn Gi",
@@ -219105,7 +219105,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-gi.html",
       "excerptCount": 2,
-      "listIndex": 579
+      "listIndex": 578
     },
     "Ajahn Jia": {
       "tag": "Ajahn Jia",
@@ -219125,7 +219125,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-jia.html",
       "excerptCount": 2,
-      "listIndex": 573
+      "listIndex": 572
     },
     "Ajahn Sanong": {
       "tag": "Ajahn Sanong",
@@ -219145,7 +219145,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-sanong.html",
       "excerptCount": 1,
-      "listIndex": 585
+      "listIndex": 584
     },
     "Ajahn Sim": {
       "tag": "Ajahn Sim",
@@ -219165,7 +219165,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-sim.html",
       "excerptCount": 4,
-      "listIndex": 569
+      "listIndex": 568
     },
     "Ajahn Chorp": {
       "tag": "Ajahn Chorp",
@@ -219185,7 +219185,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-chorp.html",
       "excerptCount": 1,
-      "listIndex": 566
+      "listIndex": 565
     },
     "Ajahn Teean": {
       "tag": "Ajahn Teean",
@@ -219205,7 +219205,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-teean.html",
       "excerptCount": 9,
-      "listIndex": 583
+      "listIndex": 582
     },
     "Ajahn Waen": {
       "tag": "Ajahn Waen",
@@ -219225,7 +219225,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-waen.html",
       "excerptCount": 3,
-      "listIndex": 558
+      "listIndex": 557
     },
     "Ajahn Tongrat": {
       "tag": "Ajahn Tongrat",
@@ -219246,7 +219246,7 @@
       "htmlFile": "ajahn-tongrat.html",
       "excerptCount": 20,
       "fTagCount": 1,
-      "listIndex": 560
+      "listIndex": 559
     },
     "Ajahn Kinaree": {
       "tag": "Ajahn Kinaree",
@@ -219267,7 +219267,7 @@
       "htmlFile": "ajahn-kinaree.html",
       "excerptCount": 15,
       "fTagCount": 1,
-      "listIndex": 561
+      "listIndex": 560
     },
     "Ajahn Fun": {
       "tag": "Ajahn Fun",
@@ -219287,7 +219287,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-fun.html",
       "excerptCount": 4,
-      "listIndex": 564
+      "listIndex": 563
     },
     "Ajahn Dune": {
       "tag": "Ajahn Dune",
@@ -219308,7 +219308,7 @@
       "htmlFile": "ajahn-dune.html",
       "excerptCount": 19,
       "fTagCount": 2,
-      "listIndex": 559
+      "listIndex": 558
     },
     "Ajahn Utane": {
       "tag": "Ajahn Utane",
@@ -219328,7 +219328,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-utane.html",
       "excerptCount": 2,
-      "listIndex": 590
+      "listIndex": 589
     },
     "Ajahn Supah": {
       "tag": "Ajahn Supah",
@@ -219348,7 +219348,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-supah.html",
       "excerptCount": 2,
-      "listIndex": 562
+      "listIndex": 561
     },
     "Ajahn Mahā Boowa": {
       "tag": "Ajahn Mahā Boowa",
@@ -219369,7 +219369,7 @@
       "htmlFile": "ajahn-maha-boowa.html",
       "excerptCount": 66,
       "fTagCount": 2,
-      "listIndex": 571
+      "listIndex": 570
     },
     "Ajahn Baen": {
       "tag": "Ajahn Baen",
@@ -219389,7 +219389,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-baen.html",
       "excerptCount": 10,
-      "listIndex": 580
+      "listIndex": 579
     },
     "Ajahn Jumnien": {
       "tag": "Ajahn Jumnien",
@@ -219409,7 +219409,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-jumnien.html",
       "excerptCount": 4,
-      "listIndex": 581
+      "listIndex": 580
     },
     "Ajahn Plien": {
       "tag": "Ajahn Plien",
@@ -219429,7 +219429,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-plien.html",
       "excerptCount": 3,
-      "listIndex": 582
+      "listIndex": 581
     },
     "Ajahn Thate": {
       "tag": "Ajahn Thate",
@@ -219449,7 +219449,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-thate.html",
       "excerptCount": 7,
-      "listIndex": 565
+      "listIndex": 564
     },
     "Ajahn Khao": {
       "tag": "Ajahn Khao",
@@ -219470,7 +219470,7 @@
       "htmlFile": "ajahn-khao.html",
       "excerptCount": 13,
       "fTagCount": 1,
-      "listIndex": 563
+      "listIndex": 562
     },
     "Ajahn Mahā Chatchai": {
       "tag": "Ajahn Mahā Chatchai",
@@ -219490,7 +219490,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-maha-chatchai.html",
       "excerptCount": 1,
-      "listIndex": 587
+      "listIndex": 586
     },
     "Ajahn Buddhadāsa": {
       "tag": "Ajahn Buddhadāsa",
@@ -219511,7 +219511,7 @@
       "htmlFile": "ajahn-buddhadasa.html",
       "excerptCount": 37,
       "fTagCount": 2,
-      "listIndex": 567
+      "listIndex": 566
     },
     "Ajahn Paññānanda": {
       "tag": "Ajahn Paññānanda",
@@ -219532,7 +219532,7 @@
       "htmlFile": "ajahn-pannananda.html",
       "excerptCount": 10,
       "fTagCount": 1,
-      "listIndex": 570
+      "listIndex": 569
     },
     "Ajahn Suwat": {
       "tag": "Ajahn Suwat",
@@ -219552,7 +219552,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-suwat.html",
       "excerptCount": 3,
-      "listIndex": 575
+      "listIndex": 574
     },
     "Ajahn Wanchai": {
       "tag": "Ajahn Wanchai",
@@ -219572,7 +219572,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-wanchai.html",
       "excerptCount": 5,
-      "listIndex": 586
+      "listIndex": 585
     },
     "Ajahn Fuang": {
       "tag": "Ajahn Fuang",
@@ -219592,7 +219592,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-fuang.html",
       "excerptCount": 2,
-      "listIndex": 572
+      "listIndex": 571
     },
     "Ajahn Dohn": {
       "tag": "Ajahn Dohn",
@@ -219612,7 +219612,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-dohn.html",
       "excerptCount": 1,
-      "listIndex": 588
+      "listIndex": 587
     },
     "Ajahn Wan": {
       "tag": "Ajahn Wan",
@@ -219632,7 +219632,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-wan.html",
       "excerptCount": 1,
-      "listIndex": 577
+      "listIndex": 576
     },
     "Ajahn Phut": {
       "tag": "Ajahn Phut",
@@ -219652,7 +219652,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-phut.html",
       "excerptCount": 5,
-      "listIndex": 578
+      "listIndex": 577
     },
     "Ajahn Thoon": {
       "tag": "Ajahn Thoon",
@@ -219672,7 +219672,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-thoon.html",
       "excerptCount": 2,
-      "listIndex": 584
+      "listIndex": 583
     },
     "Mae Chee Kaew": {
       "tag": "Mae Chee Kaew",
@@ -219692,7 +219692,7 @@
       "primaries": 0,
       "htmlFile": "mae-chee-kaew.html",
       "excerptCount": 8,
-      "listIndex": 574
+      "listIndex": 573
     },
     "Mae Chee Sansanee": {
       "tag": "Mae Chee Sansanee",
@@ -219712,7 +219712,7 @@
       "primaries": 0,
       "htmlFile": "mae-chee-sansanee.html",
       "excerptCount": 2,
-      "listIndex": 589
+      "listIndex": 588
     },
     "Western teachers": {
       "tag": "Western teachers",
@@ -219737,7 +219737,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "western-teachers.html",
-      "listIndex": 591
+      "listIndex": 590
     },
     "Ajahn Khantipālo": {
       "tag": "Ajahn Khantipālo",
@@ -219757,7 +219757,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-khantipalo.html",
       "excerptCount": 2,
-      "listIndex": 592
+      "listIndex": 591
     },
     "Ajahn Paññāvaḍḍho": {
       "tag": "Ajahn Paññāvaḍḍho",
@@ -219778,7 +219778,7 @@
       "htmlFile": "ajahn-pannavaddho.html",
       "excerptCount": 11,
       "fTagCount": 1,
-      "listIndex": 593
+      "listIndex": 592
     },
     "Ajahn Piyadhammo": {
       "tag": "Ajahn Piyadhammo",
@@ -219798,7 +219798,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-piyadhammo.html",
       "excerptCount": 1,
-      "listIndex": 596
+      "listIndex": 595
     },
     "Ajahn Santikaro": {
       "tag": "Ajahn Santikaro",
@@ -219818,7 +219818,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-santikaro.html",
       "excerptCount": 1,
-      "listIndex": 595
+      "listIndex": 594
     },
     "Ajahn Ṭhānissaro": {
       "tag": "Ajahn Ṭhānissaro",
@@ -219839,7 +219839,7 @@
       "htmlFile": "ajahn-thanissaro.html",
       "excerptCount": 52,
       "fTagCount": 1,
-      "listIndex": 594
+      "listIndex": 593
     },
     "Other Thai monastics": {
       "tag": "Other Thai monastics",
@@ -219850,7 +219850,7 @@
       "alternateTranslations": [],
       "glosses": [],
       "related": [],
-      "flags": "PS",
+      "flags": "PSh",
       "subtags": [
         "Somdet Toh",
         "Ajahn Vajirayan",
@@ -219868,7 +219868,7 @@
       "primaries": 0,
       "htmlFile": "other-thai-monastics.html",
       "excerptCount": 1,
-      "listIndex": 597
+      "listIndex": 596
     },
     "Somdet Toh": {
       "tag": "Somdet Toh",
@@ -219888,7 +219888,7 @@
       "primaries": 0,
       "htmlFile": "somdet-toh.html",
       "excerptCount": 2,
-      "listIndex": 598
+      "listIndex": 597
     },
     "Ajahn Vajirayan": {
       "tag": "Ajahn Vajirayan",
@@ -219910,7 +219910,7 @@
       "primaries": 0,
       "htmlFile": "ajahn-vajirayan.html",
       "excerptCount": 2,
-      "listIndex": 599
+      "listIndex": 598
     },
     "Somdet Vajirañāṇavarorasa": {
       "tag": "Somdet Vajirañāṇavarorasa",
@@ -219930,7 +219930,7 @@
       "primaries": 0,
       "htmlFile": "somdet-vajirananavarorasa.html",
       "excerptCount": 2,
-      "listIndex": 601
+      "listIndex": 600
     },
     "Chao Khun Upāli": {
       "tag": "Chao Khun Upāli",
@@ -219950,7 +219950,7 @@
       "primaries": 0,
       "htmlFile": "chao-khun-upali.html",
       "excerptCount": 5,
-      "listIndex": 600
+      "listIndex": 599
     },
     "Chao Khun Nor": {
       "tag": "Chao Khun Nor",
@@ -219970,7 +219970,7 @@
       "primaries": 0,
       "htmlFile": "chao-khun-nor.html",
       "excerptCount": 3,
-      "listIndex": 602
+      "listIndex": 601
     },
     "Chao Khun Prayoon": {
       "tag": "Chao Khun Prayoon",
@@ -219990,7 +219990,7 @@
       "primaries": 0,
       "htmlFile": "chao-khun-prayoon.html",
       "excerptCount": 1,
-      "listIndex": 605
+      "listIndex": 604
     },
     "P. A. Payutto": {
       "tag": "P. A. Payutto",
@@ -220013,7 +220013,7 @@
       "htmlFile": "p-a-payutto.html",
       "excerptCount": 16,
       "fTagCount": 1,
-      "listIndex": 603
+      "listIndex": 602
     },
     "Ajahn Mahā Prasert": {
       "tag": "Ajahn Mahā Prasert",
@@ -220034,7 +220034,7 @@
       "htmlFile": "ajahn-maha-prasert.html",
       "sessionCount": 1,
       "excerptCount": 10,
-      "listIndex": 604
+      "listIndex": 603
     },
     "Early teachers": {
       "tag": "Early teachers",
@@ -220056,7 +220056,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "early-teachers.html",
-      "listIndex": 606
+      "listIndex": 605
     },
     "Ven. Nāgasena": {
       "tag": "Ven. Nāgasena",
@@ -220076,7 +220076,7 @@
       "primaries": 0,
       "htmlFile": "ven-nagasena.html",
       "excerptCount": 1,
-      "listIndex": 607
+      "listIndex": 606
     },
     "Ācariya Nāgārjuna": {
       "tag": "Ācariya Nāgārjuna",
@@ -220096,7 +220096,7 @@
       "primaries": 0,
       "htmlFile": "acariya-nagarjuna.html",
       "excerptCount": 1,
-      "listIndex": 608
+      "listIndex": 607
     },
     "Other Theravāda monastics": {
       "tag": "Other Theravāda monastics",
@@ -220107,7 +220107,7 @@
       "alternateTranslations": [],
       "glosses": [],
       "related": [],
-      "flags": "PS",
+      "flags": "PS.h",
       "subtags": [
         "Mahasi Sayadaw",
         "Ven. Ñāṇatiloka",
@@ -220130,7 +220130,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "other-theravada-monastics.html",
-      "listIndex": 609
+      "listIndex": 608
     },
     "Mahasi Sayadaw": {
       "tag": "Mahasi Sayadaw",
@@ -220150,7 +220150,7 @@
       "primaries": 0,
       "htmlFile": "mahasi-sayadaw.html",
       "excerptCount": 7,
-      "listIndex": 613
+      "listIndex": 612
     },
     "Ven. Ñāṇatiloka": {
       "tag": "Ven. Ñāṇatiloka",
@@ -220170,7 +220170,7 @@
       "primaries": 0,
       "htmlFile": "ven-nanatiloka.html",
       "excerptCount": 1,
-      "listIndex": 610
+      "listIndex": 609
     },
     "Ven. Ñāṇamoli": {
       "tag": "Ven. Ñāṇamoli",
@@ -220190,7 +220190,7 @@
       "primaries": 0,
       "htmlFile": "ven-nanamoli.html",
       "excerptCount": 1,
-      "listIndex": 618
+      "listIndex": 617
     },
     "Pa Auk Sayadaw": {
       "tag": "Pa Auk Sayadaw",
@@ -220210,7 +220210,7 @@
       "primaries": 0,
       "htmlFile": "pa-auk-sayadaw.html",
       "excerptCount": 3,
-      "listIndex": 619
+      "listIndex": 618
     },
     "Preah Mahāghosānanda": {
       "tag": "Preah Mahāghosānanda",
@@ -220230,7 +220230,7 @@
       "primaries": 0,
       "htmlFile": "preah-mahaghosananda.html",
       "excerptCount": 5,
-      "listIndex": 614
+      "listIndex": 613
     },
     "Bhante Gunaratana": {
       "tag": "Bhante Gunaratana",
@@ -220250,7 +220250,7 @@
       "primaries": 0,
       "htmlFile": "bhante-gunaratana.html",
       "excerptCount": 10,
-      "listIndex": 617
+      "listIndex": 616
     },
     "Bhikkhu Bodhi": {
       "tag": "Bhikkhu Bodhi",
@@ -220271,7 +220271,7 @@
       "htmlFile": "bhikkhu-bodhi.html",
       "excerptCount": 22,
       "fTagCount": 1,
-      "listIndex": 620
+      "listIndex": 619
     },
     "Ven. Anālayo": {
       "tag": "Ven. Anālayo",
@@ -220291,7 +220291,7 @@
       "primaries": 0,
       "htmlFile": "ven-analayo.html",
       "excerptCount": 6,
-      "listIndex": 623
+      "listIndex": 622
     },
     "Ayya Tathālokā": {
       "tag": "Ayya Tathālokā",
@@ -220311,7 +220311,7 @@
       "primaries": 0,
       "htmlFile": "ayya-tathaloka.html",
       "excerptCount": 2,
-      "listIndex": 622
+      "listIndex": 621
     },
     "Dr. Saddhatissa": {
       "tag": "Dr. Saddhatissa",
@@ -220331,7 +220331,7 @@
       "primaries": 0,
       "htmlFile": "dr-saddhatissa.html",
       "excerptCount": 2,
-      "listIndex": 615
+      "listIndex": 614
     },
     "Bhante Rahula": {
       "tag": "Bhante Rahula",
@@ -220351,7 +220351,7 @@
       "primaries": 0,
       "htmlFile": "bhante-rahula.html",
       "excerptCount": 1,
-      "listIndex": 621
+      "listIndex": 620
     },
     "Bhante Dharmawara": {
       "tag": "Bhante Dharmawara",
@@ -220371,7 +220371,7 @@
       "primaries": 0,
       "htmlFile": "bhante-dharmawara.html",
       "excerptCount": 3,
-      "listIndex": 616
+      "listIndex": 615
     },
     "Taungpulu Sayadaw": {
       "tag": "Taungpulu Sayadaw",
@@ -220391,7 +220391,7 @@
       "primaries": 0,
       "htmlFile": "taungpulu-sayadaw.html",
       "excerptCount": 1,
-      "listIndex": 612
+      "listIndex": 611
     },
     "Ven. Ananda Maitreya": {
       "tag": "Ven. Ananda Maitreya",
@@ -220411,7 +220411,7 @@
       "primaries": 0,
       "htmlFile": "ven-ananda-maitreya.html",
       "excerptCount": 5,
-      "listIndex": 611
+      "listIndex": 610
     },
     "Mahāyāna monastics": {
       "tag": "Mahāyāna monastics",
@@ -220442,7 +220442,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "mahayana-monastics.html",
-      "listIndex": 624
+      "listIndex": 623
     },
     "Huineng": {
       "tag": "Huineng",
@@ -220462,7 +220462,7 @@
       "primaries": 0,
       "htmlFile": "huineng.html",
       "excerptCount": 2,
-      "listIndex": 626
+      "listIndex": 625
     },
     "Dōgen": {
       "tag": "Dōgen",
@@ -220482,7 +220482,7 @@
       "primaries": 0,
       "htmlFile": "dogen.html",
       "excerptCount": 4,
-      "listIndex": 628
+      "listIndex": 627
     },
     "Master Hsu Yun": {
       "tag": "Master Hsu Yun",
@@ -220502,7 +220502,7 @@
       "primaries": 0,
       "htmlFile": "master-hsu-yun.html",
       "excerptCount": 8,
-      "listIndex": 629
+      "listIndex": 628
     },
     "Master Hsuan Hua": {
       "tag": "Master Hsuan Hua",
@@ -220523,7 +220523,7 @@
       "htmlFile": "master-hsuan-hua.html",
       "excerptCount": 35,
       "fTagCount": 3,
-      "listIndex": 630
+      "listIndex": 629
     },
     "Rev. Heng Sure": {
       "tag": "Rev. Heng Sure",
@@ -220543,7 +220543,7 @@
       "primaries": 0,
       "htmlFile": "rev-heng-sure.html",
       "excerptCount": 8,
-      "listIndex": 633
+      "listIndex": 632
     },
     "Bhikshu Heng Shun": {
       "tag": "Bhikshu Heng Shun",
@@ -220563,7 +220563,7 @@
       "primaries": 0,
       "htmlFile": "bhikshu-heng-shun.html",
       "excerptCount": 7,
-      "listIndex": 634
+      "listIndex": 633
     },
     "Harata Rōshi": {
       "tag": "Harata Rōshi",
@@ -220583,7 +220583,7 @@
       "primaries": 0,
       "htmlFile": "harata-roshi.html",
       "excerptCount": 1,
-      "listIndex": 632
+      "listIndex": 631
     },
     "Bhikshu Heng Lyu": {
       "tag": "Bhikshu Heng Lyu",
@@ -220603,7 +220603,7 @@
       "primaries": 0,
       "htmlFile": "bhikshu-heng-lyu.html",
       "excerptCount": 2,
-      "listIndex": 635
+      "listIndex": 634
     },
     "Master Xuanzang": {
       "tag": "Master Xuanzang",
@@ -220623,7 +220623,7 @@
       "primaries": 0,
       "htmlFile": "master-xuanzang.html",
       "excerptCount": 1,
-      "listIndex": 625
+      "listIndex": 624
     },
     "Thich Nhat Hahn": {
       "tag": "Thich Nhat Hahn",
@@ -220643,7 +220643,7 @@
       "primaries": 0,
       "htmlFile": "thich-nhat-hahn.html",
       "excerptCount": 1,
-      "listIndex": 631
+      "listIndex": 630
     },
     "Shantideva": {
       "tag": "Shantideva",
@@ -220663,7 +220663,7 @@
       "primaries": 0,
       "htmlFile": "shantideva.html",
       "excerptCount": 1,
-      "listIndex": 627
+      "listIndex": 626
     },
     "Vajrayāna monastics": {
       "tag": "Vajrayāna monastics",
@@ -220689,7 +220689,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "vajrayana-monastics.html",
-      "listIndex": 636
+      "listIndex": 635
     },
     "Dalai Lama": {
       "tag": "Dalai Lama",
@@ -220709,7 +220709,7 @@
       "primaries": 0,
       "htmlFile": "dalai-lama.html",
       "excerptCount": 16,
-      "listIndex": 638
+      "listIndex": 637
     },
     "Trulshik Rinpoche": {
       "tag": "Trulshik Rinpoche",
@@ -220729,7 +220729,7 @@
       "primaries": 0,
       "htmlFile": "trulshik-rinpoche.html",
       "excerptCount": 1,
-      "listIndex": 637
+      "listIndex": 636
     },
     "Lama Zopa": {
       "tag": "Lama Zopa",
@@ -220749,7 +220749,7 @@
       "primaries": 0,
       "htmlFile": "lama-zopa.html",
       "excerptCount": 1,
-      "listIndex": 639
+      "listIndex": 638
     },
     "Thubten Chodron": {
       "tag": "Thubten Chodron",
@@ -220769,7 +220769,7 @@
       "primaries": 0,
       "htmlFile": "thubten-chodron.html",
       "excerptCount": 1,
-      "listIndex": 641
+      "listIndex": 640
     },
     "Tsoknyi Rinpoche": {
       "tag": "Tsoknyi Rinpoche",
@@ -220789,7 +220789,7 @@
       "primaries": 0,
       "htmlFile": "tsoknyi-rinpoche.html",
       "excerptCount": 1,
-      "listIndex": 642
+      "listIndex": 641
     },
     "Chokyi Nyima Rinpoche": {
       "tag": "Chokyi Nyima Rinpoche",
@@ -220809,7 +220809,7 @@
       "primaries": 0,
       "htmlFile": "chokyi-nyima-rinpoche.html",
       "excerptCount": 1,
-      "listIndex": 640
+      "listIndex": 639
     },
     "Christian monastics": {
       "tag": "Christian monastics",
@@ -220832,7 +220832,7 @@
       "primaries": 0,
       "htmlFile": "christian-monastics.html",
       "excerptCount": 1,
-      "listIndex": 643
+      "listIndex": 642
     },
     "Father Boniface": {
       "tag": "Father Boniface",
@@ -220852,7 +220852,7 @@
       "primaries": 0,
       "htmlFile": "father-boniface.html",
       "excerptCount": 3,
-      "listIndex": 644
+      "listIndex": 643
     },
     "Father Damian": {
       "tag": "Father Damian",
@@ -220872,7 +220872,7 @@
       "primaries": 0,
       "htmlFile": "father-damian.html",
       "excerptCount": 6,
-      "listIndex": 645
+      "listIndex": 644
     },
     "Lay teachers": {
       "tag": "Lay teachers",
@@ -220917,7 +220917,7 @@
       "primaries": 0,
       "htmlFile": "lay-teachers.html",
       "excerptCount": 7,
-      "listIndex": 646
+      "listIndex": 645
     },
     "Mahatma Gandhi": {
       "tag": "Mahatma Gandhi",
@@ -220937,7 +220937,7 @@
       "primaries": 0,
       "htmlFile": "mahatma-gandhi.html",
       "excerptCount": 1,
-      "listIndex": 648
+      "listIndex": 647
     },
     "Upāsikā Kee Nanayon": {
       "tag": "Upāsikā Kee Nanayon",
@@ -220958,7 +220958,7 @@
       "htmlFile": "upasika-kee-nanayon.html",
       "excerptCount": 24,
       "fTagCount": 1,
-      "listIndex": 650
+      "listIndex": 649
     },
     "S. N. Goenka": {
       "tag": "S. N. Goenka",
@@ -220978,7 +220978,7 @@
       "primaries": 0,
       "htmlFile": "s-n-goenka.html",
       "excerptCount": 3,
-      "listIndex": 653
+      "listIndex": 652
     },
     "Jalāl al-Dīn Rūmī": {
       "tag": "Jalāl al-Dīn Rūmī",
@@ -220998,7 +220998,7 @@
       "primaries": 0,
       "htmlFile": "jalal-al-din-rumi.html",
       "excerptCount": 1,
-      "listIndex": 647
+      "listIndex": 646
     },
     "Krishnamurti": {
       "tag": "Krishnamurti",
@@ -221018,7 +221018,7 @@
       "primaries": 0,
       "htmlFile": "krishnamurti.html",
       "excerptCount": 1,
-      "listIndex": 649
+      "listIndex": 648
     },
     "Maurice Walsh": {
       "tag": "Maurice Walsh",
@@ -221038,7 +221038,7 @@
       "primaries": 0,
       "htmlFile": "maurice-walsh.html",
       "excerptCount": 1,
-      "listIndex": 652
+      "listIndex": 651
     },
     "Dipa Ma": {
       "tag": "Dipa Ma",
@@ -221058,7 +221058,7 @@
       "primaries": 0,
       "htmlFile": "dipa-ma.html",
       "excerptCount": 1,
-      "listIndex": 651
+      "listIndex": 650
     },
     "Ruth Denison": {
       "tag": "Ruth Denison",
@@ -221078,7 +221078,7 @@
       "primaries": 0,
       "htmlFile": "ruth-denison.html",
       "excerptCount": 2,
-      "listIndex": 669
+      "listIndex": 668
     },
     "Ram Dass": {
       "tag": "Ram Dass",
@@ -221098,7 +221098,7 @@
       "primaries": 0,
       "htmlFile": "ram-dass.html",
       "excerptCount": 4,
-      "listIndex": 654
+      "listIndex": 653
     },
     "Jack Kornfield": {
       "tag": "Jack Kornfield",
@@ -221119,7 +221119,7 @@
       "htmlFile": "jack-kornfield.html",
       "excerptCount": 32,
       "fTagCount": 2,
-      "listIndex": 658
+      "listIndex": 657
     },
     "Paul Breiter": {
       "tag": "Paul Breiter",
@@ -221140,7 +221140,7 @@
       "htmlFile": "paul-breiter.html",
       "excerptCount": 26,
       "fTagCount": 2,
-      "listIndex": 661
+      "listIndex": 660
     },
     "Joseph Kappel": {
       "tag": "Joseph Kappel",
@@ -221161,7 +221161,7 @@
       "htmlFile": "joseph-kappel.html",
       "excerptCount": 31,
       "fTagCount": 2,
-      "listIndex": 660
+      "listIndex": 659
     },
     "Larry Rosenberg": {
       "tag": "Larry Rosenberg",
@@ -221181,7 +221181,7 @@
       "primaries": 0,
       "htmlFile": "larry-rosenberg.html",
       "excerptCount": 2,
-      "listIndex": 655
+      "listIndex": 654
     },
     "Rodney Smith": {
       "tag": "Rodney Smith",
@@ -221201,7 +221201,7 @@
       "primaries": 0,
       "htmlFile": "rodney-smith.html",
       "excerptCount": 1,
-      "listIndex": 659
+      "listIndex": 658
     },
     "Joseph Goldstein": {
       "tag": "Joseph Goldstein",
@@ -221221,7 +221221,7 @@
       "primaries": 0,
       "htmlFile": "joseph-goldstein.html",
       "excerptCount": 2,
-      "listIndex": 657
+      "listIndex": 656
     },
     "Stephen Levine": {
       "tag": "Stephen Levine",
@@ -221241,7 +221241,7 @@
       "primaries": 0,
       "htmlFile": "stephen-levine.html",
       "excerptCount": 2,
-      "listIndex": 656
+      "listIndex": 655
     },
     "Mark Epstein": {
       "tag": "Mark Epstein",
@@ -221261,7 +221261,7 @@
       "primaries": 0,
       "htmlFile": "mark-epstein.html",
       "excerptCount": 1,
-      "listIndex": 665
+      "listIndex": 664
     },
     "Kittisaro": {
       "tag": "Kittisaro",
@@ -221281,7 +221281,7 @@
       "primaries": 0,
       "htmlFile": "kittisaro.html",
       "excerptCount": 9,
-      "listIndex": 663
+      "listIndex": 662
     },
     "Ṭhānissarā": {
       "tag": "Ṭhānissarā",
@@ -221301,7 +221301,7 @@
       "primaries": 0,
       "htmlFile": "thanissara.html",
       "excerptCount": 8,
-      "listIndex": 667
+      "listIndex": 666
     },
     "Debbie Stamp": {
       "tag": "Debbie Stamp",
@@ -221322,7 +221322,7 @@
       "htmlFile": "debbie-stamp.html",
       "sessionCount": 1,
       "excerptCount": 25,
-      "listIndex": 668
+      "listIndex": 667
     },
     "Nick Scott": {
       "tag": "Nick Scott",
@@ -221342,7 +221342,7 @@
       "primaries": 0,
       "htmlFile": "nick-scott.html",
       "excerptCount": 1,
-      "listIndex": 662
+      "listIndex": 661
     },
     "James Baraz": {
       "tag": "James Baraz",
@@ -221362,7 +221362,7 @@
       "primaries": 0,
       "htmlFile": "james-baraz.html",
       "excerptCount": 1,
-      "listIndex": 666
+      "listIndex": 665
     },
     "Stephen Batchelor": {
       "tag": "Stephen Batchelor",
@@ -221382,7 +221382,7 @@
       "primaries": 0,
       "htmlFile": "stephen-batchelor.html",
       "excerptCount": 1,
-      "listIndex": 664
+      "listIndex": 663
     },
     "CALM Group": {
       "tag": "CALM Group",
@@ -221402,7 +221402,7 @@
       "primaries": 0,
       "htmlFile": "calm-group.html",
       "excerptCount": 4,
-      "listIndex": 670
+      "listIndex": 669
     },
     "Lay supporters": {
       "tag": "Lay supporters",
@@ -221426,7 +221426,7 @@
       "primaries": 0,
       "htmlFile": "lay-supporters.html",
       "excerptCount": 13,
-      "listIndex": 671
+      "listIndex": 670
     },
     "King Rama IX": {
       "tag": "King Rama IX",
@@ -221446,7 +221446,7 @@
       "primaries": 0,
       "htmlFile": "king-rama-ix.html",
       "excerptCount": 5,
-      "listIndex": 672
+      "listIndex": 671
     },
     "George Sharp": {
       "tag": "George Sharp",
@@ -221466,7 +221466,7 @@
       "primaries": 0,
       "htmlFile": "george-sharp.html",
       "excerptCount": 2,
-      "listIndex": 673
+      "listIndex": 672
     },
     "Saṅghapāla": {
       "tag": "Saṅghapāla",
@@ -221489,7 +221489,7 @@
       "sessionCount": 4,
       "excerptCount": 34,
       "fTagCount": 2,
-      "listIndex": 674
+      "listIndex": 673
     },
     "Monasteries": {
       "tag": "Monasteries",
@@ -221516,7 +221516,7 @@
       "htmlFile": "monasteries.html",
       "excerptCount": 22,
       "fTagCount": 2,
-      "listIndex": 675
+      "listIndex": 674
     },
     "Ajahn Chah monasteries": {
       "tag": "Ajahn Chah monasteries",
@@ -221540,7 +221540,7 @@
       "htmlFile": "ajahn-chah-monasteries.html",
       "excerptCount": 12,
       "fTagCount": 1,
-      "listIndex": 676
+      "listIndex": 675
     },
     "Thai Ajahn Chah monasteries": {
       "tag": "Thai Ajahn Chah monasteries",
@@ -221574,7 +221574,7 @@
       "primaries": 0,
       "htmlFile": "thai-ajahn-chah-monasteries.html",
       "excerptCount": 28,
-      "listIndex": 677
+      "listIndex": 676
     },
     "Wat Pah Pong": {
       "tag": "Wat Pah Pong",
@@ -221601,7 +221601,7 @@
       "excerptCount": 145,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 679
+      "listIndex": 678
     },
     "Wat Tam Saeng Pet": {
       "tag": "Wat Tam Saeng Pet",
@@ -221621,7 +221621,7 @@
       "primaries": 0,
       "htmlFile": "wat-tam-saeng-pet.html",
       "excerptCount": 10,
-      "listIndex": 680
+      "listIndex": 679
     },
     "Wat Keuan": {
       "tag": "Wat Keuan",
@@ -221642,7 +221642,7 @@
       "htmlFile": "wat-keuan.html",
       "excerptCount": 13,
       "fTagCount": 1,
-      "listIndex": 681
+      "listIndex": 680
     },
     "Wat Pah Nanachat": {
       "tag": "Wat Pah Nanachat",
@@ -221667,7 +221667,7 @@
       "excerptCount": 114,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 685
+      "listIndex": 684
     },
     "Wat Fah Krahm": {
       "tag": "Wat Fah Krahm",
@@ -221687,7 +221687,7 @@
       "primaries": 0,
       "htmlFile": "wat-fah-krahm.html",
       "excerptCount": 4,
-      "listIndex": 686
+      "listIndex": 685
     },
     "Wat Pah Supattaram": {
       "tag": "Wat Pah Supattaram",
@@ -221707,7 +221707,7 @@
       "primaries": 0,
       "htmlFile": "wat-pah-supattaram.html",
       "excerptCount": 1,
-      "listIndex": 682
+      "listIndex": 681
     },
     "Wat Pahk Kut Wai": {
       "tag": "Wat Pahk Kut Wai",
@@ -221727,7 +221727,7 @@
       "primaries": 0,
       "htmlFile": "wat-pahk-kut-wai.html",
       "excerptCount": 1,
-      "listIndex": 678
+      "listIndex": 677
     },
     "Wat Pah Boon Lorm": {
       "tag": "Wat Pah Boon Lorm",
@@ -221747,7 +221747,7 @@
       "primaries": 0,
       "htmlFile": "wat-pah-boon-lorm.html",
       "excerptCount": 1,
-      "listIndex": 687
+      "listIndex": 686
     },
     "Wat Phu Din Dang": {
       "tag": "Wat Phu Din Dang",
@@ -221767,7 +221767,7 @@
       "primaries": 0,
       "htmlFile": "wat-phu-din-dang.html",
       "excerptCount": 2,
-      "listIndex": 683
+      "listIndex": 682
     },
     "Dtao Dum": {
       "tag": "Dtao Dum",
@@ -221788,7 +221788,7 @@
       "htmlFile": "dtao-dum.html",
       "excerptCount": 22,
       "fTagCount": 3,
-      "listIndex": 688
+      "listIndex": 687
     },
     "Poo Jum Gom": {
       "tag": "Poo Jum Gom",
@@ -221808,7 +221808,7 @@
       "primaries": 0,
       "htmlFile": "poo-jum-gom.html",
       "excerptCount": 5,
-      "listIndex": 689
+      "listIndex": 688
     },
     "Anandagiri": {
       "tag": "Anandagiri",
@@ -221828,7 +221828,7 @@
       "primaries": 0,
       "htmlFile": "anandagiri.html",
       "excerptCount": 1,
-      "listIndex": 690
+      "listIndex": 689
     },
     "Wat Pah Sai Ngam": {
       "tag": "Wat Pah Sai Ngam",
@@ -221849,7 +221849,7 @@
       "htmlFile": "wat-pah-sai-ngam.html",
       "note": "[Ajahn Anek](tag:) founded this monastery in Ubon Ratchathani in 1972.",
       "excerptCount": 1,
-      "listIndex": 684
+      "listIndex": 683
     },
     "Western Ajahn Chah monasteries": {
       "tag": "Western Ajahn Chah monasteries",
@@ -221877,7 +221877,7 @@
       "primaries": 0,
       "htmlFile": "western-ajahn-chah-monasteries.html",
       "excerptCount": 7,
-      "listIndex": 691
+      "listIndex": 690
     },
     "Hampstead Vihara": {
       "tag": "Hampstead Vihara",
@@ -221897,7 +221897,7 @@
       "primaries": 0,
       "htmlFile": "hampstead-vihara.html",
       "excerptCount": 2,
-      "listIndex": 692
+      "listIndex": 691
     },
     "Elders' Council": {
       "tag": "Elders' Council",
@@ -221924,7 +221924,7 @@
       "htmlFile": "elders-council.html",
       "note": "Although the Elders' Council organization coalesced in the 1990s, this tag applies retroactively to the group of European monasteries that formed it.",
       "excerptCount": 12,
-      "listIndex": 693
+      "listIndex": 692
     },
     "Chithurst": {
       "tag": "Chithurst",
@@ -221945,7 +221945,7 @@
       "htmlFile": "chithurst.html",
       "sessionCount": 1,
       "excerptCount": 26,
-      "listIndex": 694
+      "listIndex": 693
     },
     "Amaravati": {
       "tag": "Amaravati",
@@ -221966,7 +221966,7 @@
       "htmlFile": "amaravati.html",
       "excerptCount": 35,
       "fTagCount": 2,
-      "listIndex": 696
+      "listIndex": 695
     },
     "Aruna Ratanagiri": {
       "tag": "Aruna Ratanagiri",
@@ -221986,7 +221986,7 @@
       "primaries": 0,
       "htmlFile": "aruna-ratanagiri.html",
       "excerptCount": 1,
-      "listIndex": 695
+      "listIndex": 694
     },
     "Dhammapala": {
       "tag": "Dhammapala",
@@ -222006,7 +222006,7 @@
       "primaries": 0,
       "htmlFile": "dhammapala.html",
       "excerptCount": 2,
-      "listIndex": 697
+      "listIndex": 696
     },
     "Temple Monastery": {
       "tag": "Temple Monastery",
@@ -222026,7 +222026,7 @@
       "primaries": 0,
       "htmlFile": "temple-monastery.html",
       "excerptCount": 2,
-      "listIndex": 698
+      "listIndex": 697
     },
     "Tisarana": {
       "tag": "Tisarana",
@@ -222046,7 +222046,7 @@
       "primaries": 0,
       "htmlFile": "tisarana.html",
       "excerptCount": 1,
-      "listIndex": 704
+      "listIndex": 703
     },
     "Arrow River": {
       "tag": "Arrow River",
@@ -222066,7 +222066,7 @@
       "primaries": 0,
       "htmlFile": "arrow-river.html",
       "excerptCount": 1,
-      "listIndex": 699
+      "listIndex": 698
     },
     "Abhayagiri": {
       "tag": "Abhayagiri",
@@ -222096,7 +222096,7 @@
       "excerptCount": 305,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
-      "listIndex": 701
+      "listIndex": 700
     },
     "Pre-Abhayagiri vihāras": {
       "tag": "Pre-Abhayagiri vihāras",
@@ -222116,7 +222116,7 @@
       "primaries": 0,
       "htmlFile": "pre-abhayagiri-viharas.html",
       "excerptCount": 7,
-      "listIndex": 703
+      "listIndex": 702
     },
     "Pacific Hermitage": {
       "tag": "Pacific Hermitage",
@@ -222136,7 +222136,7 @@
       "primaries": 0,
       "htmlFile": "pacific-hermitage.html",
       "excerptCount": 9,
-      "listIndex": 705
+      "listIndex": 704
     },
     "Birken": {
       "tag": "Birken",
@@ -222156,7 +222156,7 @@
       "primaries": 0,
       "htmlFile": "birken.html",
       "excerptCount": 2,
-      "listIndex": 700
+      "listIndex": 699
     },
     "Other Thai forest monasteries": {
       "tag": "Other Thai forest monasteries",
@@ -222182,7 +222182,7 @@
       "primaries": 0,
       "htmlFile": "other-thai-forest-monasteries.html",
       "excerptCount": 1,
-      "listIndex": 706
+      "listIndex": 705
     },
     "Wat Khao Wongkot": {
       "tag": "Wat Khao Wongkot",
@@ -222202,7 +222202,7 @@
       "primaries": 0,
       "htmlFile": "wat-khao-wongkot.html",
       "excerptCount": 1,
-      "listIndex": 709
+      "listIndex": 708
     },
     "Wat Asokaram": {
       "tag": "Wat Asokaram",
@@ -222224,7 +222224,7 @@
       "primaries": 0,
       "htmlFile": "wat-asokaram.html",
       "excerptCount": 1,
-      "listIndex": 711
+      "listIndex": 710
     },
     "Wat Pah Ban Tat": {
       "tag": "Wat Pah Ban Tat",
@@ -222246,7 +222246,7 @@
       "primaries": 0,
       "htmlFile": "wat-pah-ban-tat.html",
       "excerptCount": 6,
-      "listIndex": 710
+      "listIndex": 709
     },
     "Wat Suan Mokkh": {
       "tag": "Wat Suan Mokkh",
@@ -222268,7 +222268,7 @@
       "primaries": 0,
       "htmlFile": "wat-suan-mokkh.html",
       "excerptCount": 4,
-      "listIndex": 708
+      "listIndex": 707
     },
     "Wat Burapha": {
       "tag": "Wat Burapha",
@@ -222290,7 +222290,7 @@
       "primaries": 0,
       "htmlFile": "wat-burapha.html",
       "excerptCount": 5,
-      "listIndex": 707
+      "listIndex": 706
     },
     "Thai Forest monasteries in the West": {
       "tag": "Thai Forest monasteries in the West",
@@ -222313,7 +222313,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "thai-forest-monasteries-in-the-west.html",
-      "listIndex": 712
+      "listIndex": 711
     },
     "Wat Buridat": {
       "tag": "Wat Buridat",
@@ -222333,7 +222333,7 @@
       "primaries": 0,
       "htmlFile": "wat-buridat.html",
       "excerptCount": 2,
-      "listIndex": 713
+      "listIndex": 712
     },
     "Wat Metta": {
       "tag": "Wat Metta",
@@ -222353,7 +222353,7 @@
       "primaries": 0,
       "htmlFile": "wat-metta.html",
       "excerptCount": 2,
-      "listIndex": 714
+      "listIndex": 713
     },
     "Clear Mountain": {
       "tag": "Clear Mountain",
@@ -222373,7 +222373,7 @@
       "primaries": 0,
       "htmlFile": "clear-mountain.html",
       "excerptCount": 4,
-      "listIndex": 715
+      "listIndex": 714
     },
     "Other Thai monasteries": {
       "tag": "Other Thai monasteries",
@@ -222384,7 +222384,7 @@
       "alternateTranslations": [],
       "glosses": [],
       "related": [],
-      "flags": ".PS",
+      "flags": ".PSh",
       "subtags": [
         "Wat Ram Poeng",
         "Wat Phleng Vipassanā",
@@ -222396,7 +222396,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "other-thai-monasteries.html",
-      "listIndex": 716
+      "listIndex": 715
     },
     "Wat Ram Poeng": {
       "tag": "Wat Ram Poeng",
@@ -222416,7 +222416,7 @@
       "primaries": 0,
       "htmlFile": "wat-ram-poeng.html",
       "excerptCount": 1,
-      "listIndex": 718
+      "listIndex": 717
     },
     "Wat Phleng Vipassanā": {
       "tag": "Wat Phleng Vipassanā",
@@ -222436,7 +222436,7 @@
       "primaries": 0,
       "htmlFile": "wat-phleng-vipassana.html",
       "excerptCount": 7,
-      "listIndex": 717
+      "listIndex": 716
     },
     "Wat Sai Ngam (Suphanburi)": {
       "tag": "Wat Sai Ngam (Suphanburi)",
@@ -222457,7 +222457,7 @@
       "htmlFile": "wat-sai-ngam-suphanburi.html",
       "note": "[Ajahn Pasanno](tag:) stayed here in 1974 before going to [Wat Pah Pong](tag:).",
       "excerptCount": 4,
-      "listIndex": 719
+      "listIndex": 718
     },
     "Non-Thai Buddhist monasteries": {
       "tag": "Non-Thai Buddhist monasteries",
@@ -222486,7 +222486,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "non-thai-buddhist-monasteries.html",
-      "listIndex": 720
+      "listIndex": 719
     },
     "Three Conditions Monastery": {
       "tag": "Three Conditions Monastery",
@@ -222506,7 +222506,7 @@
       "primaries": 0,
       "htmlFile": "three-conditions-monastery.html",
       "excerptCount": 2,
-      "listIndex": 722
+      "listIndex": 721
     },
     "Abhayagiri (Sri Lanka)": {
       "tag": "Abhayagiri (Sri Lanka)",
@@ -222526,7 +222526,7 @@
       "primaries": 0,
       "htmlFile": "abhayagiri-sri-lanka.html",
       "excerptCount": 1,
-      "listIndex": 721
+      "listIndex": 720
     },
     "Gomde California": {
       "tag": "Gomde California",
@@ -222546,7 +222546,7 @@
       "primaries": 0,
       "htmlFile": "gomde-california.html",
       "excerptCount": 1,
-      "listIndex": 731
+      "listIndex": 730
     },
     "DRBA monsteries": {
       "tag": "DRBA monsteries",
@@ -222569,7 +222569,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "drba-monsteries.html",
-      "listIndex": 723
+      "listIndex": 722
     },
     "Gold Mountain Monastery": {
       "tag": "Gold Mountain Monastery",
@@ -222589,7 +222589,7 @@
       "primaries": 0,
       "htmlFile": "gold-mountain-monastery.html",
       "excerptCount": 1,
-      "listIndex": 724
+      "listIndex": 723
     },
     "City of Ten Thousand Buddhas": {
       "tag": "City of Ten Thousand Buddhas",
@@ -222610,7 +222610,7 @@
       "htmlFile": "city-of-ten-thousand-buddhas.html",
       "excerptCount": 22,
       "fTagCount": 1,
-      "listIndex": 725
+      "listIndex": 724
     },
     "Berkeley Buddhist Monastery": {
       "tag": "Berkeley Buddhist Monastery",
@@ -222630,7 +222630,7 @@
       "primaries": 0,
       "htmlFile": "berkeley-buddhist-monastery.html",
       "excerptCount": 1,
-      "listIndex": 726
+      "listIndex": 725
     },
     "Bhāvanā Society": {
       "tag": "Bhāvanā Society",
@@ -222650,7 +222650,7 @@
       "primaries": 0,
       "htmlFile": "bhavana-society.html",
       "excerptCount": 1,
-      "listIndex": 727
+      "listIndex": 726
     },
     "Dhammadharini Monastery": {
       "tag": "Dhammadharini Monastery",
@@ -222670,7 +222670,7 @@
       "primaries": 0,
       "htmlFile": "dhammadharini-monastery.html",
       "excerptCount": 5,
-      "listIndex": 728
+      "listIndex": 727
     },
     "Aranya Bodhi Hermitage": {
       "tag": "Aranya Bodhi Hermitage",
@@ -222690,7 +222690,7 @@
       "primaries": 0,
       "htmlFile": "aranya-bodhi-hermitage.html",
       "excerptCount": 1,
-      "listIndex": 729
+      "listIndex": 728
     },
     "Karuna Buddhist Vihara": {
       "tag": "Karuna Buddhist Vihara",
@@ -222710,7 +222710,7 @@
       "primaries": 0,
       "htmlFile": "karuna-buddhist-vihara.html",
       "excerptCount": 1,
-      "listIndex": 732
+      "listIndex": 731
     },
     "Aloka Vihara": {
       "tag": "Aloka Vihara",
@@ -222730,7 +222730,7 @@
       "primaries": 0,
       "htmlFile": "aloka-vihara.html",
       "excerptCount": 4,
-      "listIndex": 730
+      "listIndex": 729
     },
     "Christian monasteries": {
       "tag": "Christian monasteries",
@@ -222751,7 +222751,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "christian-monasteries.html",
-      "listIndex": 733
+      "listIndex": 732
     },
     "Holy Transfiguration Monastery": {
       "tag": "Holy Transfiguration Monastery",
@@ -222774,7 +222774,7 @@
       "htmlFile": "holy-transfiguration-monastery.html",
       "sessionCount": 1,
       "excerptCount": 8,
-      "listIndex": 734
+      "listIndex": 733
     },
     "Non-monastic centers": {
       "tag": "Non-monastic centers",
@@ -222801,7 +222801,7 @@
       "primaries": 0,
       "htmlFile": "non-monastic-centers.html",
       "excerptCount": 1,
-      "listIndex": 735
+      "listIndex": 734
     },
     "Insight Meditation Society": {
       "tag": "Insight Meditation Society",
@@ -222821,7 +222821,7 @@
       "primaries": 0,
       "htmlFile": "insight-meditation-society.html",
       "excerptCount": 15,
-      "listIndex": 736
+      "listIndex": 735
     },
     "Spirit Rock": {
       "tag": "Spirit Rock",
@@ -222841,7 +222841,7 @@
       "primaries": 0,
       "htmlFile": "spirit-rock.html",
       "excerptCount": 10,
-      "listIndex": 739
+      "listIndex": 738
     },
     "Panyaprateep School": {
       "tag": "Panyaprateep School",
@@ -222861,7 +222861,7 @@
       "primaries": 0,
       "htmlFile": "panyaprateep-school.html",
       "excerptCount": 1,
-      "listIndex": 741
+      "listIndex": 740
     },
     "Manjushri Institute": {
       "tag": "Manjushri Institute",
@@ -222881,7 +222881,7 @@
       "primaries": 0,
       "htmlFile": "manjushri-institute.html",
       "excerptCount": 3,
-      "listIndex": 737
+      "listIndex": 736
     },
     "Portland Friends of the Dhamma": {
       "tag": "Portland Friends of the Dhamma",
@@ -222901,7 +222901,7 @@
       "primaries": 0,
       "htmlFile": "portland-friends-of-the-dhamma.html",
       "excerptCount": 6,
-      "listIndex": 740
+      "listIndex": 739
     },
     "Gaia House": {
       "tag": "Gaia House",
@@ -222921,7 +222921,7 @@
       "primaries": 0,
       "htmlFile": "gaia-house.html",
       "excerptCount": 1,
-      "listIndex": 738
+      "listIndex": 737
     },
     "Nature of the cosmos": {
       "tag": "Nature of the cosmos",
@@ -222950,7 +222950,7 @@
       "htmlFile": "nature-of-the-cosmos.html",
       "excerptCount": 26,
       "fTagCount": 2,
-      "listIndex": 742
+      "listIndex": 741
     },
     "Time": {
       "tag": "Time",
@@ -222970,7 +222970,7 @@
       "primaries": 0,
       "htmlFile": "time.html",
       "excerptCount": 11,
-      "listIndex": 743
+      "listIndex": 742
     },
     "Kamma": {
       "tag": "Kamma",
@@ -222997,7 +222997,7 @@
       "excerptCount": 174,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 744
+      "listIndex": 743
     },
     "Rebirth": {
       "tag": "Rebirth",
@@ -223022,7 +223022,7 @@
       "excerptCount": 97,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 745
+      "listIndex": 744
     },
     "Saṃsāra": {
       "tag": "Saṃsāra",
@@ -223043,7 +223043,7 @@
       "htmlFile": "samsara.html",
       "excerptCount": 33,
       "fTagCount": 1,
-      "listIndex": 746
+      "listIndex": 745
     },
     "Realms of existence": {
       "tag": "Realms of existence",
@@ -223074,7 +223074,7 @@
       "excerptCount": 28,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 747
+      "listIndex": 746
     },
     "Deva": {
       "tag": "Deva",
@@ -223102,7 +223102,7 @@
       "excerptCount": 42,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 748
+      "listIndex": 747
     },
     "Human": {
       "tag": "Human",
@@ -223129,7 +223129,7 @@
       "excerptCount": 105,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 749
+      "listIndex": 748
     },
     "Ghost": {
       "tag": "Ghost",
@@ -223154,7 +223154,7 @@
       "excerptCount": 17,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 750
+      "listIndex": 749
     },
     "Animal": {
       "tag": "Animal",
@@ -223178,7 +223178,7 @@
       ],
       "excerptCount": 43,
       "fTagCount": 2,
-      "listIndex": 751
+      "listIndex": 750
     },
     "Hell": {
       "tag": "Hell",
@@ -223201,7 +223201,7 @@
         "Realms of existence"
       ],
       "excerptCount": 3,
-      "listIndex": 752
+      "listIndex": 751
     },
     "Other beings": {
       "tag": "Other beings",
@@ -223226,7 +223226,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "other-beings.html",
-      "listIndex": 753
+      "listIndex": 752
     },
     "God": {
       "tag": "God",
@@ -223246,7 +223246,7 @@
       "primaries": 0,
       "htmlFile": "god.html",
       "excerptCount": 11,
-      "listIndex": 754
+      "listIndex": 753
     },
     "Brahma gods": {
       "tag": "Brahma gods",
@@ -223269,7 +223269,7 @@
         "Realms of existence"
       ],
       "excerptCount": 9,
-      "listIndex": 755
+      "listIndex": 754
     },
     "Metteyya Bodhisatva": {
       "tag": "Metteyya Bodhisatva",
@@ -223289,7 +223289,7 @@
       "primaries": 0,
       "htmlFile": "metteyya-bodhisatva.html",
       "excerptCount": 3,
-      "listIndex": 756
+      "listIndex": 755
     },
     "Māra": {
       "tag": "Māra",
@@ -223310,7 +223310,7 @@
       "htmlFile": "mara.html",
       "excerptCount": 15,
       "fTagCount": 1,
-      "listIndex": 757
+      "listIndex": 756
     },
     "Non-human beings": {
       "tag": "Non-human beings",
@@ -223335,7 +223335,7 @@
         "Realms of existence"
       ],
       "excerptCount": 9,
-      "listIndex": 758
+      "listIndex": 757
     },
     "Nature of mind": {
       "tag": "Nature of mind",
@@ -223369,7 +223369,7 @@
       "excerptCount": 90,
       "fTagCount": 5,
       "subtopicFTagCount": 5,
-      "listIndex": 759
+      "listIndex": 758
     },
     "Memory": {
       "tag": "Memory",
@@ -223391,7 +223391,7 @@
       "sessionCount": 1,
       "excerptCount": 46,
       "fTagCount": 3,
-      "listIndex": 760
+      "listIndex": 759
     },
     "Dreams": {
       "tag": "Dreams",
@@ -223412,7 +223412,7 @@
       "htmlFile": "dreams.html",
       "excerptCount": 14,
       "fTagCount": 1,
-      "listIndex": 763
+      "listIndex": 762
     },
     "Psychic powers": {
       "tag": "Psychic powers",
@@ -223433,7 +223433,7 @@
       "htmlFile": "psychic-powers.html",
       "excerptCount": 35,
       "fTagCount": 3,
-      "listIndex": 764
+      "listIndex": 763
     },
     "Supernatural": {
       "tag": "Supernatural",
@@ -223453,7 +223453,7 @@
       "primaries": 0,
       "htmlFile": "supernatural.html",
       "excerptCount": 3,
-      "listIndex": 765
+      "listIndex": 764
     },
     "Deathless": {
       "tag": "Deathless",
@@ -223476,7 +223476,7 @@
         "Nibbāna"
       ],
       "excerptCount": 9,
-      "listIndex": 767
+      "listIndex": 766
     },
     "Unestablished consciousness": {
       "tag": "Unestablished consciousness",
@@ -223502,7 +223502,7 @@
         "Nibbāna"
       ],
       "excerptCount": 10,
-      "listIndex": 768
+      "listIndex": 767
     },
     "Unconditioned": {
       "tag": "Unconditioned",
@@ -223530,7 +223530,7 @@
       "excerptCount": 39,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 769
+      "listIndex": 768
     },
     "History": {
       "tag": "History",
@@ -223562,7 +223562,7 @@
       "primaries": 0,
       "htmlFile": "history.html",
       "excerptCount": 8,
-      "listIndex": 770
+      "listIndex": 769
     },
     "Previous Buddhas": {
       "tag": "Previous Buddhas",
@@ -223582,7 +223582,7 @@
       "primaries": 0,
       "htmlFile": "previous-buddhas.html",
       "excerptCount": 8,
-      "listIndex": 771
+      "listIndex": 770
     },
     "Great disciples": {
       "tag": "Great disciples",
@@ -223603,7 +223603,7 @@
       "htmlFile": "great-disciples.html",
       "excerptCount": 91,
       "fTagCount": 2,
-      "listIndex": 773
+      "listIndex": 772
     },
     "History/Early Buddhism": {
       "tag": "History/Early Buddhism",
@@ -223624,7 +223624,7 @@
       "htmlFile": "historyearly-buddhism.html",
       "excerptCount": 32,
       "fTagCount": 2,
-      "listIndex": 774
+      "listIndex": 773
     },
     "History/Indian Buddhism": {
       "tag": "History/Indian Buddhism",
@@ -223644,7 +223644,7 @@
       "primaries": 0,
       "htmlFile": "historyindian-buddhism.html",
       "excerptCount": 9,
-      "listIndex": 775
+      "listIndex": 774
     },
     "History/Sri Lankan Buddhism": {
       "tag": "History/Sri Lankan Buddhism",
@@ -223665,7 +223665,7 @@
       "htmlFile": "historysri-lankan-buddhism.html",
       "excerptCount": 17,
       "fTagCount": 2,
-      "listIndex": 776
+      "listIndex": 775
     },
     "History/Thai Buddhism": {
       "tag": "History/Thai Buddhism",
@@ -223690,7 +223690,7 @@
       "excerptCount": 56,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 777
+      "listIndex": 776
     },
     "History/Other Theravāda traditions": {
       "tag": "History/Other Theravāda traditions",
@@ -223710,7 +223710,7 @@
       "primaries": 0,
       "htmlFile": "historyother-theravada-traditions.html",
       "excerptCount": 5,
-      "listIndex": 778
+      "listIndex": 777
     },
     "History/Mahāyāna Buddhism": {
       "tag": "History/Mahāyāna Buddhism",
@@ -223730,7 +223730,7 @@
       "primaries": 0,
       "htmlFile": "historymahayana-buddhism.html",
       "excerptCount": 5,
-      "listIndex": 779
+      "listIndex": 778
     },
     "History/America": {
       "tag": "History/America",
@@ -223750,7 +223750,7 @@
       "primaries": 0,
       "htmlFile": "historyamerica.html",
       "excerptCount": 3,
-      "listIndex": 780
+      "listIndex": 779
     },
     "History/Western Buddhism": {
       "tag": "History/Western Buddhism",
@@ -223772,7 +223772,7 @@
       "primaries": 0,
       "htmlFile": "historywestern-buddhism.html",
       "excerptCount": 7,
-      "listIndex": 781
+      "listIndex": 780
     },
     "History/Western Buddhist monasticism": {
       "tag": "History/Western Buddhist monasticism",
@@ -223792,7 +223792,7 @@
       "primaries": 0,
       "htmlFile": "historywestern-buddhist-monasticism.html",
       "excerptCount": 24,
-      "listIndex": 782
+      "listIndex": 781
     },
     "Geography/India": {
       "tag": "Geography/India",
@@ -223812,7 +223812,7 @@
       "primaries": 0,
       "htmlFile": "geographyindia.html",
       "excerptCount": 4,
-      "listIndex": 783
+      "listIndex": 782
     },
     "Geography/Thailand": {
       "tag": "Geography/Thailand",
@@ -223833,7 +223833,7 @@
       "htmlFile": "geographythailand.html",
       "excerptCount": 20,
       "fTagCount": 1,
-      "listIndex": 784
+      "listIndex": 783
     },
     "Cultural context": {
       "tag": "Cultural context",
@@ -223864,7 +223864,7 @@
       "primaries": 0,
       "htmlFile": "cultural-context.html",
       "excerptCount": 24,
-      "listIndex": 785
+      "listIndex": 784
     },
     "Culture/Natural environment": {
       "tag": "Culture/Natural environment",
@@ -223890,7 +223890,7 @@
       "excerptCount": 62,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 786
+      "listIndex": 785
     },
     "Culture/Asia": {
       "tag": "Culture/Asia",
@@ -223910,7 +223910,7 @@
       "primaries": 0,
       "htmlFile": "cultureasia.html",
       "excerptCount": 3,
-      "listIndex": 787
+      "listIndex": 786
     },
     "Culture/India": {
       "tag": "Culture/India",
@@ -223931,7 +223931,7 @@
       "htmlFile": "cultureindia.html",
       "excerptCount": 51,
       "fTagCount": 3,
-      "listIndex": 788
+      "listIndex": 787
     },
     "Culture/Sri Lanka": {
       "tag": "Culture/Sri Lanka",
@@ -223951,7 +223951,7 @@
       "primaries": 0,
       "htmlFile": "culturesri-lanka.html",
       "excerptCount": 10,
-      "listIndex": 789
+      "listIndex": 788
     },
     "Culture/Thailand": {
       "tag": "Culture/Thailand",
@@ -223976,7 +223976,7 @@
       "excerptCount": 223,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 790
+      "listIndex": 789
     },
     "Culture/Other Theravāda traditions": {
       "tag": "Culture/Other Theravāda traditions",
@@ -223996,7 +223996,7 @@
       "primaries": 0,
       "htmlFile": "cultureother-theravada-traditions.html",
       "excerptCount": 5,
-      "listIndex": 791
+      "listIndex": 790
     },
     "Culture/Native American": {
       "tag": "Culture/Native American",
@@ -224016,7 +224016,7 @@
       "primaries": 0,
       "htmlFile": "culturenative-american.html",
       "excerptCount": 1,
-      "listIndex": 792
+      "listIndex": 791
     },
     "Culture/West": {
       "tag": "Culture/West",
@@ -224041,7 +224041,7 @@
       "excerptCount": 219,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 793
+      "listIndex": 792
     },
     "Women in Buddhism": {
       "tag": "Women in Buddhism",
@@ -224064,7 +224064,7 @@
       "htmlFile": "women-in-buddhism.html",
       "excerptCount": 13,
       "fTagCount": 1,
-      "listIndex": 794
+      "listIndex": 793
     },
     "Women's monastic forms": {
       "tag": "Women's monastic forms",
@@ -224094,7 +224094,7 @@
       "excerptCount": 11,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 912
+      "listIndex": 911
     },
     "Bhikkhunī": {
       "tag": "Bhikkhunī",
@@ -224117,7 +224117,7 @@
         "Women's monastic forms"
       ],
       "excerptCount": 8,
-      "listIndex": 913
+      "listIndex": 912
     },
     "Sīladharā": {
       "tag": "Sīladharā",
@@ -224140,7 +224140,7 @@
         "Women's monastic forms"
       ],
       "excerptCount": 9,
-      "listIndex": 914
+      "listIndex": 913
     },
     "Mae Chee": {
       "tag": "Mae Chee",
@@ -224165,7 +224165,7 @@
       "excerptCount": 10,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 915
+      "listIndex": 914
     },
     "Language": {
       "tag": "Language",
@@ -224197,7 +224197,7 @@
       "excerptCount": 99,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 799
+      "listIndex": 798
     },
     "Pāli": {
       "tag": "Pāli",
@@ -224223,7 +224223,7 @@
       "excerptCount": 182,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 800
+      "listIndex": 799
     },
     "Sinhalese": {
       "tag": "Sinhalese",
@@ -224243,7 +224243,7 @@
       "primaries": 0,
       "htmlFile": "sinhalese.html",
       "excerptCount": 1,
-      "listIndex": 801
+      "listIndex": 800
     },
     "Thai": {
       "tag": "Thai",
@@ -224271,7 +224271,7 @@
       "excerptCount": 77,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 802
+      "listIndex": 801
     },
     "Question in Thai": {
       "tag": "Question in Thai",
@@ -224291,7 +224291,7 @@
       "primaries": 0,
       "htmlFile": "question-in-thai.html",
       "excerptCount": 3,
-      "listIndex": 803
+      "listIndex": 802
     },
     "Thai audio": {
       "tag": "Thai audio",
@@ -224311,7 +224311,7 @@
       "primaries": 0,
       "htmlFile": "thai-audio.html",
       "excerptCount": 6,
-      "listIndex": 804
+      "listIndex": 803
     },
     "Isan": {
       "tag": "Isan",
@@ -224331,7 +224331,7 @@
       "primaries": 0,
       "htmlFile": "isan.html",
       "excerptCount": 8,
-      "listIndex": 805
+      "listIndex": 804
     },
     "Translation": {
       "tag": "Translation",
@@ -224356,7 +224356,7 @@
       "excerptCount": 176,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 806
+      "listIndex": 805
     },
     "Etymology": {
       "tag": "Etymology",
@@ -224377,7 +224377,7 @@
       "htmlFile": "etymology.html",
       "excerptCount": 35,
       "fTagCount": 2,
-      "listIndex": 807
+      "listIndex": 806
     },
     "Buddhist identity": {
       "tag": "Buddhist identity",
@@ -224400,7 +224400,7 @@
       "sessionCount": 1,
       "excerptCount": 33,
       "fTagCount": 2,
-      "listIndex": 808
+      "listIndex": 807
     },
     "Popular culture": {
       "tag": "Popular culture",
@@ -224425,7 +224425,7 @@
       "primaries": 0,
       "htmlFile": "popular-culture.html",
       "excerptCount": 2,
-      "listIndex": 809
+      "listIndex": 808
     },
     "Winnie-the-Pooh": {
       "tag": "Winnie-the-Pooh",
@@ -224445,7 +224445,7 @@
       "primaries": 0,
       "htmlFile": "winnie-the-pooh.html",
       "excerptCount": 6,
-      "listIndex": 810
+      "listIndex": 809
     },
     "The Far Side": {
       "tag": "The Far Side",
@@ -224465,7 +224465,7 @@
       "primaries": 0,
       "htmlFile": "the-far-side.html",
       "excerptCount": 1,
-      "listIndex": 812
+      "listIndex": 811
     },
     "The New Yorker": {
       "tag": "The New Yorker",
@@ -224485,7 +224485,7 @@
       "primaries": 0,
       "htmlFile": "the-new-yorker.html",
       "excerptCount": 3,
-      "listIndex": 811
+      "listIndex": 810
     },
     "Calvin and Hobbes": {
       "tag": "Calvin and Hobbes",
@@ -224505,7 +224505,7 @@
       "primaries": 0,
       "htmlFile": "calvin-and-hobbes.html",
       "excerptCount": 1,
-      "listIndex": 813
+      "listIndex": 812
     },
     "Spiritual traditions": {
       "tag": "Spiritual traditions",
@@ -224539,7 +224539,7 @@
       "htmlFile": "spiritual-traditions.html",
       "excerptCount": 30,
       "fTagCount": 3,
-      "listIndex": 814
+      "listIndex": 813
     },
     "Theravāda": {
       "tag": "Theravāda",
@@ -224560,7 +224560,7 @@
       "htmlFile": "theravada.html",
       "excerptCount": 50,
       "fTagCount": 2,
-      "listIndex": 815
+      "listIndex": 814
     },
     "Mahāyāna": {
       "tag": "Mahāyāna",
@@ -224585,7 +224585,7 @@
       "htmlFile": "mahayana.html",
       "excerptCount": 24,
       "fTagCount": 1,
-      "listIndex": 816
+      "listIndex": 815
     },
     "Zen": {
       "tag": "Zen",
@@ -224606,7 +224606,7 @@
       "htmlFile": "zen.html",
       "excerptCount": 28,
       "fTagCount": 1,
-      "listIndex": 817
+      "listIndex": 816
     },
     "Pure Land": {
       "tag": "Pure Land",
@@ -224626,7 +224626,7 @@
       "primaries": 0,
       "htmlFile": "pure-land.html",
       "excerptCount": 3,
-      "listIndex": 818
+      "listIndex": 817
     },
     "Nichiren Buddhism": {
       "tag": "Nichiren Buddhism",
@@ -224646,7 +224646,7 @@
       "primaries": 0,
       "htmlFile": "nichiren-buddhism.html",
       "excerptCount": 1,
-      "listIndex": 819
+      "listIndex": 818
     },
     "Vajrayāna": {
       "tag": "Vajrayāna",
@@ -224667,7 +224667,7 @@
       "htmlFile": "vajrayana.html",
       "excerptCount": 29,
       "fTagCount": 2,
-      "listIndex": 820
+      "listIndex": 819
     },
     "Secular Buddhism": {
       "tag": "Secular Buddhism",
@@ -224689,7 +224689,7 @@
       "primaries": 0,
       "htmlFile": "secular-buddhism.html",
       "excerptCount": 7,
-      "listIndex": 821
+      "listIndex": 820
     },
     "Hinduism": {
       "tag": "Hinduism",
@@ -224711,7 +224711,7 @@
       "primaries": 0,
       "htmlFile": "hinduism.html",
       "excerptCount": 17,
-      "listIndex": 822
+      "listIndex": 821
     },
     "Advaita Vedanta": {
       "tag": "Advaita Vedanta",
@@ -224731,7 +224731,7 @@
       "primaries": 0,
       "htmlFile": "advaita-vedanta.html",
       "excerptCount": 5,
-      "listIndex": 823
+      "listIndex": 822
     },
     "Jainism": {
       "tag": "Jainism",
@@ -224751,7 +224751,7 @@
       "primaries": 0,
       "htmlFile": "jainism.html",
       "excerptCount": 2,
-      "listIndex": 824
+      "listIndex": 823
     },
     "Taoism": {
       "tag": "Taoism",
@@ -224771,7 +224771,7 @@
       "primaries": 0,
       "htmlFile": "taoism.html",
       "excerptCount": 1,
-      "listIndex": 825
+      "listIndex": 824
     },
     "Judaism": {
       "tag": "Judaism",
@@ -224791,7 +224791,7 @@
       "primaries": 0,
       "htmlFile": "judaism.html",
       "excerptCount": 2,
-      "listIndex": 826
+      "listIndex": 825
     },
     "Christianity": {
       "tag": "Christianity",
@@ -224812,7 +224812,7 @@
       "htmlFile": "christianity.html",
       "excerptCount": 54,
       "fTagCount": 2,
-      "listIndex": 827
+      "listIndex": 826
     },
     "Islam": {
       "tag": "Islam",
@@ -224832,7 +224832,7 @@
       "primaries": 0,
       "htmlFile": "islam.html",
       "excerptCount": 3,
-      "listIndex": 828
+      "listIndex": 827
     },
     "Philosophy": {
       "tag": "Philosophy",
@@ -224853,7 +224853,7 @@
       "htmlFile": "philosophy.html",
       "excerptCount": 11,
       "fTagCount": 1,
-      "listIndex": 829
+      "listIndex": 828
     },
     "Atheism/agnosticism": {
       "tag": "Atheism/agnosticism",
@@ -224873,7 +224873,7 @@
       "primaries": 0,
       "htmlFile": "atheismagnosticism.html",
       "excerptCount": 3,
-      "listIndex": 830
+      "listIndex": 829
     },
     "Western psychology": {
       "tag": "Western psychology",
@@ -224894,7 +224894,7 @@
       "htmlFile": "western-psychology.html",
       "excerptCount": 29,
       "fTagCount": 3,
-      "listIndex": 831
+      "listIndex": 830
     },
     "Cults": {
       "tag": "Cults",
@@ -224914,7 +224914,7 @@
       "primaries": 0,
       "htmlFile": "cults.html",
       "excerptCount": 2,
-      "listIndex": 832
+      "listIndex": 831
     },
     "Renunciant practice": {
       "tag": "Renunciant practice",
@@ -224942,7 +224942,7 @@
       "primaries": 0,
       "htmlFile": "renunciant-practice.html",
       "excerptCount": 2,
-      "listIndex": 833
+      "listIndex": 832
     },
     "Celibacy": {
       "tag": "Celibacy",
@@ -224962,7 +224962,7 @@
       "primaries": 0,
       "htmlFile": "celibacy.html",
       "excerptCount": 3,
-      "listIndex": 848
+      "listIndex": 847
     },
     "Simplicity": {
       "tag": "Simplicity",
@@ -224987,7 +224987,7 @@
       "excerptCount": 58,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 849
+      "listIndex": 848
     },
     "Requisites": {
       "tag": "Requisites",
@@ -225017,7 +225017,7 @@
       "excerptCount": 24,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 851
+      "listIndex": 850
     },
     "Robes": {
       "tag": "Robes",
@@ -225042,7 +225042,7 @@
       "excerptCount": 24,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 852
+      "listIndex": 851
     },
     "Almsfood": {
       "tag": "Almsfood",
@@ -225070,7 +225070,7 @@
       "excerptCount": 37,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 853
+      "listIndex": 852
     },
     "Almsbowl": {
       "tag": "Almsbowl",
@@ -225093,7 +225093,7 @@
         "Requisites"
       ],
       "excerptCount": 13,
-      "listIndex": 854
+      "listIndex": 853
     },
     "Almsround": {
       "tag": "Almsround",
@@ -225118,7 +225118,7 @@
       "excerptCount": 51,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 855
+      "listIndex": 854
     },
     "Lodging": {
       "tag": "Lodging",
@@ -225147,7 +225147,7 @@
       "excerptCount": 63,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 856
+      "listIndex": 855
     },
     "Building projects": {
       "tag": "Building projects",
@@ -225172,7 +225172,7 @@
       "excerptCount": 22,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 857
+      "listIndex": 856
     },
     "Medicinal requisites": {
       "tag": "Medicinal requisites",
@@ -225197,7 +225197,7 @@
       "excerptCount": 24,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 858
+      "listIndex": 857
     },
     "Incontrovertible practices": {
       "tag": "Incontrovertible practices",
@@ -225221,7 +225221,7 @@
       "primaries": 0,
       "htmlFile": "incontrovertible-practices.html",
       "excerptCount": 4,
-      "listIndex": 859
+      "listIndex": 858
     },
     "Sense restraint": {
       "tag": "Sense restraint",
@@ -225244,7 +225244,7 @@
       "htmlFile": "sense-restraint.html",
       "excerptCount": 42,
       "fTagCount": 3,
-      "listIndex": 860
+      "listIndex": 859
     },
     "Moderation in eating": {
       "tag": "Moderation in eating",
@@ -225266,7 +225266,7 @@
       "primaries": 0,
       "htmlFile": "moderation-in-eating.html",
       "excerptCount": 7,
-      "listIndex": 861
+      "listIndex": 860
     },
     "Devotion to wakefulness": {
       "tag": "Devotion to wakefulness",
@@ -225293,7 +225293,7 @@
       "excerptCount": 40,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 862
+      "listIndex": 861
     },
     "Monastic life": {
       "tag": "Monastic life",
@@ -225335,7 +225335,7 @@
       "excerptCount": 281,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 863
+      "listIndex": 862
     },
     "Monastic life/Motivation": {
       "tag": "Monastic life/Motivation",
@@ -225360,7 +225360,7 @@
       "excerptCount": 43,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 864
+      "listIndex": 863
     },
     "Ordination": {
       "tag": "Ordination",
@@ -225387,7 +225387,7 @@
       "excerptCount": 49,
       "fTagCount": 3,
       "subtopicFTagCount": 1,
-      "listIndex": 865
+      "listIndex": 864
     },
     "Temporary ordination": {
       "tag": "Temporary ordination",
@@ -225409,7 +225409,7 @@
       "htmlFile": "temporary-ordination.html",
       "excerptCount": 23,
       "fTagCount": 1,
-      "listIndex": 908
+      "listIndex": 907
     },
     "Pāṭimokkha": {
       "tag": "Pāṭimokkha",
@@ -225433,7 +225433,7 @@
       ],
       "excerptCount": 16,
       "fTagCount": 2,
-      "listIndex": 869
+      "listIndex": 868
     },
     "Confession": {
       "tag": "Confession",
@@ -225456,7 +225456,7 @@
         "Vinaya"
       ],
       "excerptCount": 4,
-      "listIndex": 870
+      "listIndex": 869
     },
     "Disciplinary transactions": {
       "tag": "Disciplinary transactions",
@@ -225476,7 +225476,7 @@
       "primaries": 0,
       "htmlFile": "disciplinary-transactions.html",
       "excerptCount": 2,
-      "listIndex": 871
+      "listIndex": 870
     },
     "Dependence": {
       "tag": "Dependence",
@@ -225499,7 +225499,7 @@
         "Monastic life"
       ],
       "excerptCount": 3,
-      "listIndex": 872
+      "listIndex": 871
     },
     "Sequence of training": {
       "tag": "Sequence of training",
@@ -225524,7 +225524,7 @@
       "excerptCount": 43,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 873
+      "listIndex": 872
     },
     "Protocols": {
       "tag": "Protocols",
@@ -225551,7 +225551,7 @@
       "excerptCount": 26,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 874
+      "listIndex": 873
     },
     "Not handling money": {
       "tag": "Not handling money",
@@ -225575,7 +225575,7 @@
       ],
       "excerptCount": 16,
       "fTagCount": 1,
-      "listIndex": 875
+      "listIndex": 874
     },
     "Rains retreat": {
       "tag": "Rains retreat",
@@ -225600,7 +225600,7 @@
       "excerptCount": 33,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 876
+      "listIndex": 875
     },
     "Sīmā": {
       "tag": "Sīmā",
@@ -225622,7 +225622,7 @@
       "primaries": 0,
       "htmlFile": "sima.html",
       "excerptCount": 1,
-      "listIndex": 877
+      "listIndex": 876
     },
     "Mutual lay/Saṅgha support": {
       "tag": "Mutual lay/Saṅgha support",
@@ -225647,7 +225647,7 @@
       "excerptCount": 64,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 878
+      "listIndex": 877
     },
     "Fourfold Assembly": {
       "tag": "Fourfold Assembly",
@@ -225672,7 +225672,7 @@
         "Fourfold Assembly"
       ],
       "excerptCount": 4,
-      "listIndex": 880
+      "listIndex": 879
     },
     "Communal harmony": {
       "tag": "Communal harmony",
@@ -225700,7 +225700,7 @@
       "excerptCount": 57,
       "fTagCount": 4,
       "subtopicFTagCount": 2,
-      "listIndex": 881
+      "listIndex": 880
     },
     "Principles of Cordiality": {
       "tag": "Principles of Cordiality",
@@ -225728,7 +225728,7 @@
         "Fourfold Assembly"
       ],
       "excerptCount": 10,
-      "listIndex": 882
+      "listIndex": 881
     },
     "Principles of non-decline": {
       "tag": "Principles of non-decline",
@@ -225749,7 +225749,7 @@
       "primaries": 1,
       "htmlFile": "principles-of-non-decline.html",
       "excerptCount": 1,
-      "listIndex": 887
+      "listIndex": 886
     },
     "Monastery organizational structure": {
       "tag": "Monastery organizational structure",
@@ -225772,7 +225772,7 @@
         "Fourfold Assembly"
       ],
       "excerptCount": 4,
-      "listIndex": 888
+      "listIndex": 887
     },
     "Saṅgha decision making": {
       "tag": "Saṅgha decision making",
@@ -225796,7 +225796,7 @@
       ],
       "excerptCount": 28,
       "fTagCount": 1,
-      "listIndex": 889
+      "listIndex": 888
     },
     "Abbot": {
       "tag": "Abbot",
@@ -225820,7 +225820,7 @@
       ],
       "excerptCount": 50,
       "fTagCount": 3,
-      "listIndex": 890
+      "listIndex": 889
     },
     "Perception of a samaṇa": {
       "tag": "Perception of a samaṇa",
@@ -225845,7 +225845,7 @@
       "excerptCount": 20,
       "fTagCount": 2,
       "subtopicFTagCount": 2,
-      "listIndex": 891
+      "listIndex": 890
     },
     "Respect": {
       "tag": "Respect",
@@ -225871,7 +225871,7 @@
       "htmlFile": "respect.html",
       "excerptCount": 46,
       "fTagCount": 2,
-      "listIndex": 892
+      "listIndex": 891
     },
     "Monastic titles": {
       "tag": "Monastic titles",
@@ -225894,7 +225894,7 @@
       "htmlFile": "monastic-titles.html",
       "excerptCount": 9,
       "fTagCount": 1,
-      "listIndex": 893
+      "listIndex": 892
     },
     "Chao Khun": {
       "tag": "Chao Khun",
@@ -225914,7 +225914,7 @@
       "primaries": 0,
       "htmlFile": "chao-khun.html",
       "excerptCount": 9,
-      "listIndex": 894
+      "listIndex": 893
     },
     "Respect for elders": {
       "tag": "Respect for elders",
@@ -225935,7 +225935,7 @@
       "htmlFile": "respect-for-elders.html",
       "excerptCount": 26,
       "fTagCount": 1,
-      "listIndex": 895
+      "listIndex": 894
     },
     "Upatakh": {
       "tag": "Upatakh",
@@ -225958,7 +225958,7 @@
       "htmlFile": "upatakh.html",
       "excerptCount": 25,
       "fTagCount": 2,
-      "listIndex": 896
+      "listIndex": 895
     },
     "Hospitality": {
       "tag": "Hospitality",
@@ -225978,7 +225978,7 @@
       "primaries": 0,
       "htmlFile": "hospitality.html",
       "excerptCount": 2,
-      "listIndex": 897
+      "listIndex": 896
     },
     "Monastic routine": {
       "tag": "Monastic routine",
@@ -226003,7 +226003,7 @@
       "excerptCount": 19,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 898
+      "listIndex": 897
     },
     "Ascetic practices": {
       "tag": "Ascetic practices",
@@ -226033,7 +226033,7 @@
       "excerptCount": 37,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 899
+      "listIndex": 898
     },
     "Tudong": {
       "tag": "Tudong",
@@ -226062,7 +226062,7 @@
       "excerptCount": 97,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 900
+      "listIndex": 899
     },
     "Fasting": {
       "tag": "Fasting",
@@ -226085,7 +226085,7 @@
         "Ascetic practices"
       ],
       "excerptCount": 4,
-      "listIndex": 901
+      "listIndex": 900
     },
     "Sitter's practice": {
       "tag": "Sitter's practice",
@@ -226110,7 +226110,7 @@
         "Ascetic practices"
       ],
       "excerptCount": 6,
-      "listIndex": 902
+      "listIndex": 901
     },
     "Monastic crafts": {
       "tag": "Monastic crafts",
@@ -226133,7 +226133,7 @@
         "Requisites"
       ],
       "excerptCount": 5,
-      "listIndex": 903
+      "listIndex": 902
     },
     "Types of monks": {
       "tag": "Types of monks",
@@ -226161,7 +226161,7 @@
       "primaries": 0,
       "htmlFile": "types-of-monks.html",
       "excerptCount": 6,
-      "listIndex": 904
+      "listIndex": 903
     },
     "Forest versus city monks": {
       "tag": "Forest versus city monks",
@@ -226181,7 +226181,7 @@
       "primaries": 0,
       "htmlFile": "forest-versus-city-monks.html",
       "excerptCount": 16,
-      "listIndex": 905
+      "listIndex": 904
     },
     "Study monks": {
       "tag": "Study monks",
@@ -226202,7 +226202,7 @@
       "htmlFile": "study-monks.html",
       "excerptCount": 13,
       "fTagCount": 1,
-      "listIndex": 906
+      "listIndex": 905
     },
     "Older monks": {
       "tag": "Older monks",
@@ -226222,7 +226222,7 @@
       "primaries": 0,
       "htmlFile": "older-monks.html",
       "excerptCount": 8,
-      "listIndex": 907
+      "listIndex": 906
     },
     "Thai sects": {
       "tag": "Thai sects",
@@ -226243,7 +226243,7 @@
       "htmlFile": "thai-sects.html",
       "excerptCount": 24,
       "fTagCount": 1,
-      "listIndex": 909
+      "listIndex": 908
     },
     "Novices": {
       "tag": "Novices",
@@ -226263,7 +226263,7 @@
       "primaries": 0,
       "htmlFile": "novices.html",
       "excerptCount": 19,
-      "listIndex": 910
+      "listIndex": 909
     },
     "Postulants": {
       "tag": "Postulants",
@@ -226285,7 +226285,7 @@
       "primaries": 0,
       "htmlFile": "postulants.html",
       "excerptCount": 16,
-      "listIndex": 911
+      "listIndex": 910
     },
     "Disrobing": {
       "tag": "Disrobing",
@@ -226306,7 +226306,7 @@
       "htmlFile": "disrobing.html",
       "excerptCount": 23,
       "fTagCount": 2,
-      "listIndex": 916
+      "listIndex": 915
     },
     "Everyday life": {
       "tag": "Everyday life",
@@ -226336,7 +226336,7 @@
       "excerptCount": 61,
       "fTagCount": 4,
       "subtopicFTagCount": 3,
-      "listIndex": 917
+      "listIndex": 916
     },
     "Lay life": {
       "tag": "Lay life",
@@ -226362,7 +226362,7 @@
       "excerptCount": 101,
       "fTagCount": 5,
       "subtopicFTagCount": 2,
-      "listIndex": 929
+      "listIndex": 928
     },
     "Conventions": {
       "tag": "Conventions",
@@ -226385,7 +226385,7 @@
       "htmlFile": "conventions.html",
       "excerptCount": 52,
       "fTagCount": 2,
-      "listIndex": 930
+      "listIndex": 929
     },
     "Worldly Conditions": {
       "tag": "Worldly Conditions",
@@ -226414,7 +226414,7 @@
       "htmlFile": "worldly-conditions.html",
       "excerptCount": 15,
       "fTagCount": 1,
-      "listIndex": 931
+      "listIndex": 930
     },
     "Gain and loss": {
       "tag": "Gain and loss",
@@ -226434,7 +226434,7 @@
       "primaries": 0,
       "htmlFile": "gain-and-loss.html",
       "excerptCount": 7,
-      "listIndex": 932
+      "listIndex": 931
     },
     "Fame and disrepute": {
       "tag": "Fame and disrepute",
@@ -226454,7 +226454,7 @@
       "primaries": 0,
       "htmlFile": "fame-and-disrepute.html",
       "excerptCount": 4,
-      "listIndex": 933
+      "listIndex": 932
     },
     "Personal": {
       "tag": "Personal",
@@ -226465,7 +226465,7 @@
       "alternateTranslations": [],
       "glosses": [],
       "related": [],
-      "flags": ".",
+      "flags": ".h",
       "subtags": [
         "Health",
         "Family",
@@ -226487,7 +226487,7 @@
       "copies": 1,
       "primaries": 0,
       "htmlFile": "personal.html",
-      "listIndex": 937
+      "listIndex": 936
     },
     "Health": {
       "tag": "Health",
@@ -226520,7 +226520,7 @@
       "excerptCount": 29,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 938
+      "listIndex": 937
     },
     "Healing": {
       "tag": "Healing",
@@ -226545,7 +226545,7 @@
       "excerptCount": 15,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 939
+      "listIndex": 938
     },
     "Exercise": {
       "tag": "Exercise",
@@ -226568,7 +226568,7 @@
         "Health"
       ],
       "excerptCount": 7,
-      "listIndex": 940
+      "listIndex": 939
     },
     "Chi Gong": {
       "tag": "Chi Gong",
@@ -226588,7 +226588,7 @@
       "primaries": 0,
       "htmlFile": "chi-gong.html",
       "excerptCount": 4,
-      "listIndex": 941
+      "listIndex": 940
     },
     "Smoking": {
       "tag": "Smoking",
@@ -226611,7 +226611,7 @@
         "Health"
       ],
       "excerptCount": 2,
-      "listIndex": 942
+      "listIndex": 941
     },
     "Mental illness": {
       "tag": "Mental illness",
@@ -226636,7 +226636,7 @@
       "excerptCount": 7,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 943
+      "listIndex": 942
     },
     "Family": {
       "tag": "Family",
@@ -226664,7 +226664,7 @@
       "excerptCount": 101,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 944
+      "listIndex": 943
     },
     "Parents": {
       "tag": "Parents",
@@ -226690,7 +226690,7 @@
       "excerptCount": 53,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 945
+      "listIndex": 944
     },
     "Children": {
       "tag": "Children",
@@ -226715,7 +226715,7 @@
       "excerptCount": 25,
       "fTagCount": 4,
       "subtopicFTagCount": 2,
-      "listIndex": 946
+      "listIndex": 945
     },
     "Gender": {
       "tag": "Gender",
@@ -226735,7 +226735,7 @@
       "primaries": 0,
       "htmlFile": "gender.html",
       "excerptCount": 1,
-      "listIndex": 947
+      "listIndex": 946
     },
     "Relationships": {
       "tag": "Relationships",
@@ -226760,7 +226760,7 @@
       "excerptCount": 43,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 948
+      "listIndex": 947
     },
     "Purpose/meaning": {
       "tag": "Purpose/meaning",
@@ -226783,7 +226783,7 @@
       "htmlFile": "purposemeaning.html",
       "excerptCount": 30,
       "fTagCount": 2,
-      "listIndex": 949
+      "listIndex": 948
     },
     "Cleanliness": {
       "tag": "Cleanliness",
@@ -226804,7 +226804,7 @@
       "htmlFile": "cleanliness.html",
       "excerptCount": 28,
       "fTagCount": 2,
-      "listIndex": 950
+      "listIndex": 949
     },
     "Work": {
       "tag": "Work",
@@ -226833,7 +226833,7 @@
       "excerptCount": 60,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 951
+      "listIndex": 950
     },
     "Agriculture": {
       "tag": "Agriculture",
@@ -226853,7 +226853,7 @@
       "primaries": 0,
       "htmlFile": "agriculture.html",
       "excerptCount": 9,
-      "listIndex": 952
+      "listIndex": 951
     },
     "Time management": {
       "tag": "Time management",
@@ -226873,7 +226873,7 @@
       "primaries": 0,
       "htmlFile": "time-management.html",
       "excerptCount": 14,
-      "listIndex": 953
+      "listIndex": 952
     },
     "Artistic expression": {
       "tag": "Artistic expression",
@@ -226894,7 +226894,7 @@
       "htmlFile": "artistic-expression.html",
       "excerptCount": 26,
       "fTagCount": 3,
-      "listIndex": 954
+      "listIndex": 953
     },
     "Recreation/leisure/sport": {
       "tag": "Recreation/leisure/sport",
@@ -226917,7 +226917,7 @@
       "primaries": 0,
       "htmlFile": "recreationleisuresport.html",
       "excerptCount": 14,
-      "listIndex": 955
+      "listIndex": 954
     },
     "Travel": {
       "tag": "Travel",
@@ -226938,7 +226938,7 @@
       "htmlFile": "travel.html",
       "excerptCount": 20,
       "fTagCount": 1,
-      "listIndex": 956
+      "listIndex": 955
     },
     "Pace of life": {
       "tag": "Pace of life",
@@ -226961,7 +226961,7 @@
       "htmlFile": "pace-of-life.html",
       "excerptCount": 17,
       "fTagCount": 1,
-      "listIndex": 957
+      "listIndex": 956
     },
     "Retirement": {
       "tag": "Retirement",
@@ -226984,7 +226984,7 @@
         "Work"
       ],
       "excerptCount": 6,
-      "listIndex": 958
+      "listIndex": 957
     },
     "Community": {
       "tag": "Community",
@@ -227026,7 +227026,7 @@
       "excerptCount": 97,
       "fTagCount": 3,
       "subtopicFTagCount": 2,
-      "listIndex": 959
+      "listIndex": 958
     },
     "Environment": {
       "tag": "Environment",
@@ -227054,7 +227054,7 @@
       "excerptCount": 39,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 960
+      "listIndex": 959
     },
     "Weather": {
       "tag": "Weather",
@@ -227074,7 +227074,7 @@
       "primaries": 0,
       "htmlFile": "weather.html",
       "excerptCount": 10,
-      "listIndex": 961
+      "listIndex": 960
     },
     "Leadership": {
       "tag": "Leadership",
@@ -227098,7 +227098,7 @@
       ],
       "excerptCount": 28,
       "fTagCount": 2,
-      "listIndex": 965
+      "listIndex": 964
     },
     "Conflict": {
       "tag": "Conflict",
@@ -227123,7 +227123,7 @@
       "excerptCount": 47,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 966
+      "listIndex": 965
     },
     "Meditation groups": {
       "tag": "Meditation groups",
@@ -227143,7 +227143,7 @@
       "primaries": 0,
       "htmlFile": "meditation-groups.html",
       "excerptCount": 5,
-      "listIndex": 967
+      "listIndex": 966
     },
     "Sharing circles": {
       "tag": "Sharing circles",
@@ -227163,7 +227163,7 @@
       "primaries": 0,
       "htmlFile": "sharing-circles.html",
       "excerptCount": 3,
-      "listIndex": 968
+      "listIndex": 967
     },
     "Politics and society": {
       "tag": "Politics and society",
@@ -227199,7 +227199,7 @@
       "excerptCount": 75,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 969
+      "listIndex": 968
     },
     "Royalty": {
       "tag": "Royalty",
@@ -227219,7 +227219,7 @@
       "primaries": 0,
       "htmlFile": "royalty.html",
       "excerptCount": 11,
-      "listIndex": 970
+      "listIndex": 969
     },
     "Service": {
       "tag": "Service",
@@ -227242,7 +227242,7 @@
         "Politics and society"
       ],
       "excerptCount": 6,
-      "listIndex": 971
+      "listIndex": 970
     },
     "Activism": {
       "tag": "Activism",
@@ -227267,7 +227267,7 @@
       "excerptCount": 9,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 972
+      "listIndex": 971
     },
     "Non-profit organizations": {
       "tag": "Non-profit organizations",
@@ -227290,7 +227290,7 @@
         "Politics and society"
       ],
       "excerptCount": 5,
-      "listIndex": 973
+      "listIndex": 972
     },
     "Corruption": {
       "tag": "Corruption",
@@ -227313,7 +227313,7 @@
         "Politics and society"
       ],
       "excerptCount": 4,
-      "listIndex": 974
+      "listIndex": 973
     },
     "Crime": {
       "tag": "Crime",
@@ -227338,7 +227338,7 @@
         "Politics and society"
       ],
       "excerptCount": 11,
-      "listIndex": 975
+      "listIndex": 974
     },
     "Prisons": {
       "tag": "Prisons",
@@ -227358,7 +227358,7 @@
       "primaries": 0,
       "htmlFile": "prisons.html",
       "excerptCount": 5,
-      "listIndex": 976
+      "listIndex": 975
     },
     "Discrimination": {
       "tag": "Discrimination",
@@ -227384,7 +227384,7 @@
         "Politics and society"
       ],
       "excerptCount": 4,
-      "listIndex": 977
+      "listIndex": 976
     },
     "Military": {
       "tag": "Military",
@@ -227408,7 +227408,7 @@
       ],
       "excerptCount": 19,
       "fTagCount": 1,
-      "listIndex": 978
+      "listIndex": 977
     },
     "Education": {
       "tag": "Education",
@@ -227435,7 +227435,7 @@
       "excerptCount": 11,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 979
+      "listIndex": 978
     },
     "Commerce/economics": {
       "tag": "Commerce/economics",
@@ -227464,7 +227464,7 @@
       "excerptCount": 50,
       "fTagCount": 3,
       "subtopicFTagCount": 3,
-      "listIndex": 980
+      "listIndex": 979
     },
     "Poverty": {
       "tag": "Poverty",
@@ -227489,7 +227489,7 @@
       "excerptCount": 16,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 981
+      "listIndex": 980
     },
     "Health care": {
       "tag": "Health care",
@@ -227516,7 +227516,7 @@
       "excerptCount": 65,
       "fTagCount": 4,
       "subtopicFTagCount": 4,
-      "listIndex": 982
+      "listIndex": 981
     },
     "Pandemic": {
       "tag": "Pandemic",
@@ -227539,7 +227539,7 @@
         "Health"
       ],
       "excerptCount": 15,
-      "listIndex": 983
+      "listIndex": 982
     },
     "Disasters": {
       "tag": "Disasters",
@@ -227559,7 +227559,7 @@
       "primaries": 0,
       "htmlFile": "disasters.html",
       "excerptCount": 7,
-      "listIndex": 984
+      "listIndex": 983
     },
     "Science": {
       "tag": "Science",
@@ -227583,7 +227583,7 @@
       ],
       "excerptCount": 17,
       "fTagCount": 1,
-      "listIndex": 985
+      "listIndex": 984
     },
     "Technology": {
       "tag": "Technology",
@@ -227612,7 +227612,7 @@
       "excerptCount": 17,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 986
+      "listIndex": 985
     },
     "Industry": {
       "tag": "Industry",
@@ -227635,7 +227635,7 @@
         "Technology"
       ],
       "excerptCount": 3,
-      "listIndex": 987
+      "listIndex": 986
     },
     "Online community": {
       "tag": "Online community",
@@ -227660,7 +227660,7 @@
       "excerptCount": 10,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 988
+      "listIndex": 987
     },
     "Artificial intelligence": {
       "tag": "Artificial intelligence",
@@ -227683,7 +227683,7 @@
         "Technology"
       ],
       "excerptCount": 1,
-      "listIndex": 989
+      "listIndex": 988
     },
     "Media": {
       "tag": "Media",
@@ -227713,7 +227713,7 @@
       "excerptCount": 19,
       "fTagCount": 2,
       "subtopicFTagCount": 1,
-      "listIndex": 990
+      "listIndex": 989
     },
     "News": {
       "tag": "News",
@@ -227738,7 +227738,7 @@
       "excerptCount": 8,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 991
+      "listIndex": 990
     },
     "Advertizing": {
       "tag": "Advertizing",
@@ -227761,7 +227761,7 @@
         "Technology"
       ],
       "excerptCount": 4,
-      "listIndex": 992
+      "listIndex": 991
     },
     "Internet": {
       "tag": "Internet",
@@ -227784,7 +227784,7 @@
         "Technology"
       ],
       "excerptCount": 7,
-      "listIndex": 993
+      "listIndex": 992
     },
     "Social media": {
       "tag": "Social media",
@@ -227809,7 +227809,7 @@
       "excerptCount": 6,
       "fTagCount": 1,
       "subtopicFTagCount": 1,
-      "listIndex": 994
+      "listIndex": 993
     }
   },
   "series": {
@@ -232010,8 +232010,8 @@
       "subsumed": false,
       "text": "Unskillful qualities (89) [akusalā dhammā]",
       "tag": "Unskillful qualities",
-      "subtagCount": 42,
-      "subtagExcerptCount": 1606
+      "subtagCount": 41,
+      "subtagExcerptCount": 1601
     },
     {
       "level": 2,
@@ -232488,8 +232488,8 @@
       "subsumed": false,
       "text": "Clinging (188) [upādāna]",
       "tag": "Clinging",
-      "subtagCount": 4,
-      "subtagExcerptCount": 396
+      "subtagCount": 3,
+      "subtagExcerptCount": 389
     },
     {
       "level": 3,
@@ -232525,27 +232525,16 @@
       "tag": "Attachment to precepts and practices"
     },
     {
-      "level": 3,
-      "indexNumber": "",
-      "flags": "",
-      "name": "Doctrine-of-self clinging",
-      "pali": "attavādupādāna",
-      "excerptCount": 15,
-      "subsumed": false,
-      "text": "Doctrine-of-self clinging (15) [attavādupādāna]",
-      "tag": "Doctrine-of-self clinging"
-    },
-    {
       "level": 2,
       "indexNumber": "",
       "flags": ".",
-      "name": "Conceit-related",
+      "name": "Conceit-related defilements",
       "pali": "",
       "excerptCount": 0,
       "subsumed": false,
-      "text": "Conceit-related",
+      "text": "Conceit-related defilements",
       "tag": "",
-      "virtualTag": "Conceit-related",
+      "virtualTag": "Conceit-related defilements",
       "subtagCount": 8,
       "subtagExcerptCount": 476
     },
@@ -235530,7 +235519,7 @@
       "subsumed": false,
       "text": "Teachers (30)",
       "tag": "Teachers",
-      "subtagCount": 182,
+      "subtagCount": 181,
       "subtagExcerptCount": 1987
     },
     {
@@ -235543,7 +235532,7 @@
       "subsumed": false,
       "text": "Monastic teachers (4)",
       "tag": "Monastic teachers",
-      "subtagCount": 152,
+      "subtagCount": 151,
       "subtagExcerptCount": 1934
     },
     {
@@ -236731,7 +236720,7 @@
     {
       "level": 3,
       "indexNumber": "",
-      "flags": "PS",
+      "flags": "PSh",
       "name": "Other Thai monastics",
       "pali": "",
       "excerptCount": 1,
@@ -236868,14 +236857,15 @@
     {
       "level": 3,
       "indexNumber": "",
-      "flags": "PS",
+      "flags": "PS.h",
       "name": "Other Theravāda monastics",
       "pali": "",
       "excerptCount": 0,
       "subsumed": false,
       "text": "Other Theravāda monastics",
-      "tag": "Other Theravāda monastics",
-      "subtagCount": 14,
+      "tag": "",
+      "virtualTag": "Other Theravāda monastics",
+      "subtagCount": 13,
       "subtagExcerptCount": 65
     },
     {
@@ -238073,7 +238063,7 @@
     {
       "level": 2,
       "indexNumber": "",
-      "flags": ".PS",
+      "flags": ".PSh",
       "name": "Other Thai monasteries",
       "pali": "",
       "excerptCount": 0,
@@ -240593,7 +240583,7 @@
     {
       "level": 2,
       "indexNumber": "",
-      "flags": ".",
+      "flags": ".h",
       "name": "Personal",
       "pali": "",
       "excerptCount": 0,
@@ -250472,6 +250462,7 @@
     }
   },
   "tagRemoved": [
+    "Conceit-related",
     "Ajahn Dee",
     "Ajahn Samwong"
   ],

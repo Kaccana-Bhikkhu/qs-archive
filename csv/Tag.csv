@@ -1,5 +1,5 @@
 Modified:,2026,,,,,,,,,,,,,,
-Count,283,969,59,461,192,46,82,,53,103,19,1008,421,938,938
+Count,283,969,59,461,193,46,82,,53,103,19,1008,421,937,937
 Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translations,Glosses,Subsumed under,Related,Related 2,Indented tags,Pali term,Tag menu,Pali tag menu
 1,,Skillful qualities,,kusalā dhammā,,,Wholesome qualities,,,,,Skillful qualities,kusalā dhammā,Skillful qualities,Skillful qualities [kusalā dhammā]
 2,,Middle Path,,majjhimā paṭipadā,,,Middle Way,,,,,   Middle Path,majjhimā paṭipadā,Middle Path,Middle Path [majjhimā paṭipadā]
@@ -239,8 +239,8 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,h,Sensuality-clinging,,kāmupādāna,,,,,Sensual desire,,,      Sensuality-clinging,kāmupādāna,,
 3,h,View-clinging,,diṭṭhupādāna,,,,,Views,,,      View-clinging,diṭṭhupādāna,,
 3,h,Precepts-and-practices clinging,,sīlabbatupādāna,,,,,Attachment to precepts and practices,,,      Precepts-and-practices clinging,sīlabbatupādāna,,
-3,,Doctrine-of-self clinging,,attavādupādāna,,,,Soul,,Self-identity view,Conceit,      Doctrine-of-self clinging,attavādupādāna,Doctrine-of-self clinging,Doctrine-of-self clinging [attavādupādāna]
-2,.,Conceit-related,,,,,,,,,,   Conceit-related,,,
+3,,Doctrine-of-self clinging,,attavādupādāna,Conceit-related,,,Soul,,Self-identity view,Conceit,      Doctrine-of-self clinging,attavādupādāna,Conceit-related,Conceit-related [attavādupādāna]
+2,.,Conceit-related defilements,,,,,,,,,,   Conceit-related defilements,,,
 3,,Self-identity view,,sakkāya-diṭṭhi,,,,,,,,      Self-identity view,sakkāya-diṭṭhi,Self-identity view,Self-identity view [sakkāya-diṭṭhi]
 3,,Conceit,,māna,,,,Conceiving,,Doctrine-of-self clinging,Self-identity view,      Conceit,māna,Conceit,Conceit [māna]
 3,,Judgementalism,,,,,,Self-righteousness,,,,      Judgementalism,,Judgementalism,Judgementalism
@@ -672,7 +672,7 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 6,,Ajahn Ṭhānissaro,,,,,,,,,,               Ajahn Ṭhānissaro,,Ajahn Ṭhānissaro,Ajahn Ṭhānissaro
 ,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,
-3,PS,Other Thai monastics,,,,,,,,,,      Other Thai monastics,,Other Thai monastics,Other Thai monastics
+3,PSh,Other Thai monastics,,,,,,,,,,      Other Thai monastics,,Other Thai monastics,Other Thai monastics
 4,,Somdet Toh Brahmaramsi,,,Somdet Toh,,,,,,,         Somdet Toh Brahmaramsi,,Somdet Toh,Somdet Toh
 4,,Ajahn Vajirayan Vajirañāno,,,Ajahn Vajirayan,,,King Mongut (Rama IV),,,,         Ajahn Vajirayan Vajirañāno,,Ajahn Vajirayan,Ajahn Vajirayan
 4,,Somdet Phra Vajirañāṇavarorasa,,,Somdet Vajirañāṇavarorasa,,,,,,,         Somdet Phra Vajirañāṇavarorasa,,Somdet Vajirañāṇavarorasa,Somdet Vajirañāṇavarorasa
@@ -687,7 +687,7 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 ,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,
-3,PS,Other Theravāda monastics,,,,,,,,,,      Other Theravāda monastics,,Other Theravāda monastics,Other Theravāda monastics
+3,PS.h,Other Theravāda monastics,,,,,,,,,,      Other Theravāda monastics,,,
 4,,Mahasi Sayadaw,,,,,,,,,,         Mahasi Sayadaw,,Mahasi Sayadaw,Mahasi Sayadaw
 4,,Venerable Ñāṇatiloka,,,Ven. Ñāṇatiloka,,,,,,,         Venerable Ñāṇatiloka,,Ven. Ñāṇatiloka,Ven. Ñāṇatiloka
 4,,Venerable Ñāṇamoli,,,Ven. Ñāṇamoli,,,,,,,         Venerable Ñāṇamoli,,Ven. Ñāṇamoli,Ven. Ñāṇamoli
@@ -831,7 +831,7 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,,Wat Buridat,,,,,,,,,,      Wat Buridat,,Wat Buridat,Wat Buridat
 3,,Wat Metta,,,,,,,,,,      Wat Metta,,Wat Metta,Wat Metta
 3,,Clear Mountain Monastery,,,Clear Mountain,,,,,,,      Clear Mountain Monastery,,Clear Mountain,Clear Mountain
-2,.PS,Other Thai monasteries,,,,,,,,,,   Other Thai monasteries,,,
+2,.PSh,Other Thai monasteries,,,,,,,,,,   Other Thai monasteries,,,
 3,,Wat Ram Poeng,,,,,,,,,,      Wat Ram Poeng,,Wat Ram Poeng,Wat Ram Poeng
 3,,Wat Phleng Vipassanā,,,,,,,,,,      Wat Phleng Vipassanā,,Wat Phleng Vipassanā,Wat Phleng Vipassanā
 3,,Wat Sai Ngam (Suphanburi),,,,,,,,,,      Wat Sai Ngam (Suphanburi),,Wat Sai Ngam (Suphanburi),Wat Sai Ngam (Suphanburi)
@@ -1089,7 +1089,7 @@ Level,Flags,Full tag,#,Pāli,Abbreviation,Pāli abbreviation,Alternate translati
 3,2*,Blame and praise,,nindā ca pasaṃsā ca,,,,,,,,      Blame and praise,nindā ca pasaṃsā ca,Blame and praise,Blame and praise [nindā ca pasaṃsā ca]
 3,,Pleasure,,sukha,,,,,Happiness,,,      Pleasure,sukha,,
 3,,Pain,,dukkha,,,,,,,,      Pain,dukkha,Pain,Pain [dukkha]
-2,.,Personal,,,,,,,,,,   Personal,,,
+2,.h,Personal,,,,,,,,,,   Personal,,,
 3,,Health,,,,,,,,Sickness,,      Health,,Health,Health
 4,,Healing,,,,,,,,,,         Healing,,Healing,Healing
 4,,Exercise,,,,,,,,,,         Exercise,,Exercise,Exercise
