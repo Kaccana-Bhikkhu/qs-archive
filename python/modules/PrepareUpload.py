@@ -123,7 +123,10 @@ def main() -> None:
     MoveItemsIn(sessionSources,"audio source/session mp3")
 
     MoveItemsIn(gDatabase["excerpts"],"excerpt mp3")
-    MoveItemsIn(gDatabase["reference"],"reference")
+
+    BuildReferences.ReadReferenceDatabase()
+    usedBooks = {key:value for key,value in gDatabase["reference"].items() if key in BuildReferences.gSavedReferences["book"]}
+    MoveItemsIn(usedBooks,"reference")
 
     if gOptions.uploadMirror != "preview":
         CheckJavascriptFiles()

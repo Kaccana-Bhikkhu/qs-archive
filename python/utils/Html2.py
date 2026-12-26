@@ -13,6 +13,7 @@ from typing import List
 import copy
 import json
 import Utils
+import Alert
 import re
 from contextlib import contextmanager
 import os
@@ -716,11 +717,11 @@ def WriteIconCache(overwrite:bool = False) -> None:
         oldCache = IconCache(fromDiskOnly=True)
         updatedCache = oldCache | gIconCache
         if updatedCache == oldCache:
-            print("No change to the icon cache. It still has",len(oldCache),"icons.")
+            Alert.extra("No change to the icon cache. It still has",len(oldCache),"icons.")
             return
         else:
             gIconCache = updatedCache
-            print("Icon cache changed. Old:",len(oldCache),"icons. New:",len(gIconCache),"icons.")
+            Alert.info("Icon cache changed. Old:",len(oldCache),"icons. New:",len(gIconCache),"icons.")
             with open(gIconCacheFile, 'w', encoding='utf-8') as file:
                 json.dump(gIconCache, file, ensure_ascii=False, indent=2)
 

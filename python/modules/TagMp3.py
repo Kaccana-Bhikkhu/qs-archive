@@ -143,7 +143,7 @@ def CompareTags(tagsToWrite:dict, existingTags:EasyID3) -> bool:
         if key in tagsToWrite:
             compareDict[key] = sorted(compareDict[key]) 
 
-    compareDict["copyright"] = existingTags["copyright"] # Don't update if only the year has changed
+    compareDict["copyright"] = existingTags.get("copyright") # Don't update if only the year has changed
 
     return compareDict != existingTags
 
