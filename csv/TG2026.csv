@@ -15,7 +15,7 @@ Website,https://www.abhayagiri.org/talks/collections/2/180-thanksgiving-retreat-
 Description,,,,,,,,,,,,,,,,,,,
 Sessions,7,,,,,,,,,,,,,,,,,,
 Excerpts,101,,,,,,,,,,,,,,,,,,
-Tags applied,527,,,,,,,,,,,,,,,,,,
+Tags applied,528,,,,,,,,,,,,,,,,,,
 Invalid tags,0,,,,,,,,,,,,,,,,,,
 Duration,4:22:35.4,,,,,,,,,,,,,,,,,,
 Flags,,,,,,,,,,,,,,,,,,,
@@ -34,7 +34,7 @@ Session #,Kind,Flags,Start time,End time,Text,Teachers,QTag1,QTag2,QTag3,QTag4,A
 1,Indirect quote,,,,"If you want to be happy, follow the precepts.|Ajahn Amaro",,Ajahn Amaro,Happiness,Precepts,,,,,,,,,,
 1,,,5:49,11:01,Can you elaborate more on skeptical doubt? How is that an issue? How to resolve it? What are the alternatives to it?,,Doubt,,,,Hindrances,Ajahn Sumedho,Mindfulness of body,Proliferation,,,,,
 1,Quote,,,,"Drop the story, feel the feeling.",,Proliferation,Feeling,,,,,,,,,,,
-1,,,11:02,13:33,How do you work with injured knee in meditation?,,Health,Pain,,,Posture/Sitting,Compassion,,,,,,Pain,?
+1,,,11:02,13:33,How do you work with injured knee in meditation?,,Health,Pain,,,Posture/Sitting,Compassion,,,,,,,
 1,,,17:15,25:49,Are the knowing mind (citta) and consciousness the same thing? How do we train the knowing mind and sati (awareness) to be aware of events that happen with our senses?,,Heart/mind,Consciousness,Nature of mind,Mindfulness,Knowing itself,Translation,Pāli,Liberation,Unestablished consciousness,,,,
 1,Extra tags,,,,,,,,,,Ajahn Chah,Ajahn Mun,,,,,,,
 1,Sutta,s,,,SN 12.64; DN 11.85; MN 49.25: References to consciousness that doesn't land.,,Unestablished consciousness,,,,,,,,,,,,
@@ -76,7 +76,7 @@ Session #,Kind,Flags,Start time,End time,Text,Teachers,QTag1,QTag2,QTag3,QTag4,A
 3,,,2:59,8:46,"Does the Thai Forest Tradition speak of emptiness or suññatā? Is this a quality of the Unconditioned? Is it a quality of citta, of mind?",,Thai Forest Tradition,Emptiness,Unconditioned,Heart/mind,Relinquishment,,,,,,,,
 3,Fragment,,5:59,8:46,,,,,,,,,,,,,,,
 3,Indirect quote,,,,"Whatever level a monk has reached, he's welcome to dwell there. As for me, I dwell with knowing.|Ajahn Dune",,Ajahn Dune,Knowing itself,Emptiness,Non-identification,,,,,,,,Non-identification,110
-3,Extra tags,,,,,,,,,,,,,,,,,Ajahn Dune,?
+3,Extra tags,,,,,,,,,,,,,,,,,Ajahn Dune,110
 3,Reference,-,,,Gifts He Left Behind p. 102.,,,,,,,,,,,,,,
 3,,,8:47,10:34,"Please explain the unborn, unconditioned sutta we chanted this morning (Ud 8.3; Chanting Book p. 49).",,Unconditioned,,,,Ajahn Sumedho,Elements,Deathless,Liberation,,,,,
 3,,,10:35,13:19,"The more I meditate, the more I feel at ease and in peace, but I look and live more like a zombie. On the other hand, you ajahns look a lot more lively, charming, and energized. Why? Am I missing some part of it?",,Meditation,Tranquility,Personal presence,Energy,Mindfulness,Unconditioned,Spaciousness,Happiness,Self-identity view,,,Energy,110
@@ -117,7 +117,7 @@ Session #,Kind,Flags,Start time,End time,Text,Teachers,QTag1,QTag2,QTag3,QTag4,A
 5,Sutta,,,,Ovāda Pāṭimokkha (Dhp 183-185; Chanting Book p. 79).,,,,,,,,,,,,,,
 5,,d,2:17,3:41,"My understanding is that meditation helps settle down the mind, and when the mind is still enough, we might be able to point to our suffering more sharply, like how a flashlight could help you find something in the dark. However, a laser-pointer-like flashlight in a dark soccer stadium will likely not be able to find what you're looking for. Is there a way to tune meditation so that the flashlight morphs into a floodlight that lights up the stadium?",,Meditation,Unification,Similes,,,,,,,,,,
 5,,,4:27,7:09,How does one do vipassanā meditation in the Thai Forest Tradition?,,Insight meditation,Thai Forest Tradition,,,Aspects of Understanding,,,,,,,,
-5,Story,,,,Insight from rubbing a cloth.,,,,,,,,,,,,,,
+5,Story,,,,Insight from rubbing a cloth.,,Insight meditation,,,,,,,,,,,,
 5,Note,-,,,"This story may merge the commentaries to Dhammapada Verse 25: [Culla Panthaka gains insight from rubbing a cloth](Dhamma Verses Commentary p. 187) and Verse 285: [Suvaṇṇakāra, the goldsmith's son](Dhamma Verses Commentary p. 894).",,,,,,,,,,,,Pending,,
 5,,,7:10,9:53,"While listening to Ajahn Pasanno talking about breathing, I had a funny thought. Breathe in, not breathe out equals dead. Breath out, not breathe in equals dead. Not breathe in, not breathe out equals absolutely dead. I think the Buddha said to Ānanda that he thinks about death every breath. Would you comment?",,Mindfulness of breathing,Death,Recollection/Death,,Impermanence,Spiritual urgency,,,,,,,
 5,Sutta,,,,AN 6.19: Mindfulness of death.,,Recollection/Death,Heedfulness,,,,,,,,,,,
@@ -153,20 +153,20 @@ Session #,Kind,Flags,Start time,End time,Text,Teachers,QTag1,QTag2,QTag3,QTag4,A
 6,,,1:23.4,3:33,Can I meditate by dwelling on any thought that I can take charge of such as trying to solve a math problem or philosophical reasoning or a logical deduction reasoning?,,Meditation/Techniques,,,,Recollection/Dhamma,Directed thought and evaluation,,,,,,,
 6,,,3:36,5:28.5,Is this mode of meditation on abstract objects that Ajahn Karuṇadhammo [taught today](https://www.abhayagiri.org/talks/9373-day-7-morning-dhamma-talk) a good idea for a beginner/lay person or is it only for skillful or pro level?,,Meditation/Techniques,Directed thought and evaluation,,,Recollection,,,,,,,,
 6,Sutta,,,,AN 10.60: Girimānanda Sutta.,,,,,,,,,,,,,,
-6,,C,5:48,10:42,Let's say I get into a dispute with a close family member about money they took from me without asking for permission. The family member does not want to repay me because they justified it with a reason they came up with. The amount they took is something I can earn back in 2-3 months. I see four options: ...,,Conflict,Family,Stealing,Greed,Everyday life,,,,,,,,
+6,,,5:48.68,10:42,Let's say I get into a dispute with a close family member about money they took from me without asking for permission. The family member does not want to repay me because they justified it with a reason they came up with. The amount they took is something I can earn back in 2-3 months. I see four options: ...,,Conflict,Family,Stealing,Greed,Everyday life,,,,,,,,
 6,Quote,,,,Empowering unskillful behaviour is not a good option either.,,Unskillful qualities,,,,,,,,,,,,
 6,,,11:07,12:11,"If there is one important teaching that [you] would like to remind us, what would that be? In daily life we meet with people with different sīla.",,Everyday life,,,,Relinquishment,,,,,,,,
 6,Quote,,,,What brightens the heart is what we relinquish and let go of.,,Happiness,Relinquishment,,,,,,,,,,,
 6,,,13:17,16:19,"Can someone be a full-time monk and a mathematician as a hobby or the other way around? If yes, how? If no, why not?",,Monastic life,Science,,,Work,Monastic life/Motivation,,,,,,,
-6,,,16:20,19:52,Would you please comment on physician-assisted suicide and if it would be possibly be skillful?,,Euthanasia,,,,Vinaya,Fear,Self-identity view,Rebirth,Culture/West,,,Euthanasia,?
+6,,,16:20,19:52,Would you please comment on physician-assisted suicide and if it would be possibly be skillful?,,Euthanasia,,,,Vinaya,Fear,Self-identity view,Rebirth,Culture/West,,,Euthanasia,150
 6,Extra tags,,,,,,,,,,Loneliness,Death,,,,,,,
 6,Quote,,,,"Especially as Buddhist practitioners, to really be there for people who are sick, ageing, or dying, to provide emotional, social, and physical support is incredibly important. The growth that comes on both sides is quite beautiful.",,Sickness,Ageing,Death,,,,,,,,,,
 6,,,19:55,20:43,"I read in [Ajahn Puṇṇadhammo's book](https://arrowriver.ca/book/cosmoBook.php) that there are devas that can create other beings. Does this mean that more 'beings' are added to saṃsāra? How does one come into it? Will saṃsāra eventually run out of beings? I know these are close to the 'imponderable' questions, but my mind keeps pondering.",,Deva,Saṃsāra,,,Ajahn Pasanno,,,,,,,,
 6,Note,,,,I searched [_The Buddhist Cosmos_](https://arrowriver.ca/book/cosmoBook.php) and could not find a reference to devas who are able to create other beings. --- Ajahn Kaccāna,,,,,,,,,,,,,,
 6,Sutta,,,,AN 4.77: The four imponderables.,,,,,,,,,,,,,,
-6,,,20:47,23:38,"In the fourth tetrad of ānāpānasati, is letting go, relinquishment, active or simply arises after cessation? At times, my mind will pick it back up, and I find that I have to be more active to fulfill letting go. Any other instructions for that?",,Mindfulness of breathing,Relinquishment,Cessation,,Insight meditation,Conditionality,,,,,,Cessation,125
+6,,,20:47,23:28,"In the fourth tetrad of ānāpānasati, is letting go, relinquishment, active or simply arises after cessation? At times, my mind will pick it back up, and I find that I have to be more active to fulfill letting go. Any other instructions for that?",,Mindfulness of breathing,Relinquishment,Cessation,,Insight meditation,Conditionality,,,,,,Cessation,125
 6,Teaching from,,,,An equally valid translation of nirodha is non-arising.|P. A. Payutto,,P. A. Payutto,Cessation,Translation,,,,,,,,,,
-6,,C,23:42,26:13,"I used to be incredibly inspired and motivated to practice, but over the years it has waned. I find myself wandering or dozing off during talks, not wanting to do extra sittings, practice, etc. But I know I still need it, as each retreat feels more profound than the last, and there is much progress. How can I deal with this apathy towards practice and Dhamma talks, especially in daily life practice?",,Long-term practice,Spiritual urgency,Hearing the true Dhamma,Rains retreat,Spiritual friendship,Four Noble Truths,,,,,,,
+6,,,23:32.6,26:13,"I used to be incredibly inspired and motivated to practice, but over the years it has waned. I find myself wandering or dozing off during talks, not wanting to do extra sittings, practice, etc. But I know I still need it, as each retreat feels more profound than the last, and there is much progress. How can I deal with this apathy towards practice and Dhamma talks, especially in daily life practice?",,Long-term practice,Spiritual urgency,Hearing the true Dhamma,Rains retreat,Spiritual friendship,Four Noble Truths,,,,,,,
 6,,,26:14,29:57,"When you ordain, do you get to choose your own bowl?",,Almsbowl,,,,Ajahn Ñāṇiko,Ajahn Baen,Ajahn Pasanno,,,,,Almsbowl,110t
 6,Story,,,,A lay supporter drops Ajahn Pasanno's bowl.,,Almsbowl,Ajahn Pasanno,,,,,,,,,,,
 6,,,30:31,32:27,"In Dependent Origination, what is the first condition? And if it is first, it has no precondition. But it is not the Unconditioned. I think I've lost the plot.",,Dependent origination,Conditionality,,,Ignorance,Language,,,,,,,

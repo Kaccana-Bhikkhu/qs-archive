@@ -6,7 +6,7 @@
     "number": "",
     "icon": "<i class=\"fa fa-star\"></i>",
     "suffix": "",
-    "excerptCount": 854
+    "excerptCount": 853
   },
   {
     "short": "Category: Questions",
@@ -15,7 +15,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/All.png\">",
     "suffix": "",
-    "excerptCount": 3269
+    "excerptCount": 3258
   },
   {
     "short": "Category: Stories",
@@ -24,7 +24,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/All.png\">",
     "suffix": "",
-    "excerptCount": 809
+    "excerptCount": 803
   },
   {
     "short": "Category: Quotes",
@@ -33,7 +33,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/All.png\">",
     "suffix": "",
-    "excerptCount": 696
+    "excerptCount": 693
   },
   {
     "short": "Category: Teachings",
@@ -78,7 +78,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 1632
+    "excerptCount": 1624
   },
   {
     "short": "Event series: Spirit Rock Daylongs",
@@ -136,16 +136,16 @@
   },
   {
     "short": "Event series: Other retreats",
-    "chip": "calendar_Event series: Other retreats__|(@Aw @Dh @Ma @Me @Pa @R)",
+    "chip": "calendar_Event series: Other retreats__|(@Aw @Ma @Me @Pa @R)",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 182
+    "excerptCount": 177
   },
   {
     "short": "Event series: Q&ampA sessions",
-    "chip": "calendar_Event series: Q&ampA sessions__|(@Ap @Bu @ChahQ @Chi @DR @K @MV @N @Sam @St @Sud @Te @Th)",
+    "chip": "calendar_Event series: Q&ampA sessions__|(@Ap @Bu @ChahQ @Chi @D @K @MV @N @Sam @St @Sud @Te @Th)",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
@@ -159,16 +159,16 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 262
+    "excerptCount": 261
   },
   {
     "short": "Event venue: Abhayagiri Buddhist Monastery",
-    "chip": "calendar_Event venue: Abhayagiri Buddhist Monastery__|(@An @Aw @DR @K @MV @PS @Sa @St @TG2020 @TG2021 @Te @U @WR200 @WR201)",
+    "chip": "calendar_Event venue: Abhayagiri Buddhist Monastery__|(@An @Aw @D @K @MV @PS @Sa @St @TG2020 @TG2021 @Te @U @WR200 @WR201)",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 2376
+    "excerptCount": 2370
   },
   {
     "short": "Event venue: Angela Center",
@@ -240,7 +240,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 220
+    "excerptCount": 219
   },
   {
     "short": "Event venue: Madison Insight",
@@ -276,7 +276,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 538
+    "excerptCount": 536
   },
   {
     "short": "Event venue: Cittaviveka Buddhist Monastery",
@@ -306,15 +306,6 @@
     "excerptCount": 11
   },
   {
-    "short": "Event venue: Dhammarāmā",
-    "chip": "calendar_Event venue: Dhammarāmā__@Dh",
-    "long": "",
-    "number": "",
-    "icon": "<i data-lucide=\"calendar\"></i>",
-    "suffix": "",
-    "excerptCount": 5
-  },
-  {
     "short": "Event venue: None",
     "chip": "calendar_Event venue: None__|(@Ap @Bu @CMountain2022 @Po)",
     "long": "",
@@ -325,7 +316,7 @@
   },
   {
     "short": "Event format: Short teaching",
-    "chip": "calendar_Event format: Short teaching__|(@Anniversary201 @Ap @Bu @ChahQ @Chi @DR @MV @N @Sam @St @Su @Th)",
+    "chip": "calendar_Event format: Short teaching__|(@Anniversary201 @Ap @Bu @ChahQ @Chi @D @MV @N @Sam @St @Su @Th)",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
@@ -343,12 +334,12 @@
   },
   {
     "short": "Event format: Multiday event",
-    "chip": "calendar_Event format: Multiday event__|(@Anniversary2021 @Anniversary2026-2 @Aw @Chah2 @Dh @K @Ma @Me @Pa @R @TG @Te @W)",
+    "chip": "calendar_Event format: Multiday event__|(@Anniversary2021 @Anniversary2026-2 @Aw @Chah2 @K @Ma @Me @Pa @R @TG @Te @W)",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 3434
+    "excerptCount": 3420
   },
   {
     "short": "Event format: Interview",
@@ -361,12 +352,12 @@
   },
   {
     "short": "Event medium: In-person",
-    "chip": "calendar_Event medium: In-person__|(@AL @BI @Ch @DR @Ma @Me @N @Pa @R @SRD2010 @SRD2011 @SRD2013 @SRD2015 @Sam @Su @TG200 @TG201 @TG2026 @Te @Th @UD2012 @UD2013 @UD2014 @UD2015 @W)",
+    "chip": "calendar_Event medium: In-person__|(@AL @BI @Ch @D @Ma @Me @N @Pa @R @SRD2010 @SRD2011 @SRD2013 @SRD2015 @Sam @Su @TG200 @TG201 @TG2026 @Te @Th @UD2012 @UD2013 @UD2014 @UD2015 @W)",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 3711
+    "excerptCount": 3702
   },
   {
     "short": "Event medium: Online",
@@ -379,12 +370,12 @@
   },
   {
     "short": "Event medium: Hybrid",
-    "chip": "calendar_Event medium: Hybrid__|(@An @Dh @K @PS @SRD2016 @SRD2018 @SRD202 @UD2016 @UD2017 @UD2018 @UD2019 @UD2026)",
+    "chip": "calendar_Event medium: Hybrid__|(@An @K @PS @SRD2016 @SRD2018 @SRD202 @UD2016 @UD2017 @UD2018 @UD2019 @UD2026)",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 774
+    "excerptCount": 769
   },
   {
     "short": "Decade: 2000s",
@@ -393,7 +384,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 389
+    "excerptCount": 388
   },
   {
     "short": "Decade: 2010s",
@@ -402,7 +393,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 3026
+    "excerptCount": 3015
   },
   {
     "short": "Decade: 2020s",
@@ -411,7 +402,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 1332
+    "excerptCount": 1330
   },
   {
     "short": "Homepage excerpts",
@@ -429,7 +420,7 @@
     "number": "",
     "icon": "<i data-lucide=\"clock\"></i>",
     "suffix": "",
-    "excerptCount": 529
+    "excerptCount": 528
   },
   {
     "short": "Duration: Short (1-2 minutes)",
@@ -438,7 +429,7 @@
     "number": "",
     "icon": "<i data-lucide=\"clock\"></i>",
     "suffix": "",
-    "excerptCount": 1110
+    "excerptCount": 1106
   },
   {
     "short": "Duration: Medium (2-5 minutes)",
@@ -447,7 +438,7 @@
     "number": "",
     "icon": "<i data-lucide=\"clock\"></i>",
     "suffix": "",
-    "excerptCount": 1867
+    "excerptCount": 1862
   },
   {
     "short": "Duration: Long (5-10 minutes)",
@@ -456,7 +447,7 @@
     "number": "",
     "icon": "<i data-lucide=\"clock\"></i>",
     "suffix": "",
-    "excerptCount": 802
+    "excerptCount": 798
   },
   {
     "short": "Duration: Very long (> 10 minutes)",
@@ -473,7 +464,7 @@
     "long": "",
     "number": "",
     "icon": "<img src=\"images/icons/Key.png\">",
-    "suffix": "(37<i class=\"fa fa-star\"></i>)",
+    "suffix": "(36<i class=\"fa fa-star\"></i>)",
     "excerptCount": 0
   },
   {
@@ -618,7 +609,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 233,
+    "excerptCount": 232,
     "chip": "tag_Impermanence__[Impermanence]"
   },
   {
@@ -628,7 +619,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 410,
+    "excerptCount": 408,
     "chip": "tag_Suffering__[Suffering]"
   },
   {
@@ -668,7 +659,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 56,
+    "excerptCount": 55,
     "chip": "tag_Ageing__[Ageing]"
   },
   {
@@ -678,7 +669,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 205,
+    "excerptCount": 204,
     "chip": "Cluster.png_Death__|([Death] [Recollection/Death])"
   },
   {
@@ -688,7 +679,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 58,
+    "excerptCount": 57,
     "chip": "tag_Grief__[Grief]"
   },
   {
@@ -698,7 +689,7 @@
     "number": "3",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 93,
+    "excerptCount": 92,
     "chip": "tag_Three Refuges__[Three Refuges]"
   },
   {
@@ -708,7 +699,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 6 subtags",
-    "excerptCount": 560
+    "excerptCount": 558
   },
   {
     "short": "Buddha (Buddha)",
@@ -727,7 +718,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 157,
+    "excerptCount": 156,
     "chip": "Cluster.png_Dhamma__|([Dhamma] [Recollection/Dhamma])"
   },
   {
@@ -737,7 +728,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 117,
+    "excerptCount": 116,
     "chip": "Cluster.png_Saṅgha__|([Recollection/Saṅgha] [Saṅgha])"
   },
   {
@@ -817,7 +808,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 5 apt subtags",
-    "excerptCount": 674
+    "excerptCount": 670
   },
   {
     "short": "Noble Truth of Suffering (dukkha ariya-sacca)",
@@ -836,7 +827,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 8 subtags",
-    "excerptCount": 902
+    "excerptCount": 897
   },
   {
     "short": "Cause of Suffering (dukkha-samudayo)",
@@ -845,7 +836,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 76,
+    "excerptCount": 75,
     "chip": "tag_Cause of Suffering__[Cause of Suffering]"
   },
   {
@@ -855,7 +846,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 3 subtags",
-    "excerptCount": 262
+    "excerptCount": 261
   },
   {
     "short": "Cessation of Suffering (dukkha-nirodho)",
@@ -864,7 +855,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 115,
+    "excerptCount": 113,
     "chip": "tag_Cessation of Suffering__[Cessation of Suffering]"
   },
   {
@@ -874,7 +865,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 5 subtags",
-    "excerptCount": 700
+    "excerptCount": 696
   },
   {
     "short": "Middle Path (majjhimā paṭipadā)",
@@ -883,7 +874,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 52,
+    "excerptCount": 51,
     "chip": "tag_Middle Path__[Middle Path]"
   },
   {
@@ -903,7 +894,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 27 apt subtags",
-    "excerptCount": 1667
+    "excerptCount": 1666
   },
   {
     "short": "Right View (sammā-diṭṭhi)",
@@ -962,7 +953,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 157,
+    "excerptCount": 156,
     "chip": "tag_Right Effort__[Right Effort]"
   },
   {
@@ -1071,7 +1062,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 10 subtags",
-    "excerptCount": 649
+    "excerptCount": 648
   },
   {
     "short": "Tranquility and insight (samatha-vipassanā)",
@@ -1100,7 +1091,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 71,
+    "excerptCount": 70,
     "chip": "tag_Direct experience__[Direct experience]"
   },
   {
@@ -1140,7 +1131,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 88 apt subtags",
-    "excerptCount": 3043
+    "excerptCount": 3033
   },
   {
     "short": "Faith (saddhā)",
@@ -1149,7 +1140,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 181,
+    "excerptCount": 180,
     "chip": "tag_Faith__[Faith]"
   },
   {
@@ -1239,7 +1230,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 140,
+    "excerptCount": 139,
     "chip": "tag_Gratitude__[Gratitude]"
   },
   {
@@ -1289,7 +1280,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 5 subtags",
-    "excerptCount": 445
+    "excerptCount": 444
   },
   {
     "short": "Sensual desire (kāmacchanda)",
@@ -1308,7 +1299,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 190,
+    "excerptCount": 189,
     "chip": "Cluster.png_Aversion and Ill-will__|([Aversion] [Ill-will])"
   },
   {
@@ -1338,7 +1329,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 78,
+    "excerptCount": 77,
     "chip": "tag_Doubt__[Doubt]"
   },
   {
@@ -1368,7 +1359,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 6 subtags",
-    "excerptCount": 616
+    "excerptCount": 613
   },
   {
     "short": "Views (diṭṭhī)",
@@ -1377,7 +1368,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 93,
+    "excerptCount": 91,
     "chip": "tag_Views__[Views]"
   },
   {
@@ -1397,7 +1388,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 206,
+    "excerptCount": 204,
     "chip": "Cluster.png_Conceit and guilt__|([Competitiveness] [Conceit] [Guilt/shame/inadequacy] [Jealousy] [Judgementalism] [Perfectionism] [Self-pity] [Selfishness])"
   },
   {
@@ -1466,7 +1457,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 218,
+    "excerptCount": 217,
     "chip": "Cluster.png_Realms of existence__|([Animal] [Brahma gods] [Deva] [Ghost] [Hell] [Human] [Non-human beings] [Realms of existence] [Recollection/Devas])"
   },
   {
@@ -1486,7 +1477,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 12 apt subtags",
-    "excerptCount": 1048
+    "excerptCount": 1045
   },
   {
     "short": "Ignorance (avijjā)",
@@ -1593,7 +1584,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 191,
+    "excerptCount": 190,
     "chip": "tag_Clinging__[Clinging]"
   },
   {
@@ -1603,7 +1594,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 4 subtags",
-    "excerptCount": 401
+    "excerptCount": 398
   },
   {
     "short": "Becoming (bhava)",
@@ -1632,7 +1623,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 348,
+    "excerptCount": 347,
     "chip": "tag_Relinquishment__[Relinquishment]"
   },
   {
@@ -1642,7 +1633,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 234,
+    "excerptCount": 233,
     "chip": "Cluster.png_Liberation__|([Liberation] [Release])"
   },
   {
@@ -1652,7 +1643,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 202,
+    "excerptCount": 200,
     "chip": "Cluster.png_Stages of awakening__|([Arahant] [Non-return] [Once return] [Stages of awakening] [Stream entry])"
   },
   {
@@ -1672,7 +1663,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 337,
+    "excerptCount": 336,
     "chip": "Cluster.png_Teaching Dhamma__|([Dhamma discussion] [Gradual Teaching] [Questions] [Stories] [Symbolism/metaphor] [Teaching Dhamma])"
   },
   {
@@ -1702,7 +1693,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 88,
+    "excerptCount": 87,
     "chip": "tag_Ajahn Mun__[Ajahn Mun]"
   },
   {
@@ -1712,7 +1703,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 1003,
+    "excerptCount": 1001,
     "chip": "tag_Ajahn Chah__[Ajahn Chah]"
   },
   {
@@ -1732,7 +1723,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 206,
+    "excerptCount": 204,
     "chip": "tag_Ajahn Sumedho__[Ajahn Sumedho]"
   },
   {
@@ -1742,7 +1733,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 514,
+    "excerptCount": 511,
     "chip": "tag_Ajahn Pasanno__[Ajahn Pasanno]"
   },
   {
@@ -1762,7 +1753,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 436,
+    "excerptCount": 435,
     "chip": "Cluster.png_Monastic life__|([Dependence] [Monastic life] [Monastic routine] [Ordination] [Perception of a samaṇa] [Sequence of training] [Simplicity])"
   },
   {
@@ -1802,17 +1793,17 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 124,
+    "excerptCount": 123,
     "chip": "tag_Thai Forest Tradition__[Thai Forest Tradition]"
   },
   {
     "short": "Thai Forest Tradition",
-    "chip": "tags_Thai Forest Tradition and its 103 subtags__`\\[(ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn baen|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn buddhadasa|ajahn bunjong|ajahn candasiri|ajahn chah|ajahn chah lineage|ajahn chai|ajahn chorp|ajahn damrong|ajahn dohn|ajahn dtun|ajahn dune|ajahn fuang|ajahn fun|ajahn gavesako|ajahn gi|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jia|ajahn jitindriya|ajahn jotipalo|ajahn jumnien|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khantipalo|ajahn khao|ajahn khemadhammo|ajahn kinaree|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn lee dhammadharo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha boowa|ajahn maha chatchai|ajahn maha in|ajahn maha suporn|ajahn mun|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pannananda|ajahn pannavaddho|ajahn pasanno|ajahn phut|ajahn piak|ajahn piyadhammo|ajahn plien|ajahn preecha|ajahn puriso|ajahn sanong|ajahn santikaro|ajahn sao|ajahn sim|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn supah|ajahn suwat|ajahn teean|ajahn thanissaro|ajahn thate|ajahn thoon|ajahn tiradhammo|ajahn tongrat|ajahn toon|ajahn utane|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn waen|ajahn wan|ajahn wanchai|ajahn yatiko|bhante sujato|mae chee kaew|mae chee kumfah|mae chee sansanee|mae somchai|other thai forest teachers|thai ajahn chah lineage|thai forest tradition|western ajahn chah lineage)\\]`",
+    "chip": "tags_Thai Forest Tradition and its 101 subtags__`\\[(ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn baen|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn buddhadasa|ajahn bunjong|ajahn candasiri|ajahn chah|ajahn chah lineage|ajahn chai|ajahn chorp|ajahn damrong|ajahn dohn|ajahn dtun|ajahn dune|ajahn fuang|ajahn fun|ajahn gavesako|ajahn gi|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jia|ajahn jitindriya|ajahn jotipalo|ajahn jumnien|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khantipalo|ajahn khao|ajahn khemadhammo|ajahn kinaree|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn lee dhammadharo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha boowa|ajahn maha chatchai|ajahn maha in|ajahn maha suporn|ajahn mun|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pannananda|ajahn pannavaddho|ajahn pasanno|ajahn phut|ajahn piak|ajahn piyadhammo|ajahn plien|ajahn preecha|ajahn puriso|ajahn sanong|ajahn santikaro|ajahn sao|ajahn sim|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn supah|ajahn suwat|ajahn teean|ajahn thanissaro|ajahn thate|ajahn thoon|ajahn tiradhammo|ajahn tongrat|ajahn toon|ajahn utane|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn waen|ajahn wan|ajahn wanchai|bhante sujato|mae chee kaew|mae chee kumfah|mae chee sansanee|other thai forest teachers|thai ajahn chah lineage|thai forest tradition|western ajahn chah lineage)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 103 subtags",
-    "excerptCount": 1896
+    "suffix": " and its 101 subtags",
+    "excerptCount": 1885
   },
   {
     "short": "Vinaya (Vinaya)",
@@ -1821,7 +1812,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 200,
+    "excerptCount": 199,
     "chip": "Cluster.png_Vinaya__|([Confession] [Not handling money] [Protocols] [Pāṭimokkha] [Rains retreat] [Vinaya])"
   },
   {
@@ -1831,7 +1822,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 212,
+    "excerptCount": 211,
     "chip": "Cluster.png_Monastic community__|([Abbot] [Communal harmony] [Fourfold Assembly] [Monastery organizational structure] [Principles of Cordiality] [Saṅgha] [Saṅgha decision making])"
   },
   {
@@ -1920,7 +1911,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 341,
+    "excerptCount": 338,
     "chip": "Cluster.png_Thai culture__|([Culture/Thailand] [History/Thai Buddhism] [Thai])"
   },
   {
@@ -1940,7 +1931,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 165,
+    "excerptCount": 164,
     "chip": "Cluster.png_Everyday life__|([Everyday life] [Lay life])"
   },
   {
@@ -1960,7 +1951,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 158,
+    "excerptCount": 157,
     "chip": "Cluster.png_Family__|([Children] [Family] [Parents])"
   },
   {
@@ -1970,7 +1961,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 43,
+    "excerptCount": 42,
     "chip": "tag_Relationships__[Relationships]"
   },
   {
@@ -2039,7 +2030,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/Cluster.png\">",
     "suffix": "",
-    "excerptCount": 82,
+    "excerptCount": 81,
     "chip": "Cluster.png_Technology and media__|([Advertizing] [Artificial intelligence] [Industry] [Internet] [Media] [News] [Online community] [Science] [Social media] [Technology])"
   },
   {
@@ -2421,7 +2412,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 174,
+    "excerptCount": 173,
     "chip": "tag_Death__[Death]"
   },
   {
@@ -2451,7 +2442,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 6 subtags",
-    "excerptCount": 360
+    "excerptCount": 359
   },
   {
     "short": "Bases of Success (iddhipādā)",
@@ -2499,7 +2490,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 5 subtags",
-    "excerptCount": 792
+    "excerptCount": 791
   },
   {
     "short": "Energy (viriya)",
@@ -2616,7 +2607,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 6 apt subtags",
-    "excerptCount": 791
+    "excerptCount": 789
   },
   {
     "short": "Virtue (sīla)",
@@ -2645,7 +2636,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 134,
+    "excerptCount": 133,
     "chip": "tag_Learning__[Learning]"
   },
   {
@@ -2655,7 +2646,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 6 subtags",
-    "excerptCount": 432
+    "excerptCount": 430
   },
   {
     "short": "Tipiṭaka (Pāli Canon)",
@@ -2713,7 +2704,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 54,
+    "excerptCount": 53,
     "chip": "tag_Commentaries__[Commentaries]"
   },
   {
@@ -2743,7 +2734,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 10 subtags",
-    "excerptCount": 1056
+    "excerptCount": 1055
   },
   {
     "short": "Truth (sacca)",
@@ -2762,7 +2753,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 66,
+    "excerptCount": 65,
     "chip": "tag_Determination__[Determination]"
   },
   {
@@ -2782,7 +2773,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 9 subtags",
-    "excerptCount": 858
+    "excerptCount": 856
   },
   {
     "short": "Seclusion (viveka)",
@@ -2851,7 +2842,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 219,
+    "excerptCount": 218,
     "chip": "tag_Liberation__[Liberation]"
   },
   {
@@ -2871,7 +2862,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 13 subtags",
-    "excerptCount": 502
+    "excerptCount": 500
   },
   {
     "short": "Stream entry (sotāpanna)",
@@ -2880,7 +2871,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 100,
+    "excerptCount": 98,
     "chip": "tag_Stream entry__[Stream entry]"
   },
   {
@@ -2890,7 +2881,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 6 subtags",
-    "excerptCount": 314
+    "excerptCount": 312
   },
   {
     "short": "Factors for stream entry (sotāpattiyaṅga)",
@@ -2909,7 +2900,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 5 subtags",
-    "excerptCount": 235
+    "excerptCount": 234
   },
   {
     "short": "Association with people of integrity (sappurisasaṃseva)",
@@ -2947,7 +2938,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 55,
+    "excerptCount": 54,
     "chip": "tag_Hearing the true Dhamma__[Hearing the true Dhamma]"
   },
   {
@@ -3037,7 +3028,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 19,
+    "excerptCount": 18,
     "chip": "tag_Spiritual search__[Spiritual search]"
   },
   {
@@ -3047,7 +3038,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 2 subtags",
-    "excerptCount": 229
+    "excerptCount": 226
   },
   {
     "short": "Spiritual urgency (saṃvega)",
@@ -3056,7 +3047,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 34,
+    "excerptCount": 33,
     "chip": "tag_Spiritual urgency__[Spiritual urgency]"
   },
   {
@@ -3066,7 +3057,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 69,
+    "excerptCount": 68,
     "chip": "tag_Merit__[Merit]"
   },
   {
@@ -3136,7 +3127,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 41,
+    "excerptCount": 40,
     "chip": "tag_Self-reliance__[Self-reliance]"
   },
   {
@@ -3156,7 +3147,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 40 apt subtags",
-    "excerptCount": 1581
+    "excerptCount": 1575
   },
   {
     "short": "Unwholesome Roots (akusala-mūlā)",
@@ -3175,7 +3166,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 3 subtags",
-    "excerptCount": 349
+    "excerptCount": 348
   },
   {
     "short": "Greed (lobha)",
@@ -3194,7 +3185,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 166,
+    "excerptCount": 165,
     "chip": "tag_Aversion__[Aversion]"
   },
   {
@@ -3214,7 +3205,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 4 subtags",
-    "excerptCount": 439
+    "excerptCount": 438
   },
   {
     "short": "Outflows (āsava)",
@@ -3233,7 +3224,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 4 subtags",
-    "excerptCount": 294
+    "excerptCount": 292
   },
   {
     "short": "Sensual desire (kāmacchanda)",
@@ -3272,7 +3263,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 10 subtags",
-    "excerptCount": 695
+    "excerptCount": 693
   },
   {
     "short": "Attachment to precepts and practices (sīlabbata-parāmāsa)",
@@ -3311,7 +3302,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 75,
+    "excerptCount": 74,
     "chip": "tag_Conceit__[Conceit]"
   },
   {
@@ -3341,7 +3332,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " (9 subtags)",
-    "excerptCount": 485
+    "excerptCount": 483
   },
   {
     "short": "Judgementalism",
@@ -3350,7 +3341,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 56,
+    "excerptCount": 55,
     "chip": "tag_Judgementalism__[Judgementalism]"
   },
   {
@@ -3400,7 +3391,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 48,
+    "excerptCount": 47,
     "chip": "tag_Guilt/shame/inadequacy__[Guilt/shame/inadequacy]"
   },
   {
@@ -3420,7 +3411,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 30,
+    "excerptCount": 29,
     "chip": "tag_Depression__[Depression]"
   },
   {
@@ -3490,7 +3481,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " (37 apt subtags)",
-    "excerptCount": 1715
+    "excerptCount": 1712
   },
   {
     "short": "Nutriment (āhāra)",
@@ -3598,7 +3589,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 9 subtags",
-    "excerptCount": 948
+    "excerptCount": 946
   },
   {
     "short": "Naturalness (dhammaṭṭhitatā)",
@@ -3716,7 +3707,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 52,
+    "excerptCount": 51,
     "chip": "tag_Emotion__[Emotion]"
   },
   {
@@ -3834,7 +3825,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 38,
+    "excerptCount": 37,
     "chip": "tag_Devotional practice__[Devotional practice]"
   },
   {
@@ -3844,7 +3835,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 24 subtags",
-    "excerptCount": 353
+    "excerptCount": 352
   },
   {
     "short": "Ceremony/ritual",
@@ -4216,7 +4207,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 71 subtags",
-    "excerptCount": 2235
+    "excerptCount": 2232
   },
   {
     "short": "Meditation/General advice",
@@ -4433,7 +4424,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 35,
+    "excerptCount": 34,
     "chip": "tag_Recollection/Dhamma__[Recollection/Dhamma]"
   },
   {
@@ -4630,7 +4621,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 8 subtags",
-    "excerptCount": 401
+    "excerptCount": 400
   },
   {
     "short": "Wrong concentration (micchā-samādhi)",
@@ -4709,7 +4700,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 261,
+    "excerptCount": 260,
     "chip": "tag_Teaching Dhamma__[Teaching Dhamma]"
   },
   {
@@ -4719,7 +4710,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 16 apt subtags",
-    "excerptCount": 736
+    "excerptCount": 735
   },
   {
     "short": "Gradual Teaching (anupubbikathā)",
@@ -4900,12 +4891,12 @@
   },
   {
     "short": "Teachers",
-    "chip": "tags_Teachers and its 178 apt subtags__`\\[(acariya nagarjuna|ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn baen|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn buddhadasa|ajahn bunjong|ajahn candasiri|ajahn chah|ajahn chah lineage|ajahn chai|ajahn chorp|ajahn damrong|ajahn dohn|ajahn dtun|ajahn dune|ajahn fuang|ajahn fun|ajahn gavesako|ajahn gi|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jia|ajahn jitindriya|ajahn jotipalo|ajahn jumnien|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khantipalo|ajahn khao|ajahn khemadhammo|ajahn kinaree|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn lee dhammadharo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha boowa|ajahn maha chatchai|ajahn maha in|ajahn maha prasert|ajahn maha suporn|ajahn mun|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pannananda|ajahn pannavaddho|ajahn pasanno|ajahn phut|ajahn piak|ajahn piyadhammo|ajahn plien|ajahn preecha|ajahn puriso|ajahn sanong|ajahn santikaro|ajahn sao|ajahn sim|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn supah|ajahn suwat|ajahn teean|ajahn thanissaro|ajahn thate|ajahn thoon|ajahn tiradhammo|ajahn tongrat|ajahn toon|ajahn utane|ajahn vajirayan|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn waen|ajahn wan|ajahn wanchai|ajahn yatiko|ayya tathaloka|bhante dharmawara|bhante gunaratana|bhante rahula|bhante sujato|bhikkhu bodhi|bhikshu heng lyu|bhikshu heng shun|calm group|chao khun nor|chao khun prayoon|chao khun upali|chokyi nyima rinpoche|christian monastics|dalai lama|debbie stamp|dipa ma|dogen|dr. saddhatissa|father boniface|father damian|harata roshi|huineng|jack kornfield|jalal al-din rumi|james baraz|joseph goldstein|joseph kappel|kittisaro|krishnamurti|lama zopa|larry rosenberg|lay supporters|lay teachers|mae chee kaew|mae chee kumfah|mae chee sansanee|mae somchai|mahasi sayadaw|mahatma gandhi|mahayana monastics|mark epstein|master hsu yun|master hsuan hua|master xuanzang|maurice walsh|monastic teachers|nick scott|other thai forest teachers|other thai monastics|p. a. payutto|pa auk sayadaw|paul breiter|preah mahaghosananda|ram dass|rev. heng sure|rodney smith|ruth denison|s. n. goenka|shantideva|somdet toh|somdet vajirananavarorasa|stephen batchelor|stephen levine|taungpulu sayadaw|teachers|thai ajahn chah lineage|thai forest tradition|thanissara|thich nhat hahn|thubten chodron|trulshik rinpoche|tsoknyi rinpoche|upasika kee nanayon|vajrayana monastics|ven. analayo|ven. ananda maitreya|ven. nagasena|ven. nanamoli|ven. nanatiloka|western ajahn chah lineage)\\]`",
+    "chip": "tags_Teachers and its 174 apt subtags__`\\[(acariya nagarjuna|ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn baen|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn buddhadasa|ajahn bunjong|ajahn candasiri|ajahn chah|ajahn chah lineage|ajahn chai|ajahn chorp|ajahn damrong|ajahn dohn|ajahn dtun|ajahn dune|ajahn fuang|ajahn fun|ajahn gavesako|ajahn gi|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jia|ajahn jitindriya|ajahn jotipalo|ajahn jumnien|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khantipalo|ajahn khao|ajahn khemadhammo|ajahn kinaree|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn lee dhammadharo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha boowa|ajahn maha chatchai|ajahn maha in|ajahn maha prasert|ajahn maha suporn|ajahn mun|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pannananda|ajahn pannavaddho|ajahn pasanno|ajahn phut|ajahn piak|ajahn piyadhammo|ajahn plien|ajahn preecha|ajahn puriso|ajahn sanong|ajahn santikaro|ajahn sao|ajahn sim|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn supah|ajahn suwat|ajahn teean|ajahn thanissaro|ajahn thate|ajahn thoon|ajahn tiradhammo|ajahn tongrat|ajahn toon|ajahn utane|ajahn vajirayan|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn waen|ajahn wan|ajahn wanchai|ayya tathaloka|bhante dharmawara|bhante gunaratana|bhante rahula|bhante sujato|bhikkhu bodhi|bhikshu heng lyu|bhikshu heng shun|calm group|chao khun nor|chao khun prayoon|chao khun upali|chokyi nyima rinpoche|christian monastics|dalai lama|dipa ma|dogen|dr. saddhatissa|father boniface|father damian|harata roshi|huineng|jack kornfield|jalal al-din rumi|james baraz|joseph goldstein|joseph kappel|kittisaro|krishnamurti|lama zopa|larry rosenberg|lay supporters|lay teachers|mae chee kaew|mae chee kumfah|mae chee sansanee|mahasi sayadaw|mahatma gandhi|mahayana monastics|mark epstein|master hsu yun|master hsuan hua|master xuanzang|maurice walsh|monastic teachers|other thai forest teachers|other thai monastics|p. a. payutto|pa auk sayadaw|paul breiter|preah mahaghosananda|ram dass|rev. heng sure|rodney smith|ruth denison|s. n. goenka|shantideva|somdet toh|somdet vajirananavarorasa|stephen batchelor|stephen levine|taungpulu sayadaw|teachers|thai ajahn chah lineage|thai forest tradition|thanissara|thich nhat hahn|thubten chodron|trulshik rinpoche|tsoknyi rinpoche|upasika kee nanayon|vajrayana monastics|ven. analayo|ven. ananda maitreya|ven. nagasena|ven. nanamoli|ven. nanatiloka|western ajahn chah lineage)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 178 apt subtags",
-    "excerptCount": 2013
+    "suffix": " and its 174 apt subtags",
+    "excerptCount": 1997
   },
   {
     "short": "Monastic teachers",
@@ -4919,12 +4910,12 @@
   },
   {
     "short": "Monastic teachers",
-    "chip": "tags_Monastic teachers and its 151 subtags__`\\[(acariya nagarjuna|ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn baen|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn buddhadasa|ajahn bunjong|ajahn candasiri|ajahn chah|ajahn chah lineage|ajahn chai|ajahn chorp|ajahn damrong|ajahn dohn|ajahn dtun|ajahn dune|ajahn fuang|ajahn fun|ajahn gavesako|ajahn gi|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jia|ajahn jitindriya|ajahn jotipalo|ajahn jumnien|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khantipalo|ajahn khao|ajahn khemadhammo|ajahn kinaree|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn lee dhammadharo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha boowa|ajahn maha chatchai|ajahn maha in|ajahn maha prasert|ajahn maha suporn|ajahn mun|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pannananda|ajahn pannavaddho|ajahn pasanno|ajahn phut|ajahn piak|ajahn piyadhammo|ajahn plien|ajahn preecha|ajahn puriso|ajahn sanong|ajahn santikaro|ajahn sao|ajahn sim|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn supah|ajahn suwat|ajahn teean|ajahn thanissaro|ajahn thate|ajahn thoon|ajahn tiradhammo|ajahn tongrat|ajahn toon|ajahn utane|ajahn vajirayan|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn waen|ajahn wan|ajahn wanchai|ajahn yatiko|ayya tathaloka|bhante dharmawara|bhante gunaratana|bhante rahula|bhante sujato|bhikkhu bodhi|bhikshu heng lyu|bhikshu heng shun|chao khun nor|chao khun prayoon|chao khun upali|chokyi nyima rinpoche|christian monastics|dalai lama|dogen|dr. saddhatissa|father boniface|father damian|harata roshi|huineng|lama zopa|mae chee kaew|mae chee kumfah|mae chee sansanee|mae somchai|mahasi sayadaw|mahayana monastics|master hsu yun|master hsuan hua|master xuanzang|monastic teachers|other thai forest teachers|other thai monastics|p. a. payutto|pa auk sayadaw|preah mahaghosananda|rev. heng sure|shantideva|somdet toh|somdet vajirananavarorasa|taungpulu sayadaw|thai ajahn chah lineage|thai forest tradition|thich nhat hahn|thubten chodron|trulshik rinpoche|tsoknyi rinpoche|vajrayana monastics|ven. analayo|ven. ananda maitreya|ven. nagasena|ven. nanamoli|ven. nanatiloka|western ajahn chah lineage)\\]`",
+    "chip": "tags_Monastic teachers and its 149 subtags__`\\[(acariya nagarjuna|ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn baen|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn buddhadasa|ajahn bunjong|ajahn candasiri|ajahn chah|ajahn chah lineage|ajahn chai|ajahn chorp|ajahn damrong|ajahn dohn|ajahn dtun|ajahn dune|ajahn fuang|ajahn fun|ajahn gavesako|ajahn gi|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jia|ajahn jitindriya|ajahn jotipalo|ajahn jumnien|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khantipalo|ajahn khao|ajahn khemadhammo|ajahn kinaree|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn lee dhammadharo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha boowa|ajahn maha chatchai|ajahn maha in|ajahn maha prasert|ajahn maha suporn|ajahn mun|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pannananda|ajahn pannavaddho|ajahn pasanno|ajahn phut|ajahn piak|ajahn piyadhammo|ajahn plien|ajahn preecha|ajahn puriso|ajahn sanong|ajahn santikaro|ajahn sao|ajahn sim|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn supah|ajahn suwat|ajahn teean|ajahn thanissaro|ajahn thate|ajahn thoon|ajahn tiradhammo|ajahn tongrat|ajahn toon|ajahn utane|ajahn vajirayan|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn waen|ajahn wan|ajahn wanchai|ayya tathaloka|bhante dharmawara|bhante gunaratana|bhante rahula|bhante sujato|bhikkhu bodhi|bhikshu heng lyu|bhikshu heng shun|chao khun nor|chao khun prayoon|chao khun upali|chokyi nyima rinpoche|christian monastics|dalai lama|dogen|dr. saddhatissa|father boniface|father damian|harata roshi|huineng|lama zopa|mae chee kaew|mae chee kumfah|mae chee sansanee|mahasi sayadaw|mahayana monastics|master hsu yun|master hsuan hua|master xuanzang|monastic teachers|other thai forest teachers|other thai monastics|p. a. payutto|pa auk sayadaw|preah mahaghosananda|rev. heng sure|shantideva|somdet toh|somdet vajirananavarorasa|taungpulu sayadaw|thai ajahn chah lineage|thai forest tradition|thich nhat hahn|thubten chodron|trulshik rinpoche|tsoknyi rinpoche|vajrayana monastics|ven. analayo|ven. ananda maitreya|ven. nagasena|ven. nanamoli|ven. nanatiloka|western ajahn chah lineage)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 151 subtags",
-    "excerptCount": 1964
+    "suffix": " and its 149 subtags",
+    "excerptCount": 1953
   },
   {
     "short": "Ajahn Sao",
@@ -4948,12 +4939,12 @@
   },
   {
     "short": "Ajahn Chah lineage",
-    "chip": "tags_Ajahn Chah lineage and its 60 subtags__`\\[(ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn bunjong|ajahn candasiri|ajahn chah lineage|ajahn damrong|ajahn dtun|ajahn gavesako|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jitindriya|ajahn jotipalo|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khemadhammo|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha in|ajahn maha suporn|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pasanno|ajahn piak|ajahn preecha|ajahn puriso|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn tiradhammo|ajahn toon|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn yatiko|bhante sujato|mae chee kumfah|mae somchai|thai ajahn chah lineage|western ajahn chah lineage)\\]`",
+    "chip": "tags_Ajahn Chah lineage and its 58 subtags__`\\[(ajahn achalo|ajahn amaro|ajahn anan|ajahn anando|ajahn anek|ajahn bahnkow|ajahn boon choo|ajahn brahmavamso|ajahn bunjong|ajahn candasiri|ajahn chah lineage|ajahn damrong|ajahn dtun|ajahn gavesako|ajahn gunha|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jitindriya|ajahn jotipalo|ajahn jun|ajahn jundee|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khemadhammo|ajahn koon chiang rai|ajahn koon na pho|ajahn kovilo|ajahn kusalo|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha in|ajahn maha suporn|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pasanno|ajahn piak|ajahn preecha|ajahn puriso|ajahn sinuan|ajahn siripanno|ajahn somboon|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn tiradhammo|ajahn toon|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|bhante sujato|mae chee kumfah|thai ajahn chah lineage|western ajahn chah lineage)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 60 subtags",
-    "excerptCount": 1007
+    "suffix": " and its 58 subtags",
+    "excerptCount": 997
   },
   {
     "short": "Thai Ajahn Chah lineage",
@@ -4967,12 +4958,12 @@
   },
   {
     "short": "Thai Ajahn Chah lineage",
-    "chip": "tags_Thai Ajahn Chah lineage and its 23 subtags__`\\[(ajahn anan|ajahn anek|ajahn bahnkow|ajahn boon choo|ajahn bunjong|ajahn damrong|ajahn dtun|ajahn gunha|ajahn jun|ajahn jundee|ajahn koon chiang rai|ajahn koon na pho|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha in|ajahn maha suporn|ajahn piak|ajahn preecha|ajahn sinuan|ajahn somboon|ajahn toon|mae somchai|thai ajahn chah lineage)\\]`",
+    "chip": "tags_Thai Ajahn Chah lineage and its 22 subtags__`\\[(ajahn anan|ajahn anek|ajahn bahnkow|ajahn boon choo|ajahn bunjong|ajahn damrong|ajahn dtun|ajahn gunha|ajahn jun|ajahn jundee|ajahn koon chiang rai|ajahn koon na pho|ajahn liem|ajahn maha adisak|ajahn maha amorn|ajahn maha in|ajahn maha suporn|ajahn piak|ajahn preecha|ajahn sinuan|ajahn somboon|ajahn toon|thai ajahn chah lineage)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 23 subtags",
-    "excerptCount": 114
+    "suffix": " and its 22 subtags",
+    "excerptCount": 112
   },
   {
     "short": "Ajahn Mahā Amorn",
@@ -5031,7 +5022,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 3,
+    "excerptCount": 2,
     "chip": "tag_Ajahn Toon__[Ajahn Toon]"
   },
   {
@@ -5165,16 +5156,6 @@
     "chip": "tag_Ajahn Dtun__[Ajahn Dtun]"
   },
   {
-    "short": "Mae Somchai",
-    "link": "tags/mae-somchai.html",
-    "long": "",
-    "number": "",
-    "icon": "<i data-lucide=\"tag\"></i>",
-    "suffix": "",
-    "excerptCount": 1,
-    "chip": "tag_Mae Somchai__[Mae Somchai]"
-  },
-  {
     "short": "Ajahn Preecha",
     "link": "tags/ajahn-preecha.html",
     "long": "Ajahn Preecha Jutindharo",
@@ -5206,12 +5187,12 @@
   },
   {
     "short": "Western Ajahn Chah lineage",
-    "chip": "tags_Western Ajahn Chah lineage and its 35 subtags__`\\[(ajahn achalo|ajahn amaro|ajahn anando|ajahn brahmavamso|ajahn candasiri|ajahn gavesako|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jitindriya|ajahn jotipalo|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khemadhammo|ajahn kovilo|ajahn kusalo|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pasanno|ajahn puriso|ajahn siripanno|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn tiradhammo|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|ajahn yatiko|bhante sujato|mae chee kumfah|western ajahn chah lineage)\\]`",
+    "chip": "tags_Western Ajahn Chah lineage and its 34 subtags__`\\[(ajahn achalo|ajahn amaro|ajahn anando|ajahn brahmavamso|ajahn candasiri|ajahn gavesako|ajahn jagaro|ajahn jayanto|ajahn jayasaro|ajahn jitindriya|ajahn jotipalo|ajahn kalyano|ajahn karunadhammo|ajahn kevali|ajahn khemadhammo|ajahn kovilo|ajahn kusalo|ajahn munindo|ajahn nanadhammo|ajahn naniko|ajahn pasanno|ajahn puriso|ajahn siripanno|ajahn sona|ajahn sucitto|ajahn sudanto|ajahn sumedho|ajahn sundara|ajahn tiradhammo|ajahn vajiro|ajahn viradhammo|ajahn visuddhi|bhante sujato|mae chee kumfah|western ajahn chah lineage)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 35 subtags",
-    "excerptCount": 918
+    "suffix": " and its 34 subtags",
+    "excerptCount": 910
   },
   {
     "short": "Ajahn Khemadhammo",
@@ -5300,7 +5281,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 27,
+    "excerptCount": 26,
     "chip": "tag_Ajahn Sucitto__[Ajahn Sucitto]"
   },
   {
@@ -5434,16 +5415,6 @@
     "chip": "tag_Ajahn Kusalo__[Ajahn Kusalo]"
   },
   {
-    "short": "Ajahn Yatiko",
-    "link": "tags/ajahn-yatiko.html",
-    "long": "",
-    "number": "",
-    "icon": "<i data-lucide=\"tag\"></i>",
-    "suffix": "",
-    "excerptCount": 6,
-    "chip": "tag_Ajahn Yatiko__[Ajahn Yatiko]"
-  },
-  {
     "short": "Bhante Sujato",
     "link": "tags/bhante-sujato.html",
     "long": "",
@@ -5480,7 +5451,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 4,
+    "excerptCount": 3,
     "chip": "tag_Ajahn Siripañño__[Ajahn Siripañño]"
   },
   {
@@ -6431,12 +6402,12 @@
   },
   {
     "short": "Lay teachers",
-    "chip": "tags_Lay teachers and its 24 subtags__`\\[(calm group|debbie stamp|dipa ma|jack kornfield|jalal al-din rumi|james baraz|joseph goldstein|joseph kappel|kittisaro|krishnamurti|larry rosenberg|lay teachers|mahatma gandhi|mark epstein|maurice walsh|nick scott|paul breiter|ram dass|rodney smith|ruth denison|s. n. goenka|stephen batchelor|stephen levine|thanissara|upasika kee nanayon)\\]`",
+    "chip": "tags_Lay teachers and its 22 subtags__`\\[(calm group|dipa ma|jack kornfield|jalal al-din rumi|james baraz|joseph goldstein|joseph kappel|kittisaro|krishnamurti|larry rosenberg|lay teachers|mahatma gandhi|mark epstein|maurice walsh|paul breiter|ram dass|rodney smith|ruth denison|s. n. goenka|stephen batchelor|stephen levine|thanissara|upasika kee nanayon)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 24 subtags",
-    "excerptCount": 181
+    "suffix": " and its 22 subtags",
+    "excerptCount": 154
   },
   {
     "short": "Jalāl al-Dīn Rūmī",
@@ -6589,16 +6560,6 @@
     "chip": "tag_Paul Breiter__[Paul Breiter]"
   },
   {
-    "short": "Nick Scott",
-    "link": "tags/nick-scott.html",
-    "long": "",
-    "number": "",
-    "icon": "<i data-lucide=\"tag\"></i>",
-    "suffix": "",
-    "excerptCount": 1,
-    "chip": "tag_Nick Scott__[Nick Scott]"
-  },
-  {
     "short": "Kittisaro",
     "link": "tags/kittisaro.html",
     "long": "",
@@ -6647,16 +6608,6 @@
     "suffix": "",
     "excerptCount": 8,
     "chip": "tag_Ṭhānissarā__[Ṭhānissarā]"
-  },
-  {
-    "short": "Debbie Stamp",
-    "link": "tags/debbie-stamp.html",
-    "long": "",
-    "number": "",
-    "icon": "<i data-lucide=\"tag\"></i>",
-    "suffix": "",
-    "excerptCount": 26,
-    "chip": "tag_Debbie Stamp__[Debbie Stamp]"
   },
   {
     "short": "Ruth Denison",
@@ -6739,12 +6690,12 @@
   },
   {
     "short": "Monasteries",
-    "chip": "tags_Monasteries and its 64 subtags__`\\[(abhayagiri|abhayagiri sri lanka|ajahn chah monasteries|aloka vihara|amaravati|anandagiri|aranya bodhi hermitage|arrow river|aruna ratanagiri|berkeley buddhist monastery|bhavana society|birken|chithurst|christian monasteries|city of ten thousand buddhas|clear mountain|dhammadharini monastery|dhammapala|drba monsteries|dtao dum|elders' council|gaia house|gold mountain monastery|gomde california|hampstead vihara|holy transfiguration monastery|insight meditation society|karuna buddhist vihara|manjushri institute|monasteries|non-monastic centers|other thai forest monasteries|pacific hermitage|panyaprateep school|poo jum gom|portland friends of the dhamma|pre-abhayagiri viharas|sanghapala|spirit rock|temple monastery|thai ajahn chah monasteries|thai forest monasteries in the west|three conditions monastery|tisarana|wat asokaram|wat burapha|wat buridat|wat fah krahm|wat keuan|wat khao wongkot|wat metta|wat pah ban tat|wat pah boon lorm|wat pah nanachat|wat pah pong|wat pah sai ngam|wat pah supattaram|wat pahk kut wai|wat phleng vipassana|wat phu din dang|wat ram poeng|wat sai ngam suphanburi|wat suan mokkh|wat tam saeng pet|western ajahn chah monasteries)\\]`",
+    "chip": "tags_Monasteries and its 63 subtags__`\\[(abhayagiri|abhayagiri sri lanka|ajahn chah monasteries|aloka vihara|amaravati|anandagiri|aranya bodhi hermitage|arrow river|aruna ratanagiri|berkeley buddhist monastery|bhavana society|birken|chithurst|christian monasteries|city of ten thousand buddhas|clear mountain|dhammadharini monastery|dhammapala|drba monsteries|dtao dum|elders' council|gaia house|gold mountain monastery|gomde california|hampstead vihara|holy transfiguration monastery|insight meditation society|karuna buddhist vihara|manjushri institute|monasteries|non-monastic centers|other thai forest monasteries|pacific hermitage|panyaprateep school|poo jum gom|portland friends of the dhamma|pre-abhayagiri viharas|sanghapala|spirit rock|temple monastery|thai ajahn chah monasteries|thai forest monasteries in the west|three conditions monastery|tisarana|wat asokaram|wat burapha|wat buridat|wat fah krahm|wat keuan|wat khao wongkot|wat metta|wat pah ban tat|wat pah nanachat|wat pah pong|wat pah sai ngam|wat pah supattaram|wat pahk kut wai|wat phleng vipassana|wat phu din dang|wat ram poeng|wat sai ngam suphanburi|wat suan mokkh|wat tam saeng pet|western ajahn chah monasteries)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 64 subtags",
-    "excerptCount": 698
+    "suffix": " and its 63 subtags",
+    "excerptCount": 696
   },
   {
     "short": "Ajahn Chah monasteries",
@@ -6758,12 +6709,12 @@
   },
   {
     "short": "Ajahn Chah monasteries",
-    "chip": "tags_Ajahn Chah monasteries and its 29 subtags__`\\[(abhayagiri|ajahn chah monasteries|amaravati|anandagiri|arrow river|aruna ratanagiri|birken|chithurst|dhammapala|dtao dum|elders' council|hampstead vihara|pacific hermitage|poo jum gom|pre-abhayagiri viharas|sanghapala|temple monastery|thai ajahn chah monasteries|tisarana|wat fah krahm|wat keuan|wat pah boon lorm|wat pah nanachat|wat pah pong|wat pah sai ngam|wat pah supattaram|wat pahk kut wai|wat phu din dang|wat tam saeng pet|western ajahn chah monasteries)\\]`",
+    "chip": "tags_Ajahn Chah monasteries and its 28 subtags__`\\[(abhayagiri|ajahn chah monasteries|amaravati|anandagiri|arrow river|aruna ratanagiri|birken|chithurst|dhammapala|dtao dum|elders' council|hampstead vihara|pacific hermitage|poo jum gom|pre-abhayagiri viharas|sanghapala|temple monastery|thai ajahn chah monasteries|tisarana|wat fah krahm|wat keuan|wat pah nanachat|wat pah pong|wat pah sai ngam|wat pah supattaram|wat pahk kut wai|wat phu din dang|wat tam saeng pet|western ajahn chah monasteries)\\]`",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 29 subtags",
-    "excerptCount": 631
+    "suffix": " and its 28 subtags",
+    "excerptCount": 629
   },
   {
     "short": "Thai Ajahn Chah monasteries",
@@ -6777,12 +6728,12 @@
   },
   {
     "short": "Thai Ajahn Chah monasteries",
-    "chip": "tags_Thai Ajahn Chah monasteries and its 13 subtags__|([Anandagiri] [Dtao Dum] [Poo Jum Gom] [Thai Ajahn Chah monasteries] [Wat Fah Krahm] [Wat Keuan] [Wat Pah Boon Lorm] [Wat Pah Nanachat] [Wat Pah Pong] [Wat Pah Sai Ngam] [Wat Pah Supattaram] [Wat Pahk Kut Wai] [Wat Phu Din Dang] [Wat Tam Saeng Pet])",
+    "chip": "tags_Thai Ajahn Chah monasteries and its 12 subtags__|([Anandagiri] [Dtao Dum] [Poo Jum Gom] [Thai Ajahn Chah monasteries] [Wat Fah Krahm] [Wat Keuan] [Wat Pah Nanachat] [Wat Pah Pong] [Wat Pah Sai Ngam] [Wat Pah Supattaram] [Wat Pahk Kut Wai] [Wat Phu Din Dang] [Wat Tam Saeng Pet])",
     "long": "",
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
-    "suffix": " and its 13 subtags",
-    "excerptCount": 295
+    "suffix": " and its 12 subtags",
+    "excerptCount": 294
   },
   {
     "short": "Wat Pahk Kut Wai",
@@ -6855,16 +6806,6 @@
     "chip": "tag_Wat Fah Krahm__[Wat Fah Krahm]"
   },
   {
-    "short": "Wat Pah Boon Lorm",
-    "link": "tags/wat-pah-boon-lorm.html",
-    "long": "",
-    "number": "",
-    "icon": "<i data-lucide=\"tag\"></i>",
-    "suffix": "",
-    "excerptCount": 1,
-    "chip": "tag_Wat Pah Boon Lorm__[Wat Pah Boon Lorm]"
-  },
-  {
     "short": "Dtao Dum",
     "link": "tags/dtao-dum.html",
     "long": "Dtao Dtum Monastery",
@@ -6911,7 +6852,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 14 subtags",
-    "excerptCount": 372
+    "excerptCount": 371
   },
   {
     "short": "Hampstead Vihara",
@@ -6940,7 +6881,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 5 subtags",
-    "excerptCount": 67
+    "excerptCount": 66
   },
   {
     "short": "Chithurst",
@@ -6949,7 +6890,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 26,
+    "excerptCount": 25,
     "chip": "tag_Chithurst__[Chithurst]"
   },
   {
@@ -7463,7 +7404,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 24 apt subtags",
-    "excerptCount": 750
+    "excerptCount": 749
   },
   {
     "short": "Time (kāla)",
@@ -7502,7 +7443,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 5 subtags",
-    "excerptCount": 202
+    "excerptCount": 201
   },
   {
     "short": "Deva",
@@ -7531,7 +7472,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 17,
+    "excerptCount": 16,
     "chip": "tag_Ghost__[Ghost]"
   },
   {
@@ -7729,7 +7670,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 14 subtags",
-    "excerptCount": 358
+    "excerptCount": 356
   },
   {
     "short": "Previous Buddhas",
@@ -7748,7 +7689,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 92,
+    "excerptCount": 91,
     "chip": "tag_Great disciples__[Great disciples]"
   },
   {
@@ -7867,7 +7808,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 20,
+    "excerptCount": 19,
     "chip": "tag_Geography/Thailand__[Geography/Thailand]"
   },
   {
@@ -7887,7 +7828,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 22 apt subtags",
-    "excerptCount": 953
+    "excerptCount": 948
   },
   {
     "short": "Culture/Asia",
@@ -7906,7 +7847,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 51,
+    "excerptCount": 50,
     "chip": "tag_Culture/India__[Culture/India]"
   },
   {
@@ -7926,7 +7867,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 224,
+    "excerptCount": 221,
     "chip": "tag_Culture/Thailand__[Culture/Thailand]"
   },
   {
@@ -7956,7 +7897,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 13,
+    "excerptCount": 12,
     "chip": "tag_Women in Buddhism__[Women in Buddhism]"
   },
   {
@@ -7966,7 +7907,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 4 subtags",
-    "excerptCount": 40
+    "excerptCount": 39
   },
   {
     "short": "Language",
@@ -8152,7 +8093,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 31,
+    "excerptCount": 29,
     "chip": "tag_Spiritual traditions__[Spiritual traditions]"
   },
   {
@@ -8162,7 +8103,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 18 subtags",
-    "excerptCount": 252
+    "excerptCount": 250
   },
   {
     "short": "Theravāda",
@@ -8171,7 +8112,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 51,
+    "excerptCount": 50,
     "chip": "tag_Theravāda__[Theravāda]"
   },
   {
@@ -8309,7 +8250,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 54,
+    "excerptCount": 52,
     "chip": "tag_Christianity__[Christianity]"
   },
   {
@@ -8379,7 +8320,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 68 apt subtags",
-    "excerptCount": 1133
+    "excerptCount": 1130
   },
   {
     "short": "Celibacy (brahmacariyā)",
@@ -8564,7 +8505,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 283,
+    "excerptCount": 282,
     "chip": "tag_Monastic life__[Monastic life]"
   },
   {
@@ -8574,7 +8515,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 48 apt subtags",
-    "excerptCount": 934
+    "excerptCount": 931
   },
   {
     "short": "Ordination (upasampadā)",
@@ -8622,7 +8563,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 9 subtags",
-    "excerptCount": 235
+    "excerptCount": 234
   },
   {
     "short": "Pāṭimokkha",
@@ -8701,7 +8642,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 34,
+    "excerptCount": 33,
     "chip": "tag_Rains retreat__[Rains retreat]"
   },
   {
@@ -8731,7 +8672,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 102,
+    "excerptCount": 101,
     "chip": "tag_Saṅgha__[Saṅgha]"
   },
   {
@@ -8741,7 +8682,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 7 apt subtags",
-    "excerptCount": 213
+    "excerptCount": 212
   },
   {
     "short": "Fourfold Assembly",
@@ -8839,7 +8780,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 46,
+    "excerptCount": 45,
     "chip": "tag_Respect__[Respect]"
   },
   {
@@ -8849,7 +8790,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 5 subtags",
-    "excerptCount": 108
+    "excerptCount": 107
   },
   {
     "short": "Monastic titles",
@@ -9144,7 +9085,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 75 subtags",
-    "excerptCount": 1354
+    "excerptCount": 1351
   },
   {
     "short": "Lay life",
@@ -9153,7 +9094,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 104,
+    "excerptCount": 103,
     "chip": "tag_Lay life__[Lay life]"
   },
   {
@@ -9301,7 +9242,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 2 subtags",
-    "excerptCount": 158
+    "excerptCount": 157
   },
   {
     "short": "Parents",
@@ -9310,7 +9251,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 53,
+    "excerptCount": 52,
     "chip": "tag_Parents__[Parents]"
   },
   {
@@ -9459,7 +9400,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 35 subtags",
-    "excerptCount": 502
+    "excerptCount": 501
   },
   {
     "short": "Weather (utu)",
@@ -9773,7 +9714,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tag\"></i>",
     "suffix": "",
-    "excerptCount": 19,
+    "excerptCount": 18,
     "chip": "tag_Media__[Media]"
   },
   {
@@ -9783,7 +9724,7 @@
     "number": "",
     "icon": "<i data-lucide=\"tags\"></i>",
     "suffix": " and its 4 subtags",
-    "excerptCount": 35
+    "excerptCount": 34
   },
   {
     "short": "News",
@@ -9841,7 +9782,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Middle Path (52)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Middle Path (51)",
     "excerptCount": 0,
     "chip": "tag_Middle Path__[Middle Path]"
   },
@@ -9991,7 +9932,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Grief (58)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Grief (57)",
     "excerptCount": 0,
     "chip": "tag_Grief__[Grief]"
   },
@@ -10071,7 +10012,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Faith (181)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Faith (180)",
     "excerptCount": 0,
     "chip": "tag_Faith__[Faith]"
   },
@@ -10221,7 +10162,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Learning (134)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Learning (133)",
     "excerptCount": 0,
     "chip": "tag_Learning__[Learning]"
   },
@@ -10261,7 +10202,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Determination (66)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Determination (65)",
     "excerptCount": 0,
     "chip": "tag_Determination__[Determination]"
   },
@@ -10271,7 +10212,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Determination (66)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Determination (65)",
     "excerptCount": 0,
     "chip": "tag_Determination__[Determination]"
   },
@@ -10301,7 +10242,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Relinquishment (348)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Relinquishment (347)",
     "excerptCount": 0,
     "chip": "tag_Relinquishment__[Relinquishment]"
   },
@@ -10321,7 +10262,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Liberation (219)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Liberation (218)",
     "excerptCount": 0,
     "chip": "tag_Liberation__[Liberation]"
   },
@@ -10331,7 +10272,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Liberation (219)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Liberation (218)",
     "excerptCount": 0,
     "chip": "tag_Liberation__[Liberation]"
   },
@@ -10361,7 +10302,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Merit (69)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Merit (68)",
     "excerptCount": 0,
     "chip": "tag_Merit__[Merit]"
   },
@@ -10391,7 +10332,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Aversion (166)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Aversion (165)",
     "excerptCount": 0,
     "chip": "tag_Aversion__[Aversion]"
   },
@@ -10531,7 +10472,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Conceit (75)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Conceit (74)",
     "excerptCount": 0,
     "chip": "tag_Conceit__[Conceit]"
   },
@@ -10561,7 +10502,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Judgementalism (56)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Judgementalism (55)",
     "excerptCount": 0,
     "chip": "tag_Judgementalism__[Judgementalism]"
   },
@@ -10571,7 +10512,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Guilt/shame/inadequacy (48)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Guilt/shame/inadequacy (47)",
     "excerptCount": 0,
     "chip": "tag_Guilt/shame/inadequacy__[Guilt/shame/inadequacy]"
   },
@@ -10581,7 +10522,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Guilt/shame/inadequacy (48)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Guilt/shame/inadequacy (47)",
     "excerptCount": 0,
     "chip": "tag_Guilt/shame/inadequacy__[Guilt/shame/inadequacy]"
   },
@@ -10591,7 +10532,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Depression (30)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Depression (29)",
     "excerptCount": 0,
     "chip": "tag_Depression__[Depression]"
   },
@@ -10681,7 +10622,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging (191)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging (190)",
     "excerptCount": 0,
     "chip": "tag_Clinging__[Clinging]"
   },
@@ -10691,7 +10632,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging (191)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging (190)",
     "excerptCount": 0,
     "chip": "tag_Clinging__[Clinging]"
   },
@@ -10701,7 +10642,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging (191)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging (190)",
     "excerptCount": 0,
     "chip": "tag_Clinging__[Clinging]"
   },
@@ -10711,7 +10652,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging (191)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging (190)",
     "excerptCount": 0,
     "chip": "tag_Clinging__[Clinging]"
   },
@@ -10731,7 +10672,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Impermanence (233)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Impermanence (232)",
     "excerptCount": 0,
     "chip": "tag_Impermanence__[Impermanence]"
   },
@@ -10741,7 +10682,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Impermanence (233)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Impermanence (232)",
     "excerptCount": 0,
     "chip": "tag_Impermanence__[Impermanence]"
   },
@@ -10751,7 +10692,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Impermanence (233)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Impermanence (232)",
     "excerptCount": 0,
     "chip": "tag_Impermanence__[Impermanence]"
   },
@@ -10761,7 +10702,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Impermanence (233)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Impermanence (232)",
     "excerptCount": 0,
     "chip": "tag_Impermanence__[Impermanence]"
   },
@@ -11081,7 +11022,7 @@
     "long": "",
     "number": "",
     "icon": "",
-    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Saṅgha (102)",
+    "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Saṅgha (101)",
     "excerptCount": 0,
     "chip": "tag_Saṅgha__[Saṅgha]"
   },
@@ -11272,7 +11213,7 @@
     "number": "4",
     "icon": "",
     "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Right Effort",
-    "excerptCount": 157,
+    "excerptCount": 156,
     "chip": "tag_Right Effort__[Right Effort]"
   },
   {
@@ -11302,7 +11243,7 @@
     "number": "",
     "icon": "",
     "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Faith",
-    "excerptCount": 181,
+    "excerptCount": 180,
     "chip": "tag_Faith__[Faith]"
   },
   {
@@ -11342,7 +11283,7 @@
     "number": "",
     "icon": "",
     "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Views",
-    "excerptCount": 93,
+    "excerptCount": 91,
     "chip": "tag_Views__[Views]"
   },
   {
@@ -11352,7 +11293,7 @@
     "number": "",
     "icon": "",
     "suffix": " – see <i class=\"inline-icon\" data-lucide=\"tag\"></i> Clinging",
-    "excerptCount": 191,
+    "excerptCount": 190,
     "chip": "tag_Clinging__[Clinging]"
   },
   {
@@ -11452,7 +11393,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 218,
+    "excerptCount": 217,
     "chip": "calendar_Remembering Ajahn Chah Weekend__@Chah2001"
   },
   {
@@ -11632,7 +11573,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 309,
+    "excerptCount": 307,
     "chip": "calendar_Our Roots in the Thai Forest Tradition__@WR2014"
   },
   {
@@ -11762,7 +11703,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 165,
+    "excerptCount": 162,
     "chip": "calendar_Western Disciples of the Thai Forest Tradition__@WR2016"
   },
   {
@@ -11882,7 +11823,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 85,
+    "excerptCount": 84,
     "chip": "calendar_The Teaching and the Training__@WR2018-2"
   },
   {
@@ -11914,16 +11855,6 @@
     "suffix": "",
     "excerptCount": 30,
     "chip": "calendar_Chanting__@UD2018-2"
-  },
-  {
-    "short": "2018 AVT Retreat in Delhi",
-    "link": "events/Dhammarama2018.html",
-    "long": "",
-    "number": "",
-    "icon": "<i data-lucide=\"calendar\"></i>",
-    "suffix": "",
-    "excerptCount": 5,
-    "chip": "calendar_2018 AVT Retreat in Delhi__@Dhammarama2018"
   },
   {
     "short": "The Path of Practice [2019]",
@@ -12202,7 +12133,7 @@
     "number": "",
     "icon": "<i data-lucide=\"calendar\"></i>",
     "suffix": "",
-    "excerptCount": 409,
+    "excerptCount": 407,
     "chip": "calendar_Readings from The Island__@WR2025"
   },
   {
@@ -12392,7 +12323,7 @@
     "number": "",
     "icon": "<i data-lucide=\"user\"></i>",
     "suffix": "",
-    "excerptCount": 305,
+    "excerptCount": 304,
     "chip": "user_Ajahn Chah Subhaddo__|({Ajahn Chah} ~(`\\}/?/?\\[Ajahn Chah\\]` |(#Indirectquote# #Meditationinstructionfrom# #Reflectionfrom# #Similefrom# #Storyfrom# #Teachingfrom#)))"
   },
   {
@@ -12702,7 +12633,7 @@
     "number": "",
     "icon": "<i data-lucide=\"user\"></i>",
     "suffix": "",
-    "excerptCount": 3524,
+    "excerptCount": 3515,
     "chip": "user_Ajahn Pasanno__|({Ajahn Pasanno} ~(`\\}/?/?\\[Ajahn Pasanno\\]` |(#Indirectquote# #Meditationinstructionfrom# #Reflectionfrom# #Similefrom# #Storyfrom# #Teachingfrom#)))"
   },
   {
@@ -12752,7 +12683,7 @@
     "number": "",
     "icon": "<i data-lucide=\"user\"></i>",
     "suffix": "",
-    "excerptCount": 387,
+    "excerptCount": 386,
     "chip": "user_Ajahn Amaro__|({Ajahn Amaro} ~(`\\}/?/?\\[Ajahn Amaro\\]` |(#Indirectquote# #Meditationinstructionfrom# #Reflectionfrom# #Similefrom# #Storyfrom# #Teachingfrom#)))"
   },
   {
@@ -12812,7 +12743,7 @@
     "number": "",
     "icon": "<i data-lucide=\"user\"></i>",
     "suffix": "",
-    "excerptCount": 88,
+    "excerptCount": 87,
     "chip": "user_Ajahn Jotipālo__|({Ajahn Jotipālo} ~(`\\}/?/?\\[Ajahn Jotipālo\\]` |(#Indirectquote# #Meditationinstructionfrom# #Reflectionfrom# #Similefrom# #Storyfrom# #Teachingfrom#)))"
   },
   {
@@ -12822,7 +12753,7 @@
     "number": "",
     "icon": "<i data-lucide=\"user\"></i>",
     "suffix": "",
-    "excerptCount": 237,
+    "excerptCount": 236,
     "chip": "user_Ajahn Ñāṇiko__|({Ajahn Ñāṇiko} ~(`\\}/?/?\\[Ajahn Ñāṇiko\\]` |(#Indirectquote# #Meditationinstructionfrom# #Reflectionfrom# #Similefrom# #Storyfrom# #Teachingfrom#)))"
   },
   {
@@ -12972,7 +12903,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/All.png\">",
     "suffix": "",
-    "excerptCount": 4747
+    "excerptCount": 4733
   },
   {
     "short": "All featured excerpts",
@@ -12981,7 +12912,7 @@
     "number": "",
     "icon": "<i class=\"fa fa-star\"></i>",
     "suffix": "",
-    "excerptCount": 860
+    "excerptCount": 859
   },
   {
     "short": "All questions",
@@ -12990,7 +12921,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/All.png\">",
     "suffix": "",
-    "excerptCount": 3269
+    "excerptCount": 3258
   },
   {
     "short": "All stories",
@@ -12999,7 +12930,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/All.png\">",
     "suffix": "",
-    "excerptCount": 809
+    "excerptCount": 803
   },
   {
     "short": "All quotes",
@@ -13008,7 +12939,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/All.png\">",
     "suffix": "",
-    "excerptCount": 697
+    "excerptCount": 694
   },
   {
     "short": "All meditations",
@@ -13179,7 +13110,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/DhammaWheel.png\">",
     "suffix": "",
-    "excerptCount": 1144,
+    "excerptCount": 1143,
     "chip": "DhammaWheel.png_Sutta__~($ !|($Bu $Bi $Kd $Pvr))"
   },
   {
@@ -13209,7 +13140,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/DhammaWheel.png\">",
     "suffix": "",
-    "excerptCount": 459,
+    "excerptCount": 458,
     "chip": "DhammaWheel.png_Majjhima Nikāya __$MN"
   },
   {
@@ -13229,7 +13160,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/DhammaWheel.png\">",
     "suffix": "",
-    "excerptCount": 356,
+    "excerptCount": 355,
     "chip": "DhammaWheel.png_Aṅguttara Nikāya __$AN"
   },
   {
@@ -14099,7 +14030,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/DhammaWheel.png\">",
     "suffix": "",
-    "excerptCount": 9,
+    "excerptCount": 8,
     "chip": "DhammaWheel.png_MN 74: Dīghanakhasutta__\"$MN74\""
   },
   {
@@ -17015,7 +16946,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/DhammaWheel.png\">",
     "suffix": "",
-    "excerptCount": 46,
+    "excerptCount": 45,
     "chip": "DhammaWheel.png_AN 3: Tikanipāta__\"$AN3\""
   },
   {
@@ -17225,7 +17156,7 @@
     "number": "",
     "icon": "<img src=\"images/icons/DhammaWheel.png\">",
     "suffix": "",
-    "excerptCount": 3,
+    "excerptCount": 2,
     "chip": "DhammaWheel.png_AN 3.128: Kaṭuviyasutta__\"$AN3.128\""
   },
   {
@@ -19739,7 +19670,7 @@
     "number": "",
     "icon": "<i data-lucide=\"book-open\"></i>",
     "suffix": "",
-    "excerptCount": 44,
+    "excerptCount": 43,
     "chip": "book-open_Commentary__|(%path-of-purification% %path-to-freedom% %the-dictionary-of-pali-proper-names% %dhamma-verses-commentary% %the-birth-stories%)"
   },
   {
@@ -19749,7 +19680,7 @@
     "number": "",
     "icon": "<i data-lucide=\"book-open\"></i>",
     "suffix": "",
-    "excerptCount": 710,
+    "excerptCount": 709,
     "chip": "book-open_Modern__~(`%[a-z]` !|(%path-of-purification% %path-to-freedom% %the-dictionary-of-pali-proper-names% %dhamma-verses-commentary% %the-birth-stories%))"
   },
   {
@@ -19779,7 +19710,7 @@
     "number": "",
     "icon": "<i data-lucide=\"book-open\"></i>",
     "suffix": "",
-    "excerptCount": 5,
+    "excerptCount": 4,
     "chip": "book-open_Dhamma Verses Commentary__%dhamma-verses-commentary%"
   },
   {
@@ -20669,7 +20600,7 @@
     "number": "",
     "icon": "<i data-lucide=\"book-open\"></i>",
     "suffix": "",
-    "excerptCount": 2,
+    "excerptCount": 1,
     "chip": "book-open_Great Patient One (2010)__%great-patient-one%"
   },
   {
