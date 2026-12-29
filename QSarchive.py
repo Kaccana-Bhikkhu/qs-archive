@@ -290,6 +290,8 @@ def InstallGlobalDatabase(db : dict) -> None:
         mod.gDatabase = db
     for mod in utilityModules:
         mod.gDatabase = db
+    Database.ExcerptDict.cache_clear()
+    Database.SessionDict.cache_clear()
 
 InstallGlobalDatabase(database)
 

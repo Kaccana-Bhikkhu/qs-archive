@@ -186896,14 +186896,12 @@
         "AP"
       ],
       "fTags": [
-        "Killing",
-        "Euthanasia"
+        "Killing"
       ],
       "fTagOrder": [
-        150,
         150
       ],
-      "fTagOrderFlags": "EE",
+      "fTagOrderFlags": "E",
       "annotations": [
         {
           "kind": "Story",
@@ -192934,13 +192932,7 @@
       "teachers": [
         "AKd"
       ],
-      "fTags": [
-        "Pain"
-      ],
-      "fTagOrder": [
-        1001
-      ],
-      "fTagOrderFlags": "E",
+      "fTags": [],
       "annotations": [],
       "tags": [
         "Health",
@@ -193961,7 +193953,7 @@
       ],
       "fTagOrder": [
         110,
-        1001
+        110
       ],
       "fTagOrderFlags": "EE",
       "tags": [
@@ -194925,7 +194917,9 @@
           "teachers": [
             "ANy"
           ],
-          "tags": [],
+          "tags": [
+            "Insight meditation"
+          ],
           "indentLevel": 1
         },
         {
@@ -195744,7 +195738,7 @@
       "excerptNumber": 4,
       "fileNumber": 4,
       "kind": "Question",
-      "flags": "C",
+      "flags": "",
       "text": "Let's say I get into a dispute with a close family member about money they took from me without asking for permission. The family member does not want to repay me because they justified it with a reason they came up with. The amount they took is something I can earn back in 2-3 months. I see four options: ...",
       "teachers": [
         "AP"
@@ -195775,11 +195769,11 @@
       "clips": [
         [
           "$",
-          "5:48",
+          "5:48.68",
           "10:42"
         ]
       ],
-      "duration": "4:54"
+      "duration": "4:53"
     },
     {
       "event": "TG2026",
@@ -195866,7 +195860,7 @@
         "Euthanasia"
       ],
       "fTagOrder": [
-        1001
+        150
       ],
       "fTagOrderFlags": "E",
       "annotations": [
@@ -195993,10 +195987,10 @@
         [
           "$",
           "20:47",
-          "23:38"
+          "23:28"
         ]
       ],
-      "duration": "2:51"
+      "duration": "2:41"
     },
     {
       "event": "TG2026",
@@ -196004,7 +195998,7 @@
       "excerptNumber": 10,
       "fileNumber": 10,
       "kind": "Question",
-      "flags": "C",
+      "flags": "",
       "text": "I used to be incredibly inspired and motivated to practice, but over the years it has waned. I find myself wandering or dozing off during talks, not wanting to do extra sittings, practice, etc. But I know I still need it, as each retreat feels more profound than the last, and there is much progress. How can I deal with this apathy towards practice and Dhamma talks, especially in daily life practice?",
       "teachers": [
         "AP"
@@ -196023,11 +196017,11 @@
       "clips": [
         [
           "$",
-          "23:42",
+          "23:32.6",
           "26:13"
         ]
       ],
-      "duration": "2:31"
+      "duration": "2:40"
     },
     {
       "event": "TG2026",
@@ -214003,7 +213997,7 @@
       "primaries": 1,
       "htmlFile": "euthanasia.html",
       "excerptCount": 5,
-      "fTagCount": 2,
+      "fTagCount": 1,
       "listIndex": 23
     },
     "Abortion": {
@@ -215184,8 +215178,8 @@
         "Pain"
       ],
       "excerptCount": 87,
-      "fTagCount": 5,
-      "subtopicFTagCount": 4,
+      "fTagCount": 4,
+      "subtopicFTagCount": 3,
       "listIndex": 70
     },
     "Grief": {
@@ -233610,8 +233604,8 @@
       "pdfPageOffset": 0,
       "year": "1994",
       "commentary": false,
-      "filename": "Dependent Origination The Buddhist Law of  Conditionality Payutto P.A. .pdf",
-      "remoteUrl": "https://ia902908.us.archive.org/12/items/dependentoriginationthebuddhistlawofconditionalitypayuttop.a._233_a/Dependent%20Origination%20The%20Buddhist%20Law%20of%20%20Conditionality%20Payutto%20P.A.%20.pdf",
+      "filename": "Dependent Origination The Buddhist Law of  Conditionality Payutto P.A.pdf",
+      "remoteUrl": "",
       "otherUrl": "https://archive.org/details/dependentoriginationthebuddhistlawofconditionalitypayuttop.a._233_a",
       "author": [
         "Payutto"
@@ -233874,7 +233868,7 @@
       "pdfPageOffset": null,
       "year": "",
       "commentary": false,
-      "filename": "cosmo.pdf",
+      "filename": "",
       "remoteUrl": "",
       "otherUrl": "https://arrowriver.ca/book/cosmoBook.php",
       "author": [
@@ -246158,7 +246152,7 @@
       "sessions": 7,
       "excerpts": 101,
       "answersListenedTo": 101,
-      "tagsApplied": 527,
+      "tagsApplied": 528,
       "invalidTags": 0,
       "duration": "4:22:35.4"
     }
@@ -248804,6 +248798,18 @@
       "tweak": "",
       "duplicate": ""
     },
+    "Jill Satterfield": {
+      "fullName": "Jill Satterfield",
+      "alphabetize": "Satterfield, Jill",
+      "alphabetize2": "",
+      "sortBy": "1957.289",
+      "exactDate": "",
+      "knownMonth": "Oct. 1957",
+      "knownYear": "",
+      "estimatedYear": "",
+      "tweak": "",
+      "duplicate": ""
+    },
     "King Bhumibol Adulyadej (Rama IX)": {
       "fullName": "King Bhumibol Adulyadej (Rama IX)",
       "alphabetize": "",
@@ -250101,7 +250107,7 @@
       "subtags": {},
       "htmlPath": "tags/pain.html",
       "excerptCount": 87,
-      "fTagCount": 4
+      "fTagCount": 3
     },
     "Fear": {
       "tag": "Fear",
@@ -254087,7 +254093,7 @@
         "Grief"
       ],
       "excerptCount": 1000,
-      "fTagCount": 37
+      "fTagCount": 36
     },
     "refuges": {
       "code": "refuges",

@@ -197889,7 +197889,7 @@
           ],
           "tags": [],
           "indentLevel": 1,
-          "body": "<em>Dependent Origination</em> by <a href=\"../teachers/p-a-payutto.html\">P. A. Payutto</a>, <a href=\"https://ia902908.us.archive.org/12/items/dependentoriginationthebuddhistlawofconditionalitypayuttop.a._233_a/Dependent%20Origination%20The%20Buddhist%20Law%20of%20%20Conditionality%20Payutto%20P.A.%20.pdf#page=118\" target=\"_blank\" data-alt-href=\"../books/Payutto.html#payutto-dependent-origination\">pp. 118-120</a>. ",
+          "body": "<em>Dependent Origination</em> by <a href=\"../teachers/p-a-payutto.html\">P. A. Payutto</a>, <a href=\"../../references/Dependent Origination The Buddhist Law of  Conditionality Payutto P.A.pdf#page=118#noframe\" target=\"_blank\" data-alt-href=\"../books/Payutto.html#payutto-dependent-origination\">pp. 118-120</a>. ",
           "books": [
             "Dependent Origination|118"
           ]
@@ -216325,14 +216325,12 @@
         "AP"
       ],
       "fTags": [
-        "Killing",
-        "Euthanasia"
+        "Killing"
       ],
       "fTagOrder": [
-        150,
         150
       ],
-      "fTagOrderFlags": "EE",
+      "fTagOrderFlags": "E",
       "annotations": [
         {
           "kind": "Story",
@@ -223089,13 +223087,7 @@
       "teachers": [
         "AKd"
       ],
-      "fTags": [
-        "Pain"
-      ],
-      "fTagOrder": [
-        1001
-      ],
-      "fTagOrderFlags": "E",
+      "fTags": [],
       "annotations": [],
       "tags": [
         "Health",
@@ -224247,7 +224239,7 @@
       ],
       "fTagOrder": [
         110,
-        1001
+        110
       ],
       "fTagOrderFlags": "EE",
       "tags": [
@@ -225338,7 +225330,9 @@
           "teachers": [
             "ANy"
           ],
-          "tags": [],
+          "tags": [
+            "Insight meditation"
+          ],
           "indentLevel": 1,
           "body": "<b>Story:</b> Insight from rubbing a cloth."
         },
@@ -226274,7 +226268,7 @@
       "excerptNumber": 4,
       "fileNumber": 4,
       "kind": "Question",
-      "flags": "C",
+      "flags": "",
       "text": "Let's say I get into a dispute with a close family member about money they took from me without asking for permission. The family member does not want to repay me because they justified it with a reason they came up with. The amount they took is something I can earn back in 2-3 months. I see four options: ...",
       "teachers": [
         "AP"
@@ -226306,11 +226300,11 @@
       "clips": [
         [
           "$",
-          "5:48",
+          "5:48.68",
           "10:42"
         ]
       ],
-      "duration": "4:54",
+      "duration": "4:53",
       "mirror": "local",
       "body": "“Let&rsquo;s say I get into a dispute with a close family member about money they took from me without asking for permission. The family member does not want to repay me because they justified it with a reason they came up with. The amount they took is something I can earn back in 2-3 months. I see four options: &hellip;” {attribution}",
       "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
@@ -226407,7 +226401,7 @@
         "Euthanasia"
       ],
       "fTagOrder": [
-        1001
+        150
       ],
       "fTagOrderFlags": "E",
       "annotations": [
@@ -226547,10 +226541,10 @@
         [
           "$",
           "20:47",
-          "23:38"
+          "23:28"
         ]
       ],
-      "duration": "2:51",
+      "duration": "2:41",
       "mirror": "local",
       "body": "“In the fourth tetrad of ānāpānasati, is letting go, relinquishment, active or simply arises after cessation? At times, my mind will pick it back up, and I find that I have to be more active to fulfill letting go. Any other instructions for that?” {attribution}",
       "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
@@ -226561,7 +226555,7 @@
       "excerptNumber": 10,
       "fileNumber": 10,
       "kind": "Question",
-      "flags": "C",
+      "flags": "",
       "text": "I used to be incredibly inspired and motivated to practice, but over the years it has waned. I find myself wandering or dozing off during talks, not wanting to do extra sittings, practice, etc. But I know I still need it, as each retreat feels more profound than the last, and there is much progress. How can I deal with this apathy towards practice and Dhamma talks, especially in daily life practice?",
       "teachers": [
         "AP"
@@ -226580,11 +226574,11 @@
       "clips": [
         [
           "$",
-          "23:42",
+          "23:32.6",
           "26:13"
         ]
       ],
-      "duration": "2:31",
+      "duration": "2:40",
       "mirror": "local",
       "body": "“I used to be incredibly inspired and motivated to practice, but over the years it has waned. I find myself wandering or dozing off during talks, not wanting to do extra sittings, practice, etc. But I know I still need it, as each retreat feels more profound than the last, and there is much progress. How can I deal with this apathy towards practice and Dhamma talks, especially in daily life practice?” {attribution}",
       "attribution": " Answered by <a href=\"../teachers/ajahn-pasanno.html\">Ajahn Pasanno</a>."
@@ -240140,7 +240134,7 @@
       "duration": "1:02:00",
       "event": "SRD2016",
       "url": "https://dharmaseed.org/talks/66308/20160702-Ajahn_Pasanno-SR-the_anxiety_of_impermanence_and_the_impermanence_of_anxiety-66308.mp3",
-      "mirror": "local"
+      "mirror": "remote"
     },
     "Upasika Day Meditation on Ten Perceptions.mp3": {
       "filename": "Upasika Day Meditation on Ten Perceptions.mp3",
@@ -240413,7 +240407,7 @@
       "duration": "4:20:56",
       "event": "SRD2018",
       "url": "https://dharmaseed.org/talks/50181/20180527-Ajahn_Pasanno-SR-recollections_of_ajahn_chah_100th_birthday_anniversary_celebration-50181.mp3",
-      "mirror": "local"
+      "mirror": "remote"
     },
     "2018-06-02 Upasika day Chanting (Part 1 of 3).mp3": {
       "filename": "2018-06-02 Upasika day Chanting (Part 1 of 3).mp3",
@@ -245786,7 +245780,7 @@
       "primaries": 1,
       "htmlFile": "euthanasia.html",
       "excerptCount": 5,
-      "fTagCount": 2,
+      "fTagCount": 1,
       "listIndex": 23
     },
     "Abortion": {
@@ -246967,8 +246961,8 @@
         "Pain"
       ],
       "excerptCount": 87,
-      "fTagCount": 5,
-      "subtopicFTagCount": 4,
+      "fTagCount": 4,
+      "subtopicFTagCount": 3,
       "listIndex": 70
     },
     "Grief": {
@@ -265509,13 +265503,13 @@
       "pdfPageOffset": 0,
       "year": "1994",
       "commentary": false,
-      "filename": "Dependent Origination The Buddhist Law of  Conditionality Payutto P.A. .pdf",
-      "remoteUrl": "https://ia902908.us.archive.org/12/items/dependentoriginationthebuddhistlawofconditionalitypayuttop.a._233_a/Dependent%20Origination%20The%20Buddhist%20Law%20of%20%20Conditionality%20Payutto%20P.A.%20.pdf",
+      "filename": "Dependent Origination The Buddhist Law of  Conditionality Payutto P.A.pdf",
+      "remoteUrl": "",
       "otherUrl": "https://archive.org/details/dependentoriginationthebuddhistlawofconditionalitypayuttop.a._233_a",
       "author": [
         "Payutto"
       ],
-      "mirror": "remote"
+      "mirror": "local"
     },
     "atulo": {
       "abbreviation": "Atulo",
@@ -265789,13 +265783,12 @@
       "pdfPageOffset": null,
       "year": "",
       "commentary": false,
-      "filename": "cosmo.pdf",
+      "filename": "",
       "remoteUrl": "",
       "otherUrl": "https://arrowriver.ca/book/cosmoBook.php",
       "author": [
         "APunna"
-      ],
-      "mirror": "local"
+      ]
     }
   },
   "tagDisplayList": [
@@ -279717,6 +279710,18 @@
       "tweak": "",
       "duplicate": ""
     },
+    "Jill Satterfield": {
+      "fullName": "Jill Satterfield",
+      "alphabetize": "Satterfield, Jill",
+      "alphabetize2": "",
+      "sortBy": "1957.289",
+      "exactDate": "",
+      "knownMonth": "Oct. 1957",
+      "knownYear": "",
+      "estimatedYear": "",
+      "tweak": "",
+      "duplicate": ""
+    },
     "King Bhumibol Adulyadej (Rama IX)": {
       "fullName": "King Bhumibol Adulyadej (Rama IX)",
       "alphabetize": "",
@@ -281014,7 +281019,7 @@
       "subtags": {},
       "htmlPath": "tags/pain.html",
       "excerptCount": 87,
-      "fTagCount": 4
+      "fTagCount": 3
     },
     "Fear": {
       "tag": "Fear",
@@ -284690,7 +284695,7 @@
         "Grief"
       ],
       "excerptCount": 1000,
-      "fTagCount": 37
+      "fTagCount": 36
     },
     "refuges": {
       "code": "refuges",
