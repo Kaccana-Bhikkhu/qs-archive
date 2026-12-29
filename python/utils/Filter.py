@@ -45,6 +45,56 @@ def FrozenSet(item:str|Iterable[str]) -> set[str]:
     else:
         return item
 
+def MinimalPrefixMatches(matchStrings: Iterable[str],allStrings: list[str]) -> list[str]:
+    """Return a list of prefix strings p such that all matchStrings but no other elements allStrings begin with an element of p.
+    allStrings must be unique, alphabatized and contain all members of matchStrings.
+    no element of allStrings can be a truncated version of another member.
+    This is used to reduce the length of filter strings."""
+
+    matchStrings = FrozenSet(matchStrings)
+    # 1. Check parameter validity
+    try:
+        if len(remainder := matchStrings - set(allStrings)):
+            raise ValueError(f"MinimalPrefixMatches: All members of matchStrings must appear in allStrings; {remainder} do not.")
+        for first, second in itertools.pairwise(allStrings):
+            if first >= second:
+                raise ValueError(f"MinimalPrefixMatches argument allStrings is not unique and sorted; {repr(first)} >= {repr(second)}.")
+    except ValueError: # Fix these errors by sorting and eliminating duplicates
+        allStrings = sorted(dict.fromkeys(allStrings) | dict.fromkeys(matchStrings))
+
+    for first, second in itertools.pairwise(allStrings):
+        if second.startswith(first):
+            raise ValueError(f"MinimalPrefixMatches: one member of allStrings cannot start with another; {repr(second)} starts with {repr(first)}.")
+
+    output = []
+    def ProcessSandwich(firstNoMatch: str,matches: list[str],secondNoMatch: str) -> None:
+        # 3. For each match sandwich, output strings with enough characters to distinguish them from the surrounding no match strings.
+
+        prevOutput = None
+        for match in matches:
+            if prevOutput and match.startswith(prevOutput):
+                continue # prevOutput already matches match
+            neededChars = max(Utils.MatchingCharCount(match,firstNoMatch),Utils.MatchingCharCount(match,secondNoMatch)) + 1
+            prevOutput = match[0:neededChars]
+            output.append(prevOutput)
+
+    # 2. "Sandwich" consecutive values in matchStrings between single values not in matchStrings
+    prevNoMatch = ""
+    sandwiched = []
+    for thisString in allStrings:
+        if thisString in matchStrings:
+            sandwiched.append(thisString)
+        elif sandwiched:
+            ProcessSandwich(prevNoMatch,sandwiched,thisString)
+            sandwiched.clear()
+            prevNoMatch = thisString
+        else:
+            prevNoMatch = thisString
+    if sandwiched:
+        ProcessSandwich(prevNoMatch,sandwiched,"")
+
+    return output
+
 def AllItems(excerpt: dict) -> Iterator[dict]:
     """If this is an excerpt, iterate over the excerpt and annotations.
     If not, iterate just this item."""
@@ -146,12 +196,38 @@ class Filter:
 PassAll = Filter()
 PassNone = Filter().Not()
 
+
+@lru_cache(maxsize=None)
+def AllTagBlobs(endChar = "") -> list[str]:
+    """Return a sorted list of blobs for all tags."""
+    return sorted(SetupSearch.RawBlobify(t) + endChar for t in gDatabase["tag"])
+
 class Tag(Filter):
     "A filter that passes items containing a particular tag."
 
     def __init__(self,passTags:str|Iterable[str]) -> None:
         super().__init__()
         self.passTags = FrozenSet(passTags)
+
+    @staticmethod
+    def SubtagFilter(tag: str) -> Tag|None:
+        """If tag has subtags, return a filter that passes tag and its subtags.
+        Return None if tag does not have subtags."""
+
+        subtags = Database.Subtags(tag,aptSubtagsOnly=True)
+        subtagCount = len(subtags)
+        subtags.add(tag)
+        if len(subtags) <= 1:
+            return None
+        filter = Tag(subtags)
+        apt = "apt " if subtagCount != len(Database.Subtags(tag,aptSubtagsOnly=False)) else ""
+        baseSubtagDesc = f"{subtagCount} {apt}subtags" if subtagCount > 1 else "subtag"
+        if gDatabase["tag"][tag].get("excerptCount"):
+            filter.subtagDesc = f"and its {baseSubtagDesc}"
+        else:
+            filter.subtagDesc = f"({baseSubtagDesc if len(subtags) > 1 else '1 subtag'})"
+                # Monkey-patch this description for Build.py and AutoComplete.py to use
+        return filter
     
     def Match(self, item: dict) -> bool:
         for i in AllItems(item):
@@ -162,9 +238,14 @@ class Tag(Filter):
         return self.negate
 
     def Query(self,kind: QueryType = QueryType.READABLE) -> str:
-        if IsRegexp(kind):
+        if kind == QueryType.REGEXP:
             mergedTags = "|".join(sorted(SetupSearch.RawBlobify(t) for t in self.passTags))
             return r"\[(" + mergedTags + r")\]"
+        elif kind == QueryType.OPTIMIZED_REGEXP:
+            tagsWithEnding = [SetupSearch.RawBlobify(t) + "]" for t in self.passTags]
+            mergedTags = "|".join(MinimalPrefixMatches(tagsWithEnding,AllTagBlobs(endChar="]")))
+            mergedTags = mergedTags.replace("]",r"\]")
+            return r"\[(" + mergedTags + ")"
         else:
             tagStrs = list(map(lambda t:f"[{t}]",sorted(self.passTags)))
             return CombinedQuery(tagStrs,negate=self.negate)    

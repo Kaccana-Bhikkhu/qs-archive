@@ -21,7 +21,7 @@ Object.keys(PALI_DIACRITICS).forEach((letter) => {
     PALI_DIACRITIC_MATCH_ALL[letter] = `[${letter}${PALI_DIACRITICS[letter]}]`;
 });
 
-const DEBUG = true;
+const DEBUG = false;
 
 export function regExpEscape(literal_string) {
     return literal_string.replace(/[-[\]{}()*+!<>=:?.\/\\^$|#\s,]/g, '\\$&');
@@ -1461,6 +1461,7 @@ function searchButtonClick(searchKind) {
     let params = frameSearch();
     params.set("q",query);
     params.set("search",searchKind);
+    params.delete("xPage"); // Go back to the first search page
 
     history.pushState({},"",location.href); // First push a new history frame
     setFrameSearch(params); // Then replace the history with the search query

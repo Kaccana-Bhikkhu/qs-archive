@@ -32,6 +32,8 @@ class TagFlag(StrEnum):
     ENGLISH_ALSO = "E"          # Show in English tags as well as Pali or proper nouns
     CAPITALIZE = "C"            # Capitalize the Pali entry; e.g. Nibbāna
     HIDE = "h"                  # Hide this tag in alphabetical lists
+    DIRECT_SUBTAG_ONLY = "d"    # This tag is considered a subtag of its parent but not its grandparent.
+                                # "dd" is considered a substag of its grandparent but not its great-grandparent.
 
 class KeyTagFlag(StrEnum):
     PEER_TAG = "+"              # Subtag of previous topic X. Shown as: X, Y, and Z
@@ -1502,8 +1504,9 @@ def LoadEventFile(database,eventName,directory):
         excerpts.append(x)
         prevExcerpt = x
 
-    fragments = ProcessFragments(prevExcerpt) # Process the fragments of the last excerpt
-    excerpts.extend(fragments)
+    if prevExcerpt:
+        fragments = ProcessFragments(prevExcerpt) # Process the fragments of the last excerpt
+        excerpts.extend(fragments)
 
     if blankExcerpts:
         Alert.notice("Blank lines in",eventDesc,"appear after excerpts",Utils.RemoveDuplicates(blankExcerpts))

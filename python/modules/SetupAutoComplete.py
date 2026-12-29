@@ -58,6 +58,35 @@ def FilterOnlyEntry(short: str,regexp: str = "",long: str = "", query: str = "",
     return dict(short=short,chip=str(chip),long=long,number=number,icon=Icon(icon,directoryDepth=0),suffix=suffix,excerptCount = excerptCount)
 
 
+def EventBlobs(events: Iterable[str]) -> list[str]:
+    return [f"@{e}@" for e in events]
+
+@lru_cache(maxsize=None)
+def AllEventBlobs() -> list[str]:
+    "Return a list of alphabetized event blobs."
+    blobs = sorted(EventBlobs(gDatabase["event"]))
+    return blobs
+
+def EventKeyFilters(key: str, values: Iterable[str],minItems: int = 1)-> Iterable[AutoCompleteEntry]:
+    """Yield a filter for each value of a specific event key."""
+
+    def EqualOrContains(value: str,container: str|list[str]):
+        if isinstance(container,str):
+            return value == container
+        else:
+            return value in container
+
+    for value in values:
+        events = [e for e in gDatabase["event"].values() if EqualOrContains(value,e[key])]
+        if len(events) < minItems:
+            continue
+        blobs = EventBlobs(e["code"] for e in events)
+        prefixes = Filter.MinimalPrefixMatches(blobs,AllEventBlobs())
+        query = Filter.CombinedQuery(prefixes)
+        regexp = Utils.RegexMatchAny(prefixes).lower()
+        yield FilterOnlyEntry(f"Event {key}: {value}",query=query,regexp=regexp,icon="calendar")
+
+
 def FilterOnlyEntries() -> Iterable[AutoCompleteEntry]:
     "Yield entries for searches without corresponding pages."
 
@@ -72,9 +101,14 @@ def FilterOnlyEntries() -> Iterable[AutoCompleteEntry]:
     # Filters for event series
     for series in gDatabase["series"].values():
         if series["abbreviation"] == "varies":
-            continue
-        query = f"@{series['abbreviation']}"
-        yield FilterOnlyEntry(f"Event series: {series['series']}",regexp=query.lower(),query=query,icon="calendar")
+            yield from EventKeyFilters("series",[series["series"]])
+        else:
+            query = f"@{series['abbreviation']}"
+            yield FilterOnlyEntry(f"Event series: {series['series']}",regexp=query.lower(),query=query,icon="calendar")
+    
+    yield from EventKeyFilters("venue",gDatabase["venue"])
+    yield from EventKeyFilters("format",gDatabase["format"])
+    yield from EventKeyFilters("medium",gDatabase["medium"])
 
     # Filters for each decade
     for decade in range(3):
@@ -122,11 +156,9 @@ def SubtagQueryEntry(tag: str,tagEntry:Entry) -> Iterable[AutoCompleteEntry]:
     """Return a filter-only entry which matches tag and all subtags.
     tagEntry is the entry generated for the tag so we can copy its form exactly."""
 
-    subtags = Database.Subtags(tag)
-    if not subtags:
+    tagFilter = Filter.Tag.SubtagFilter(tag)
+    if not tagFilter:
         return
-    subtags.add(tag)
-    tagFilter = Filter.Tag(subtags)
     filterFound = list(tagFilter(Database.RemoveFragments(gDatabase["excerpts"])))
     filterCount = len(filterFound)
 
@@ -139,12 +171,11 @@ def SubtagQueryEntry(tag: str,tagEntry:Entry) -> Iterable[AutoCompleteEntry]:
         regexpFound = {Database.ItemCode(x) for x in regexpFound}
         print("tag - regexp = ",filterFound - regexpFound)
         print("regep - tag = ",regexpFound - filterFound) """
-
-    subtagDesc = f" and its {len(subtags) - 1} subtags" if len(subtags) > 2 else "subtag"
-    if len(subtags) <= 20: # Too many tags and the search engine starts glitching; regexps are faster and seem to always work.
-        yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = subtagDesc,query = tagFilter.Query(),icon="tags",excerptCount=filterCount)
+    subtagCount = len(tagFilter.passTags) - 1
+    if subtagCount <= 19: # Too many tags and the search engine starts glitching; regexps are faster and seem to always work.
+        yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = " " + tagFilter.subtagDesc,query = tagFilter.Query(),icon="tags",excerptCount=filterCount)
     else:
-        yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = subtagDesc,regexp=tagFilter.Query(Filter.QueryType.REGEXP),icon="tags")
+        yield FilterOnlyEntry(tagEntry["short"],long=tagEntry["long"],suffix = " " + tagFilter.subtagDesc,regexp=tagFilter.Query(Filter.QueryType.REGEXP),icon="tags")
 
 
 def TagEntries() -> Iterable[AutoCompleteEntry]:
@@ -152,7 +183,7 @@ def TagEntries() -> Iterable[AutoCompleteEntry]:
 
     tagIcon = '<i class="inline-icon" data-lucide="tag"></i>'
     tags = [t for t in gDatabase["tag"].values()
-                 if t["htmlFile"] and t.get("excerptCount",0) and not ParseCSV.TagFlag.HIDE in t["flags"]]
+                 if t["htmlFile"] and not ParseCSV.TagFlag.HIDE in t["flags"]]
     tags = sorted(tags,key = lambda t: t["listIndex"])
 
     def TagEntry(tag:dict) -> AutoCompleteEntry:
@@ -328,7 +359,7 @@ def BookEntries() -> Iterable[AutoCompleteEntry]:
 
 @lru_cache(maxsize=None)
 def SearchChips() -> dict[str,str]:
-    """Read the """
+    """Create a dictionary of search chips from the page hash database."""
 
     pageChips = {}
     with HashWriter(gOptions.pagesDir,"assets/HashCache.json",exactDates=True) as pageDatabase:
@@ -362,7 +393,6 @@ def main() -> None:
     for entry in newDatabase:
         if entry.get("link") in searchChips and not entry["link"].startswith("indexes/AllExcerpts"):
             entry["chip"] = searchChips[entry["link"]]
-                    
 
     characters = set()
     for entry in newDatabase:

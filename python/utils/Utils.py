@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import timedelta, datetime
 import copy
 import re, os,argparse
+import itertools, operator
 from typing import BinaryIO, TypeVar
 import Alert
 import pathlib, posixpath
@@ -59,6 +60,14 @@ def Partition(items:Iterable[T],keyFunc: Callable[[T],bool]) -> tuple[list[T],li
         (trueList if keyFunc(item) else falseList).append(item)
     
     return trueList,falseList
+
+def MatchingCharCount(*strings: str) -> str:
+    """Return the number of first characters shared in common by all arguments."""
+    n = -1
+    for n,chars in enumerate(zip(*strings)):
+        if any(itertools.starmap(operator.ne,itertools.pairwise(chars))):
+            return n
+    return n + 1
 
 def StrToTimedelta(timeStr: str) -> timedelta:
     "Convert '[[HH:]MM:]SS' to a timedelta object"

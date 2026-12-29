@@ -766,7 +766,7 @@ def TopLevelHeader(pageInfo: Html.PageInfo,refs: list[LinkedReference]) -> str:
         if firstRef.IsCommentary():
             query = commentaryQuery
         else:
-            query = f'~(% !{commentaryQuery})'
+            query = f'~(`%[a-z]` !{commentaryQuery})'
 
     return firstLine + f"\n<br/\n><br/>\n{Build.SearchWithin(pageInfo.title,query)}" + "\n<hr>"
 
