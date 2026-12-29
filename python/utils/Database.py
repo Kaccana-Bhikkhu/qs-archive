@@ -2,6 +2,7 @@
 
 from collections.abc import Iterable
 from collections import defaultdict
+from contextlib import ExitStack
 import json, re, itertools
 import Html2 as Html
 import Link
@@ -81,30 +82,44 @@ def LoadBlobs() -> None:
     except (OSError,json.JSONDecodeError) as err:
         Alert.error(err,"when loading",filename)
         return
-    
-    for record in searchDB["searches"]["x"]["items"]:
-        excerptID = re.search(r'id="(.*?)"',record["html"])[1]
-        excerpt = FindExcerpt(excerptID)
 
-        if not excerpt:
-            Alert.error("Could not find",excerptID,". Run module SetupSearch to synchronize SearchDatabase.json.")
+    errorCount = 0
+    with ExitStack() as cleanupTasks:
+        def ReportError(*items) -> None:
+            "Report this error, but print no more than 10 errors."
+            nonlocal errorCount
+            if errorCount == 11:
+                Alert.error("Hiding further errors from LoadBlobs().")
+                cleanupTasks.enter_context(Alert.error.Supress())
+            Alert.error(*items)
+            errorCount += 1
 
-        try:
-            currentBlob = 0
-            for item in Filter.AllItems(excerpt):
-                if gDatabase["kind"][item["kind"]]["category"] in ("Fragment","Audio"):
-                    continue  # Items of these kinds don't receive blobs
-                item["blob"] = record["blobs"][currentBlob]
-                currentBlob += 1
-        except IndexError:
-            Alert.error("Ran out of blobs when assigning blobs to",excerpt)
+        for record in searchDB["searches"]["x"]["items"]:
+            excerptID = re.search(r'id="(.*?)"',record["html"])[1]
+            excerpt = FindExcerpt(excerptID)
 
-        if currentBlob != len(record["blobs"]):
-            Alert.error("Excess blobs remain when assigning blobs to",excerpt)
+            if not excerpt:
+                ReportError("Could not find",excerptID,". Run module SetupSearch to synchronize SearchDatabase.json.")
 
-    for excerpt in RemoveFragments(gDatabase["excerpts"]):
-        if not excerpt.get("blob"):
-            Alert.error(excerpt,"was not assigned a blob. Run module SetupSearch to synchronize SearchDatabase.json.")
+            try:
+                currentBlob = 0
+                for item in Filter.AllItems(excerpt):
+                    if gDatabase["kind"][item["kind"]]["category"] in ("Fragment","Audio"):
+                        continue  # Items of these kinds don't receive blobs
+                    item["blob"] = record["blobs"][currentBlob]
+                    currentBlob += 1
+            except IndexError:
+                ReportError("Ran out of blobs when assigning blobs to",excerpt)
+
+            if currentBlob != len(record["blobs"]):
+                ReportError("Excess blobs remain when assigning blobs to",excerpt)
+
+        for excerpt in RemoveFragments(gDatabase["excerpts"]):
+            if not excerpt.get("blob"):
+                ReportError(excerpt,"was not assigned a blob. Run module SetupSearch to synchronize SearchDatabase.json.")
+
+    if errorCount:
+        Alert.error(errorCount,"total errors when loading search blobs.")
 
 
 def RemoveFragments(excerpts: Iterable[dict[str]],multipleFragments:bool = True) -> Iterable[dict[str]]:

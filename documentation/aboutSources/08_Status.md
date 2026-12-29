@@ -1,23 +1,19 @@
 [Ajahn Pasanno's 2019 Chao Khun Ceremony](photo:LPP Chao Khun Ceremony.jpg)
 
-## New in the December 2026 release:
+## New in the January 2027 release:
  - New content:
-    - Finished [Winter Retreat 2013](event:WR2013)
-    - [Winter Retreat 2025](event:WR2025) through Session 64.
-    - Spirit Rock Daylong [The Anxiety of Impermanence and the Impermanence of Anxiety](event:SRD2016)
-    - [Q & A with Dr. Manijeh Motaghy](event:MValley2020)
-    - [Thanksgiving Retreat 2020](event:TG2020) -- unfortunate audio glitches make Ajahn Pasanno's Q&A sessions unusable
-    - Upāsika Day [Dāna Pārami](event:UD2026-3)
- - Search filters, e.g. [Very short featured excerpts](filterx:indexes/AllExcerpts-featured.html||clock_Duration: Very short [< 1 minute]__#veryshort)
+    - [Thanksgiving Retreat 2026](event:TG2026)
+ - Search filters for event venue, format, and medium
+ - Include only relevant subtags in subtag filter searches (e.g. [Killing](tag:) is not an relevant subtag of [Skillful qualities](tag:))
 
 
 ## Content
 This release contains $!len(gDatabase["excerpts"])!$ excerpts from $!len(gDatabase["event"])!$ events, comprising over
 $!int(Database.ExcerptDuration(gDatabase["excerpts"]).total_seconds() // 36_000)!$0
-hours of audio. The December 2026 release includes all historical recordings that Ajahn Kaccāna could find aside from Winter Retreats which he does not intend to transcribe. The Archive continues to grow as recent teachings are included. The details of what's here are as follows:
+hours of audio. As of the December 2026 release, the Archive includes all historical recordings that Ajahn Kaccāna could find aside from Winter Retreats which he does not intend to transcribe. The Archive continues to grow as recent teachings are included. The details of what's here are as follows:
 
 ### [Thanksgiving Retreats](../indexes/EventsBySeries.html#thanksgiving-retreats)
-The seven Thanksgiving Retreats between 2010 and 2016 featured daily Q&A sessions with Ajahn Pasanno. The Archive includes these in full (over 900 questions) as well as the single Q&A session from the 2004 retreat co-led with Gloria Taraniya. The 2020 and 2021 retreats in which multiple Abhayagiri teachers take turns answering questions from online participants are also included.
+The seven Thanksgiving Retreats between [2010](event:TG2010) and [2016](event:TG2016) featured daily Q&A sessions with Ajahn Pasanno. The Archive includes these in full (over 900 questions) as well as the single Q&A session from the 2004 retreat co-led with Gloria Taraniya. The [2020](event:TG2020), [2021](event:TG2021), and [2026](event:TG2026) retreats in which multiple Abhayagiri teachers take turns answering questions from online participants are also included.
 
 ### [Winter Retreats](../indexes/EventsBySeries.html#winter-retreats)
 Ajahn Pasanno's detailed [2005 Ānāpānasati teachings](event:WR2005-1) and the [2013](event:WR2013), [2014](event:WR2014), [2015](event:WR2015), and [2016](event:WR2016) Winter Retreats are included in the Archive. A series of interviews and discussions with Ajahn Pasanno at the end of the 2018 Winter Retreat is included as [The Teaching and the Training](event:WR2018-2). Ajahn Pasanno and Ajahn Amaro read from _[The Island](The Island)_ during Amaravati's 2025 Winter Retreat and the following months; the [first 60 sessions](event:WR2025) are now included in the Archive. Audio recordings are available of many more Winter Retreats on [abhayagiri.org](https://www.abhayagiri.org/talks/collections/1-winter-retreats).
@@ -137,7 +133,7 @@ All teachers have given consent for their [2001 Ajahn Chah Conference](event:Cha
     - [Samādhi, Memory & Renunciation Q&A](event:SamadhiQA2026)
  - All questions from the [seven classic Thanksgiving Retreats](../indexes/EventsBySeries.html#thanksgiving-retreats) from 2010 to 2016 are included in full detail
  - A table lists [all Upāsika Days by theme](about:UpasikaDays)
- ### September 2026 release:
+### September 2026 release:
  - New content:
     - [Thanksgiving Retreat 2004](event:TG2004)
     - [Upāsika Day: A Monastic's Life](event:UD2013-2)
@@ -147,7 +143,7 @@ All teachers have given consent for their [2001 Ajahn Chah Conference](event:Cha
  - Table of contents for sutta and book pages, e.g. [MN 26](../texts/MN26.html)
  - Images on teacher, tag, and event pages
  - Interface improvements: menu hovers at the top of the screen; audio player has close box
- ### November 2026 release:
+### November 2026 release:
  - New content:
     - [Thanksgiving Retreat 2021](event:TG2021)
     - Three [Clear Mountain Podcasts](../indexes/EventsBySeries.html#clear-mountain-podcasts)
@@ -157,3 +153,12 @@ All teachers have given consent for their [2001 Ajahn Chah Conference](event:Cha
     - [Abhayagiri's 30th Anniversary Part 2](event:Anniversary2026-2)
  - Tags can be applied to partial events; e.g. [Stream Entry] applied to Ajahn Pasanno's [readings of _The Island_ Chapters 16--19](../tags/stream-entry-events.html).
  - Fix many inconsistent Pāli diacritics.
+### December 2026 release:
+ - New content:
+    - Finished [Winter Retreat 2013](event:WR2013)
+    - [Winter Retreat 2025](event:WR2025) through Session 64.
+    - Spirit Rock Daylong [The Anxiety of Impermanence and the Impermanence of Anxiety](event:SRD2016)
+    - [Q & A with Dr. Manijeh Motaghy](event:MValley2020)
+    - [Thanksgiving Retreat 2020](event:TG2020) -- unfortunate audio glitches make Ajahn Pasanno's Q&A sessions unusable
+    - Upāsika Day [Dāna Pārami](event:UD2026-3)
+ - Search filters, e.g. [Very short featured excerpts](filterx:indexes/AllExcerpts-featured.html||clock_Duration: Very short [< 1 minute]__#veryshort)

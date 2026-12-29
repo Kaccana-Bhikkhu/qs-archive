@@ -134,4 +134,8 @@
 
    - 6.9.1 CheckDiacritics flags mismatched smart quotes.
 
-   - 6.9.2 (November 2026 Release) Sessions can start midway through the audio file. Add Ajahn Amaro's birthday. Display Javascript search errors. Consistently use ṃ instead of &#7745;. 
+   - 6.9.2 (November 2026 Release) Sessions can start midway through the audio file. Add Ajahn Amaro's birthday. Display Javascript search errors. Consistently use ṃ instead of &#7745;.
+
+   - 7.0 (December 2026 Release) New events: 2016 Spirit Rock daylong; Q & A with Dr. Manijeh Motaghy; Thanksgiving Retreat 2020; Dāna Pārami Upāsika Day. Finished Winter Retreat 2013. Winter Retreat 2025 through session 64. Search filters can be accessed by clicking a search within link, clicking '+' on the search page, or typing '?' on any page. Use heuristic to decide whether to display search results by relevance.
+
+   - 7.1 (January 2027 release) New event: Thanksgiving Retreat 2026. Include only relevant subtags in subtag filter searches. Improve handling of virtual tags. Don't update mp3 tags when only the copyright message changes.
