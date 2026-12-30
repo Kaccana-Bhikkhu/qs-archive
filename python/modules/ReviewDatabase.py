@@ -298,6 +298,20 @@ def AuditNames() -> None:
 
     Alert.info("Wrote",len(nameList),"names to assets/NameAudit.csv.") """
 
+def CheckSessionTeachers() -> None:
+    """Give notice if a session teacher does not contribute to any excerpts."""
+
+    for event,eventExcerpts in Database.ExcerptDict().items():
+        for sessionNumber,sessionExcerpts in eventExcerpts.items():
+            sessionTeachers = set(Database.SessionDict()[event][sessionNumber]["teachers"])
+            excerptTeachers = set()
+            for excerpt in sessionExcerpts.values():
+                for item in Filter.AllItems(excerpt):
+                    excerptTeachers.update(item.get("teachers",()))
+            if missingTeachers := sessionTeachers - excerptTeachers:
+                Alert.notice("No excerpts in",Database.SessionDict()[event][sessionNumber],"have session teacher",missingTeachers,"as a teacher.")
+            
+
 def CheckAttributions() -> None:
     """Give warnings for unattributed excerpts and annotations."""
 
@@ -629,6 +643,7 @@ def main() -> None:
     CheckEvents()
     VerifyListCounts()
     AuditNames()
+    # CheckSessionTeachers()
     # CheckAttributions()
     CheckFlags()
     CheckTags()

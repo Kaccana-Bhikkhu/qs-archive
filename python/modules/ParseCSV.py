@@ -811,17 +811,25 @@ def PrepareTeachers(teacherDB) -> None:
         else:
             t["htmlFile"] = ""
 
-def PrepareEventSections(eventSectionDB: dict) -> dict:
+def PrepareEventSections(database: dict) -> dict:
     """Prepare database["eventSection] for use. Returns a new sorted database."""
 
+    eventSectionDB = database["eventSection"]
     ListifyKey(eventSectionDB,"tags")
     ConvertToInteger(eventSectionDB,"firstSession")
     ConvertToInteger(eventSectionDB,"lastSession")
 
+    # Move single-session section tags to the session itself
+    singleSessionSections = {k:s for k,s in eventSectionDB.items() if s["firstSession"] == s["lastSession"]}
+    for key,section in singleSessionSections.items():
+        session = Database.FindSession(database["sessions"],section["event"],section["firstSession"])
+        session["tags"].extend(section["tags"])
+        del eventSectionDB[key]
+
     eventIndex = {event:index for index,event in enumerate(gDatabase["event"])}
     sections = list(eventSectionDB.values())
     sections.sort(key=lambda s: (eventIndex[s["event"]],s["firstSession"]))
-    return {s["code"]:s for s in sections}
+    database["eventSection"] = {s["code"]:s for s in sections}
 
 itemAllowedFields = {"startTime": "takesTimes", "endTime": "takesTimes", "teachers": "takesTeachers", 
                      "aTag": "takesTags", "qTag": "takesTags","fTag": "takesTags","fTagOrder": "takesTags"}
@@ -1866,7 +1874,7 @@ def main():
         gDatabase["tagRemoved"] = []
 
     PrepareTeachers(gDatabase["teacher"])
-    gDatabase["eventSection"] = PrepareEventSections(gDatabase["eventSection"])
+    PrepareEventSections(gDatabase)
 
     CreateTagDisplayList(gDatabase)
     SortTags(gDatabase)
