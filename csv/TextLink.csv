@@ -1,4 +1,4 @@
-Modified:,2026,,,,,
+Modified:,2027,,,,,
 Rule,uid,n0,Ref count,Translator,Alert,Link
 Link to Vinaya texts,,,,,,
 Vinaya rule bookmark with two number bookmark,vinayaRule,,,shortbookmark,,"(ruleUid := f'pli-tv-{uid[0:2]}-vb-{uid[2:4]}') and ExistsOnSC(ruleUid,n[0:1]) and f'https://suttacentral.net/{ruleUid}{n0}/en/brahmali?reference=main{""#"" + DotRef(n[1:],2)}'"

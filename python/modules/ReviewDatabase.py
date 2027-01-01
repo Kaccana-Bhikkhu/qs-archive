@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import os, bisect, csv, re
 from functools import lru_cache
-from itertools import accumulate,pairwise
+from itertools import accumulate,pairwise,chain
 from datetime import timedelta,date
 from Mp3DirectCut import TimeDeltaToStr,ToTimeDelta,Mp3CutError
 import Database, Filter
@@ -13,7 +13,7 @@ import Utils, Database, Alert
 import FileRegister
 import ParseCSV
 from typing import Iterable
-from collections import defaultdict
+from collections import defaultdict,Counter
 
 @lru_cache(maxsize=None)
 def AllKeyTopicTags() -> set[str]:
@@ -250,6 +250,8 @@ def AuditNames() -> None:
             Alert.caution(f"{n['name']} mismatch: group: {n['group']}, supertag: {n['supertag']}")
         namesByDate[n["sortBy"]].append(n)
     
+    return # Skip ambiguous sort order notices
+
     for date,namesWithDate in namesByDate.items():
         if len(namesWithDate) < 2 or not date:
             continue
@@ -585,6 +587,39 @@ def CheckImages():
     if mismatches := MismatchedFiles(bookImageDir,slugifiedNames):
         Alert.caution(len(mismatches),"files in",bookImageDir,"do not match any books:",mismatches)
 
+def RecommendSessionTags():
+    """Print a notice if more than N% of a sessions excerpts have the same tag.
+    If so, we might consider labelling the session with this tag."""
+
+    threshold = 0.6
+
+    sectionTags:dict[str,dict[int,list[str]]] = defaultdict(lambda: defaultdict(list))
+    for section in gDatabase["eventSection"].values():
+        for session in range(section["firstSession"],section["lastSession"] + 1):
+            sectionTags[section["event"]][session] = section["tags"]
+
+    for eventCode,eventSessions in Database.ExcerptDict().items():
+        for sessionNumber,sessionExcerpts in eventSessions.items():
+            excerptCount = 0
+            tags:dict[str,int] = Counter()
+            for excerpt in Database.RemoveFragments(sessionExcerpts.values()):
+                tags.update(Filter.AllTags(excerpt))
+                excerptCount += 1
+
+            if excerptCount < 2:
+                continue
+
+            frequentTags = {tag:count for tag,count in tags.items() if count >= threshold*excerptCount}
+            for tag in chain(gDatabase["event"][eventCode]["tags"],
+                             Database.SessionDict()[eventCode][sessionNumber]["tags"],
+                             sectionTags[eventCode][sessionNumber]):
+                frequentTags.pop(tag,None)
+            for tag,count in frequentTags.items():
+                sessionTitle = Database.SessionDict()[eventCode][sessionNumber]["sessionTitle"]
+                if sessionTitle:
+                    sessionTitle = f': "{sessionTitle}"'
+                Alert.notice(f"{eventCode} session {sessionNumber}{sessionTitle} has {count}/{excerptCount} excerpts tagged {tag}",lineSpacing = 0)
+
 def WriteSubtagFile():
     """Write a file containing each tag's subtags."""
 
@@ -655,6 +690,7 @@ def main() -> None:
     NeedsAudioEditing()
     CheckReferences()
     CheckImages()
+    # RecommendSessionTags()
     # WriteSubtagFile()
 
     if gOptions.debug:

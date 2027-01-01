@@ -821,10 +821,13 @@ def PrepareEventSections(database: dict) -> dict:
 
     # Move single-session section tags to the session itself
     singleSessionSections = {k:s for k,s in eventSectionDB.items() if s["firstSession"] == s["lastSession"]}
-    for key,section in singleSessionSections.items():
-        session = Database.FindSession(database["sessions"],section["event"],section["firstSession"])
-        session["tags"].extend(section["tags"])
-        del eventSectionDB[key]
+    for session in gDatabase["sessions"]:
+        if (code := Database.ItemCode(session)) in singleSessionSections:
+            session["tags"].extend(singleSessionSections[code]["tags"])
+            del eventSectionDB[code]
+            del singleSessionSections[code]
+    if singleSessionSections: # All sessions should have been removed above
+        Alert.error("The following sessions in the EventSection sheet could not be found:",list(singleSessionSections.keys()))
 
     eventIndex = {event:index for index,event in enumerate(gDatabase["event"])}
     sections = list(eventSectionDB.values())
