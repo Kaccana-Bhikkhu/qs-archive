@@ -244744,7 +244744,7 @@
       "teacherPage": true,
       "attribute": true,
       "allowTag": false,
-      "photo": false,
+      "photo": true,
       "group": "Lay teachers",
       "lineage": "",
       "eventCount": 1,
@@ -277421,7 +277421,7 @@
       "code": "WR2025_S53",
       "event": "WR2025",
       "firstSession": 53,
-      "lastSession": 60,
+      "lastSession": 64,
       "tags": [
         "Stream entry"
       ],
